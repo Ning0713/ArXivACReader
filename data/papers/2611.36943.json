@@ -1,0 +1,60 @@
+{
+  "abstract": "Rare emotions and subtle expression variations are difficult to collect at scale. Emotion-preserving face augmentation generates multiple emotion-consistent, high-quality, and visually distinct faces from one source image. We find that a frozen conditional generator already produces candidates highly similar to the source emotion representation, and that the effectiveness of a noise vector depends mainly on its interaction with the source. These interactions concentrate in a few directions and are predictable from source representations. We propose Source-Aware Face Augmentation (SAFA), which supervises a noise selector with a complete response matrix to determine source-specific noise sets before generation. Under cross-encoder evaluation, SAFA matches the representation similarity of exhaustive selection with about 6\\% of its generations and yields more usable emotion-preserving samples under the same online generation budget. Its samples also improve facial expression recognition with scarce labels by 16.8\\% in relative accuracy.",
+  "abstract_zh": "稀有情感和细微表情变化难以大规模收集。情感保留的人脸增强技术能够从一张源图像生成多种情感一致、高质量且视觉上独特的人脸。我们发现，冻结的条件生成器已经能够生成与源情感表示高度相似的候选图像，并且噪声向量的有效性主要取决于其与源的交互。这些交互集中在少数几个方向，并且可以从源表示中预测。我们提出了源感知人脸增强（Source-Aware Face Augmentation, SAFA），该方法通过完整的响应矩阵来监督噪声选择器，以在生成之前确定特定于源的噪声集。在交叉编码器评估下，SAFA在约6%的生成中匹配了全面选择的表示相似性，并在相同的在线生成预算下产生了更多可用的情感保留样本。其样本还在稀缺标签的情况下提高了面部表情识别的相对准确率16.8%。",
+  "arxiv_id": "2611.36943",
+  "arxiv_url": "https://arxiv.org/abs/2611.36943v1",
+  "authors": [
+    "Haonan Zhang",
+    "Hao Yan",
+    "Yue Xia",
+    "Bowei Wang",
+    "Wenzhong Tang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.883670+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.36943v1",
+  "published_at": "2026-11-27T05:58:35Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "facial expression recognition",
+      "表情识别",
+      "微表情",
+      "emotion",
+      "emotions",
+      "recognition",
+      "generation",
+      "识别",
+      "预测",
+      "生成"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 100.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.36943v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "面部表情",
+    "secondary": [
+      "情感生成",
+      "数据集/评测"
+    ]
+  },
+  "title": "Pick, Don't Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection",
+  "title_zh": "选择，而非推动：通过预生成噪声选择实现情感保留的人脸增强",
+  "translation_url": "https://hjfy.top/arxiv/2611.36943"
+}

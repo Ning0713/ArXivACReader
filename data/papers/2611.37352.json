@@ -1,0 +1,49 @@
+{
+  "abstract": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological computing framework operating independently of the general-purpose language model responsible for linguistic interaction. PMM maintains personality, affective, cognitive, and experiential states and connects them to action evaluation, self-monitoring, and long-term updating. Five experiments examined personality conditioning, cognitive appraisal, affect-related behavior, record-grounded self-evaluation, and longitudinal learning. Experiments E01-E04 yielded 457 complete records. In E01, PMM achieved task quality comparable to persona prompting: 62 of 64 matched decisions retained the same core action, while mean final response length decreased by 67.98%, with substantially greater internal token use. E02 identified trait-specific contributions to action appraisal despite frequent convergence in final choices. E03 observed differences in expression and appraisal, alongside discrepancies between assigned and effective runtime affective states. E04 distinguished maintained choices, implementation adjustments, and core decision changes through record-grounded self-evaluation. In E05, 48 longitudinal trajectories comprising 576 events showed experience-dependent personality changes that preserved initial individual differences and increased changes in responsibility planning relative to memory-only learning. These findings provide a computational approach for tracing persistent psychological states through decision-making, short-term dynamics, self-evaluation, and experiential development.",
+  "abstract_zh": "基于个性的语言模型可以展现出独特的社会行为，但持久的心理状态如何影响决策并通过经验发展仍然难以研究。我们提出了心理建模模块（Psychological Modeling Module, PMM），这是一个独立于负责语言交互的通用语言模型的状态心理计算框架。PMM 维护个性、情感、认知和经验状态，并将其与行动评估、自我监控和长期更新连接起来。五个实验考察了个性条件、认知评估、情感相关行为、基于记录的自我评估和纵向学习。实验 E01-E04 产生了 457 个完整记录。在 E01 中，PMM 实现的任务质量与个性提示相当：64 个匹配决策中有 62 个保留了相同的核心行动，而最终响应的平均长度减少了 67.98%，内部标记的使用显著增加。E02 识别了特质特定的行动评估贡献，尽管最终选择中频繁出现收敛现象。E03 观察到了表达和评估的差异，以及分配的与有效的运行时情感状态之间的差异。E04 通过基于记录的自我评估区分了维持的选择、实施调整和核心决策变化。在 E05 中，48 条纵向轨迹包含 576 个事件，显示出依赖经验的个性变化，这些变化保留了初始个体差异，并相较于仅基于记忆的学习增加了责任规划的变化。这些发现提供了一种计算方法，用于追踪决策过程中的持久心理状态、短期动态、自我评估和经验发展。",
+  "arxiv_id": "2611.37352",
+  "arxiv_url": "https://arxiv.org/abs/2611.37352v1",
+  "authors": [
+    "Haotian Lan"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.AI",
+    "cs.HC"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.906557+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.37352v1",
+  "published_at": "2026-11-27T12:24:25Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective",
+      "large language models",
+      "识别"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.37352v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "心理状态/福祉",
+      "数据集/评测"
+    ]
+  },
+  "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
+  "title_zh": "迈向类人互动：一个结构化的心理计算框架用于持久个性、动态情感和经验学习",
+  "translation_url": "https://hjfy.top/arxiv/2611.37352"
+}

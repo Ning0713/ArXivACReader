@@ -3348,8 +3348,132 @@
         "数据集/评测"
       ],
       "title": "VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models"
+    },
+    "2611.35735": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning"
+    },
+    "2611.35869": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "数据集/评测",
+        "社交信号"
+      ],
+      "title": "SocialMirror: Body Behavior Recognition in Adults with Intellectual and Developmental Disabilities"
+    },
+    "2611.36037": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "文本情感",
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "From Story to Staging: 3D Figures, Camera, and Light References Learned from Film"
+    },
+    "2611.36091": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "语音情感",
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models"
+    },
+    "2611.36255": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "文本情感"
+      ],
+      "title": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis"
+    },
+    "2611.36943": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "面部表情",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Pick, Don't Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection"
+    },
+    "2611.36951": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "Examining Multilingual Emotion Network Topology and Probing Its Underlying Valence-Arousal Structure"
+    },
+    "2611.36984": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "When Models Disagree with the Majority: Human-Supported Errors in Dynamic Facial Expression Recognition"
+    },
+    "2611.37318": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "数据集/评测",
+        "鲁棒性/偏差"
+      ],
+      "title": "DoubtBench: Does Self-Doubt Help Language Models---or Just Make Them Check?"
+    },
+    "2611.37352": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning"
+    },
+    "2611.37376": {
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30",
+      "tags": [
+        "社交信号",
+        "文本情感",
+        "情感大模型"
+      ],
+      "title": "Social Interaction Video Generation Needs a Social Plan"
     }
   },
-  "total": 291,
-  "updated_at": "2026-11-26T14:55:30.804208+00:00"
+  "total": 302,
+  "updated_at": "2026-11-30T16:44:47.118014+00:00"
 }

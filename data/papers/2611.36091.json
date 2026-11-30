@@ -1,0 +1,54 @@
+{
+  "abstract": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors such as flattened emotion, unstable speaking rate, and inappropriate loudness uncorrected. We propose TAPD, a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training. After each student rollout, TAPD evaluates the cumulative speech prefix at each audio-chunk boundary and assigns the tail-region teacher-forcing NLL associated with the newly appended chunk as localized feedback. This feedback is mapped to the student's audio-token policy without requiring shared tokenization, output space, or teacher logits, enabling heterogeneous acoustic distillation. Experiments on multiple paralinguistic dimensions with two TTS teachers show that TAPD consistently achieves the best student-side average instruction-following rate. It outperforms matched TTS-synthetic SFT by 5.53 and 5.06 percentage points under the two teacher settings, respectively. Score validation and ablation studies further confirm the effectiveness of TTS-derived acoustic feedback, chunk-level credit assignment, and selective distillation.",
+  "abstract_zh": "TTS合成语音已成为微调语音语言模型的常见监督来源。然而，这种TTS合成的监督学习（SFT）仅将TTS模型视为离线教师，并未对学生的在线生成提供反馈，导致学生在策略上的声学错误，如情感平坦、说话速率不稳定和音量不当等未得到纠正。我们提出了TAPD，一个基于TTS指导的声学策略蒸馏框架，利用一个冻结的可控TTS模型作为语音大语言模型（学生）后训练的轻量级声学教师。在每次学生生成后，TAPD在每个音频块边界评估累积的语音前缀，并将与新附加块相关的尾部区域教师强制负对数似然（NLL）分配为局部反馈。该反馈被映射到学生的音频标记策略上，而无需共享标记化、输出空间或教师logits，从而实现异构声学蒸馏。在多个副语言维度的实验中，使用两个TTS教师表明，TAPD始终实现了最佳的学生端平均指令遵循率。在这两种教师设置下，TAPD分别比匹配的TTS合成SFT高出5.53和5.06个百分点。评分验证和消融研究进一步确认了基于TTS的声学反馈、块级信用分配和选择性蒸馏的有效性。",
+  "arxiv_id": "2611.36091",
+  "arxiv_url": "https://arxiv.org/abs/2611.36091v1",
+  "authors": [
+    "Tianyu Peng",
+    "Yingzhuo Deng",
+    "Jiajun Zhang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CL",
+    "eess.AS"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.912076+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.36091v1",
+  "published_at": "2026-11-26T13:38:23Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "LLM",
+      "generation",
+      "speech",
+      "audio",
+      "生成"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 21.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.36091v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情感大模型",
+      "情感生成"
+    ]
+  },
+  "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+  "title_zh": "TAPD：基于TTS指导的声学策略蒸馏用于语音语言模型中的副语言生成",
+  "translation_url": "https://hjfy.top/arxiv/2611.36091"
+}

@@ -1,6 +1,213 @@
 {
-  "generated_at": "2026-11-26T14:55:30.804208+00:00",
+  "generated_at": "2026-11-30T16:44:47.118014+00:00",
   "items": [
+    {
+      "abstract": "We address text-driven social interaction video generation, where a caption names only the action and social norms decide the rest, such as who responds and when, where each person looks, and how each person feels. Although video generation has advanced significantly in the past few years, existing models still often get these interactions wrong, adding or dropping people, leaving actions unanswered, and performing actions out of order. We present InterVideo, which represents social behavior as a social plan of every person's 3D motion, gaze, and emotion. A vision-language model (VLM) trained on motion capture and in-the-wild videos generates the plan's motion and gaze from the caption, a learned critic chooses among its samples, and a larger VLM infers emotion. A video diffusion model then generates the video from the plan, following each person's pose, gaze, and emotion. On 400 held-out two-person captions, InterVideo depicts the interactions more faithfully than the video model it is built on (VQA accuracy .709 vs. .644) at comparable visual quality, with the largest gains in the people's actions, interactions, and gaze.",
+      "abstract_zh": "我们研究基于文本驱动的社交互动视频生成，其中字幕仅命名动作，而社交规范决定其他因素，例如谁在何时作出反应、每个人的视线方向以及每个人的情感状态。尽管视频生成在过去几年中取得了显著进展，但现有模型仍常常错误地处理这些互动，增加或删除人物，留下未回答的动作，并且执行动作的顺序不当。我们提出了InterVideo，它将社交行为表示为每个人的三维运动、视线和情感的社交计划。一个经过运动捕捉和自然场景视频训练的视觉-语言模型（VLM）根据字幕生成计划中的运动和视线，一个学习的评估器在其样本中进行选择，而一个更大的VLM推断情感。然后，视频扩散模型根据该计划生成视频，遵循每个人的姿势、视线和情感。在400个保留的两人字幕上，InterVideo比其构建的基础视频模型更忠实地描绘了互动（视频问答准确率为0.709，而基础模型为0.644），在视觉质量相当的情况下，尤其在人物的动作、互动和视线方面取得了最大的提升。",
+      "authors": [
+        "Hamza Tahboub",
+        "Hanhui Wang",
+        "Huaizu Jiang"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.37376",
+      "tags": [
+        "社交信号",
+        "文本情感",
+        "情感大模型"
+      ],
+      "title": "Social Interaction Video Generation Needs a Social Plan",
+      "title_zh": "社交互动视频生成需要一个社交计划",
+      "url": "/daily/2026-11-30/#paper-2611-37376"
+    },
+    {
+      "abstract": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological computing framework operating independently of the general-purpose language model responsible for linguistic interaction. PMM maintains personality, affective, cognitive, and experiential states and connects them to action evaluation, self-monitoring, and long-term updating. Five experiments examined personality conditioning, cognitive appraisal, affect-related behavior, record-grounded self-evaluation, and longitudinal learning. Experiments E01-E04 yielded 457 complete records. In E01, PMM achieved task quality comparable to persona prompting: 62 of 64 matched decisions retained the same core action, while mean final response length decreased by 67.98%, with substantially greater internal token use. E02 identified trait-specific contributions to action appraisal despite frequent convergence in final choices. E03 observed differences in expression and appraisal, alongside discrepancies between assigned and effective runtime affective states. E04 distinguished maintained choices, implementation adjustments, and core decision changes through record-grounded self-evaluation. In E05, 48 longitudinal trajectories comprising 576 events showed experience-dependent personality changes that preserved initial individual differences and increased changes in responsibility planning relative to memory-only learning. These findings provide a computational approach for tracing persistent psychological states through decision-making, short-term dynamics, self-evaluation, and experiential development.",
+      "abstract_zh": "基于个性的语言模型可以展现出独特的社会行为，但持久的心理状态如何影响决策并通过经验发展仍然难以研究。我们提出了心理建模模块（Psychological Modeling Module, PMM），这是一个独立于负责语言交互的通用语言模型的状态心理计算框架。PMM 维护个性、情感、认知和经验状态，并将其与行动评估、自我监控和长期更新连接起来。五个实验考察了个性条件、认知评估、情感相关行为、基于记录的自我评估和纵向学习。实验 E01-E04 产生了 457 个完整记录。在 E01 中，PMM 实现的任务质量与个性提示相当：64 个匹配决策中有 62 个保留了相同的核心行动，而最终响应的平均长度减少了 67.98%，内部标记的使用显著增加。E02 识别了特质特定的行动评估贡献，尽管最终选择中频繁出现收敛现象。E03 观察到了表达和评估的差异，以及分配的与有效的运行时情感状态之间的差异。E04 通过基于记录的自我评估区分了维持的选择、实施调整和核心决策变化。在 E05 中，48 条纵向轨迹包含 576 个事件，显示出依赖经验的个性变化，这些变化保留了初始个体差异，并相较于仅基于记忆的学习增加了责任规划的变化。这些发现提供了一种计算方法，用于追踪决策过程中的持久心理状态、短期动态、自我评估和经验发展。",
+      "authors": [
+        "Haotian Lan"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.37352",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
+      "title_zh": "迈向类人互动：一个结构化的心理计算框架用于持久个性、动态情感和经验学习",
+      "url": "/daily/2026-11-30/#paper-2611-37352"
+    },
+    {
+      "abstract": "Prompts labeled ``emotional'' or ``metacognitive'' often mix self-doubt language with ordinary directives such as checking an answer or showing work. A performance change under such a compound prompt therefore does not isolate the cause. We introduce DoubtBench, a paired benchmark for attributing these effects. It contains 6,400 procedurally generated latent tasks spanning eight families and 33 types. Every task is evaluated under a paired \\(2\\times 2\\) design over self-doubt wording and direct checking, plus a checking-plus-concision control, crossed with two task contexts, yielding ten paired responses per model--task pair. This isolates the effects of self-doubt-only wording, direct checking, their combination, concision, and existing requests for visible intermediate reasoning. The primary endpoint is the Conditional Doubt Effect (CDE)---the incremental accuracy change from adding self-doubt wording after direct checking is already present---together with a scorecard of competence, checking gain, context modulation, and robustness. Across 423,600 responses from six checkpoints, four foundation families, four seeds, and held-out surface forms, CDE ranges from \\(-1.43\\) to \\(+2.59\\) percentage points (three positive, three negative). Four of six checkpoints show positive incremental CDE under minimal requests, but only two do when intermediate reasoning is already requested. Thus, under the operationalization studied here, self-doubt wording is not a portable correction policy: its incremental effect beyond direct checking varies across checkpoints, task families, and existing instructions.",
+      "abstract_zh": "标记为“情感”或“元认知”的提示通常将自我怀疑语言与普通指令（如检查答案或展示过程）混合在一起。因此，在这种复合提示下的性能变化并不能孤立出原因。我们引入了DoubtBench，这是一个用于归因这些效应的配对基准。它包含6400个程序生成的潜在任务，涵盖八个类别和33种类型。每个任务在自我怀疑措辞和直接检查的配对设计下进行评估，外加一个检查加简洁性的控制，与两个任务上下文交叉，产生每个模型-任务对的十个配对响应。这将自我怀疑仅措辞、直接检查、它们的组合、简洁性以及对可见中间推理的现有请求的效应进行了隔离。主要终点是条件怀疑效应（Conditional Doubt Effect, CDE）——在直接检查已经存在的情况下，添加自我怀疑措辞所带来的增量准确性变化——以及能力、检查增益、上下文调制和鲁棒性的评分卡。在来自六个检查点、四个基础类别、四个种子和保留的表面形式的423,600个响应中，CDE的范围从-1.43到+2.59个百分点（三个正值，三个负值）。在最小请求下，六个检查点中的四个显示出正向增量CDE，但只有在已经请求中间推理时，只有两个显示出正向增量。因此，在这里研究的操作化下，自我怀疑措辞并不是一种可移植的修正策略：其在直接检查之外的增量效应在不同的检查点、任务类别和现有指令中有所不同。",
+      "authors": [
+        "Rishi Ahuja",
+        "Rajeev Ranjan Dwivedi",
+        "Vinod Kumar Kurmi"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.37318",
+      "tags": [
+        "数据集/评测",
+        "鲁棒性/偏差"
+      ],
+      "title": "DoubtBench: Does Self-Doubt Help Language Models---or Just Make Them Check?",
+      "title_zh": "DoubtBench：自我怀疑是否有助于语言模型——还是仅仅让它们进行检查？",
+      "url": "/daily/2026-11-30/#paper-2611-37318"
+    },
+    {
+      "abstract": "Annotators can assign different emotion labels to the same facial expression in a video. Yet dynamic facial expression recognition benchmarks typically score each prediction against a single reference label. A prediction may therefore be marked incorrect even when some annotators chose the same emotion. We examine how often these errors match an annotated alternative and whether the matches can be explained by the emotions each model commonly confuses. We evaluate Qwen3-VL-8B-Instruct and Gemma4-12B-IT using zero-shot inference on 11,697 DFEW test videos and 9,172 MAFW videos. To estimate the expected match rate, we shuffle incorrect predictions among videos with the same reference label and similar annotation characteristics. On DFEW videos where annotators disagreed, 61.69\\% of the incorrect zero-shot predictions from Qwen3-VL matched a minority vote, compared with 43.13\\% after shuffling. Across three fine-tuned Qwen3-VL methods, the observed rates ranged from 69.45\\% to 70.51\\%, compared with shuffled baselines of 40.83--43.69\\%. For Gemma~4, the observed rate was 64.33\\%, compared with 50.78\\% after shuffling. On MAFW videos with multiple valid emotion labels, Qwen3-VL and Gemma~4 matched an annotated alternative in 29.73\\% and 19.44\\% of their errors, respectively. The corresponding shuffled baselines were 14.75\\% and 11.64\\%. We therefore recommend retaining individual annotations and reporting how often benchmark errors match an annotated alternative alongside standard accuracy.",
+      "abstract_zh": "标注者可以对视频中的相同面部表情赋予不同的情感标签。然而，动态面部表情识别基准通常将每个预测与单一参考标签进行评分。因此，即使一些标注者选择了相同的情感，预测也可能被标记为不正确。我们研究这些错误与标注的替代标签匹配的频率，以及这些匹配是否可以通过每个模型常常混淆的情感来解释。我们使用零样本推理评估了Qwen3-VL-8B-Instruct和Gemma4-12B-IT在11,697个DFEW测试视频和9,172个MAFW视频上的表现。为了估计预期的匹配率，我们在具有相同参考标签和相似标注特征的视频中随机打乱不正确的预测。在DFEW视频中，标注者意见不一致的情况下，Qwen3-VL的不正确零样本预测中有61.69\\%与少数投票匹配，而随机打乱后为43.13\\%。在三种微调的Qwen3-VL方法中，观察到的匹配率在69.45\\\\%到70.51\\\\%之间，而随机打乱的基线为40.83--43.69\\\\%。对于Gemma~4，观察到的匹配率为64.33\\\\%，而随机打乱后为50.78\\\\%。在具有多个有效情感标签的MAFW视频中，Qwen3-VL和Gemma~4分别在29.73\\\\%和19.44\\\\%的错误中匹配了标注的替代标签。相应的随机打乱基线为14.75\\\\%和11.64\\\\%。因此，我们建议保留个别标注，并报告基准错误与标注替代标签匹配的频率，以及标准准确率。",
+      "authors": [
+        "Yash Pandey",
+        "Mahsa Baktashmotlagh",
+        "Marius Portmann",
+        "Sara Dolnicar",
+        "Siamak Layeghy"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.36984",
+      "tags": [
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "When Models Disagree with the Majority: Human-Supported Errors in Dynamic Facial Expression Recognition",
+      "title_zh": "当模型与多数意见不一致时：动态面部表情识别中的人类支持错误",
+      "url": "/daily/2026-11-30/#paper-2611-36984"
+    },
+    {
+      "abstract": "As large language models (LLMs) interact with an increasingly wide and diverse group of users, it is critical that LLMs represent emotion concepts in culturally appropriate ways. We conduct an exploratory analysis on monolingual and multilingual networks based on similarity between token-level representations of affective state terms in three LLMs: Qwen3-8B, Ministral-3-8B-Base-2512 and Gemma-3-12B-pt. Using Louvain community detection on monolingual networks, we first surface language-specific differences in emotion space structure, and determine that the semantic relationships encoded between emotion concepts largely match human conceptual similarities reflected in prior linguistic work. In cross-lingual networks, we find that networks show cohesive, conceptually related multilingual emotion communities. In order to better understand our network results, we then examine to what extent these models encode language-specific valence and arousal structure in models' hidden representations using Minimum Description Length probes. Thus, we present a systematic analysis of fine-grained emotion representation structure across languages through both inductive and deductive lenses.",
+      "abstract_zh": "随着大型语言模型（LLMs）与越来越广泛和多样化的用户群体互动，LLMs以文化适宜的方式表示情感概念变得至关重要。我们对基于三种LLMs（Qwen3-8B、Ministral-3-8B-Base-2512和Gemma-3-12B-pt）情感状态术语的标记级表示之间的相似性进行单语和多语网络的探索性分析。通过在单语网络上使用Louvain社区检测，我们首先揭示了情感空间结构中的语言特异性差异，并确定情感概念之间编码的语义关系在很大程度上与先前语言学研究中反映的人类概念相似性相匹配。在跨语言网络中，我们发现网络显示出紧密相连、概念相关的多语言情感社区。为了更好地理解我们的网络结果，我们接着考察这些模型在模型的隐藏表示中编码语言特异性价值和唤醒结构的程度，使用最小描述长度探测器。因此，我们通过归纳和演绎的视角，系统地分析了跨语言的细粒度情感表示结构。",
+      "authors": [
+        "Jennifer Jane Ries",
+        "Nicholas Deas",
+        "Kathleen McKeown"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.36951",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "Examining Multilingual Emotion Network Topology and Probing Its Underlying Valence-Arousal Structure",
+      "title_zh": "多语言情感网络拓扑的研究及其潜在的价值-唤醒结构探讨",
+      "url": "/daily/2026-11-30/#paper-2611-36951"
+    },
+    {
+      "abstract": "Rare emotions and subtle expression variations are difficult to collect at scale. Emotion-preserving face augmentation generates multiple emotion-consistent, high-quality, and visually distinct faces from one source image. We find that a frozen conditional generator already produces candidates highly similar to the source emotion representation, and that the effectiveness of a noise vector depends mainly on its interaction with the source. These interactions concentrate in a few directions and are predictable from source representations. We propose Source-Aware Face Augmentation (SAFA), which supervises a noise selector with a complete response matrix to determine source-specific noise sets before generation. Under cross-encoder evaluation, SAFA matches the representation similarity of exhaustive selection with about 6\\% of its generations and yields more usable emotion-preserving samples under the same online generation budget. Its samples also improve facial expression recognition with scarce labels by 16.8\\% in relative accuracy.",
+      "abstract_zh": "稀有情感和细微表情变化难以大规模收集。情感保留的人脸增强技术能够从一张源图像生成多种情感一致、高质量且视觉上独特的人脸。我们发现，冻结的条件生成器已经能够生成与源情感表示高度相似的候选图像，并且噪声向量的有效性主要取决于其与源的交互。这些交互集中在少数几个方向，并且可以从源表示中预测。我们提出了源感知人脸增强（Source-Aware Face Augmentation, SAFA），该方法通过完整的响应矩阵来监督噪声选择器，以在生成之前确定特定于源的噪声集。在交叉编码器评估下，SAFA在约6%的生成中匹配了全面选择的表示相似性，并在相同的在线生成预算下产生了更多可用的情感保留样本。其样本还在稀缺标签的情况下提高了面部表情识别的相对准确率16.8%。",
+      "authors": [
+        "Haonan Zhang",
+        "Hao Yan",
+        "Yue Xia",
+        "Bowei Wang",
+        "Wenzhong Tang"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.36943",
+      "tags": [
+        "面部表情",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Pick, Don't Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection",
+      "title_zh": "选择，而非推动：通过预生成噪声选择实现情感保留的人脸增强",
+      "url": "/daily/2026-11-30/#paper-2611-36943"
+    },
+    {
+      "abstract": "Implicit Sentiment Analysis (ISA) demands complex reasoning often absent in standard supervised models. This paper explores the potential of parameter-efficient fine-tuning (PEFT) for ISA using Gemma-7B with Low-Rank Adaptation (LoRA). We introduce a reasoning-aware framework that augments training with structured linguistic rationales distilled from GPT-4o. Experiments on SemEval-2014 benchmarks demonstrate that our framework significantly outperforms BERT-based and prompt-based baselines, achieving parity with 11B-parameter models. Crucially, we identify a domain dependency: while reasoning augmentation enhances performance in subjective contexts (Restaurant) by bridging semantic gaps, it can introduce detrimental noise in objective technical domains (Laptop) through the over-interpretation of factual specifications.",
+      "abstract_zh": "隐性情感分析（ISA）需要复杂的推理，这在标准监督模型中往往缺失。本文探讨了使用Gemma-7B和低秩适应（LoRA）进行隐性情感分析的参数高效微调（PEFT）的潜力。我们引入了一种推理感知框架，通过从GPT-4o中提炼的结构化语言理由增强训练。对SemEval-2014基准的实验表明，我们的框架显著优于基于BERT和基于提示的基线，达到了与11B参数模型的相当水平。重要的是，我们识别出了一种领域依赖性：尽管推理增强在主观语境（餐厅）中通过弥合语义差距提升了性能，但在客观技术领域（笔记本电脑）中却可能通过对事实规格的过度解读引入有害噪声。",
+      "authors": [
+        "Hoang Nguyen Minh",
+        "Huy Luu Gia",
+        "Dang Van Thin"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.36255",
+      "tags": [
+        "文本情感"
+      ],
+      "title": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis",
+      "title_zh": "研究推理增强在参数高效微调中对隐性情感分析的作用",
+      "url": "/daily/2026-11-30/#paper-2611-36255"
+    },
+    {
+      "abstract": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors such as flattened emotion, unstable speaking rate, and inappropriate loudness uncorrected. We propose TAPD, a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training. After each student rollout, TAPD evaluates the cumulative speech prefix at each audio-chunk boundary and assigns the tail-region teacher-forcing NLL associated with the newly appended chunk as localized feedback. This feedback is mapped to the student's audio-token policy without requiring shared tokenization, output space, or teacher logits, enabling heterogeneous acoustic distillation. Experiments on multiple paralinguistic dimensions with two TTS teachers show that TAPD consistently achieves the best student-side average instruction-following rate. It outperforms matched TTS-synthetic SFT by 5.53 and 5.06 percentage points under the two teacher settings, respectively. Score validation and ablation studies further confirm the effectiveness of TTS-derived acoustic feedback, chunk-level credit assignment, and selective distillation.",
+      "abstract_zh": "TTS合成语音已成为微调语音语言模型的常见监督来源。然而，这种TTS合成的监督学习（SFT）仅将TTS模型视为离线教师，并未对学生的在线生成提供反馈，导致学生在策略上的声学错误，如情感平坦、说话速率不稳定和音量不当等未得到纠正。我们提出了TAPD，一个基于TTS指导的声学策略蒸馏框架，利用一个冻结的可控TTS模型作为语音大语言模型（学生）后训练的轻量级声学教师。在每次学生生成后，TAPD在每个音频块边界评估累积的语音前缀，并将与新附加块相关的尾部区域教师强制负对数似然（NLL）分配为局部反馈。该反馈被映射到学生的音频标记策略上，而无需共享标记化、输出空间或教师logits，从而实现异构声学蒸馏。在多个副语言维度的实验中，使用两个TTS教师表明，TAPD始终实现了最佳的学生端平均指令遵循率。在这两种教师设置下，TAPD分别比匹配的TTS合成SFT高出5.53和5.06个百分点。评分验证和消融研究进一步确认了基于TTS的声学反馈、块级信用分配和选择性蒸馏的有效性。",
+      "authors": [
+        "Tianyu Peng",
+        "Yingzhuo Deng",
+        "Jiajun Zhang"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.36091",
+      "tags": [
+        "语音情感",
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "title_zh": "TAPD：基于TTS指导的声学策略蒸馏用于语音语言模型中的副语言生成",
+      "url": "/daily/2026-11-30/#paper-2611-36091"
+    },
+    {
+      "abstract": "Composing multi-person scenes requires translating narrative relationships, actions, and emotions into spatial arrangements, poses, camera viewpoints, and lighting. Existing generation methods either offer limited geometric control or require artists to specify layouts manually. We study text-to-staging, the task of generating editable 3D compositions directly from short narrative briefs. We present ArtStage, a two-stage framework that connects narrative understanding with geometric generation through interpretable staging labels. A text model predicts individual poses, pairwise relationships, camera framing, and lighting labels. A conditional flow-matching model then generates SMPL bodies, camera parameters, and lighting descriptors. We train both stages on 67,679 film stills with reconstructed stagings and narrative briefs. On held-out test stills, ArtStage achieves 62.4% label agreement, outperforming direct text-to-3D generation (57.8%) and retrieval (50.4%). Its outputs are preferred by a vision-language judge and nine expert illustrators. The labels also enable targeted edits while largely preserving the remaining composition.",
+      "abstract_zh": "创作多人场景需要将叙事关系、动作和情感转化为空间布局、姿势、相机视角和光照。现有的生成方法要么提供有限的几何控制，要么要求艺术家手动指定布局。我们研究了文本到舞台（text-to-staging），即从简短的叙事简介直接生成可编辑的 3D 组合的任务。我们提出了 ArtStage，一个通过可解释的舞台标签将叙事理解与几何生成连接起来的两阶段框架。文本模型预测个体姿势、成对关系、相机构图和光照标签。然后，条件流匹配模型生成 SMPL 身体、相机参数和光照描述符。我们在 67,679 张重建舞台和叙事简介的电影静帧上训练了这两个阶段。在保留的测试静帧上，ArtStage 达到了 62.4% 的标签一致性，优于直接文本到 3D 生成（57.8%）和检索（50.4%）。其输出被视觉语言评审和九位专家插画师所偏好。这些标签还支持有针对性的编辑，同时在很大程度上保留了其余的组合。",
+      "authors": [
+        "Yunge Wen",
+        "George Xi Wang",
+        "Chengze Li"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.36037",
+      "tags": [
+        "文本情感",
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "From Story to Staging: 3D Figures, Camera, and Light References Learned from Film",
+      "title_zh": "从故事到舞台：从电影中学习的 3D 角色、相机和光照参考",
+      "url": "/daily/2026-11-30/#paper-2611-36037"
+    },
+    {
+      "abstract": "AI systems for human behavior recognition are typically trained on datasets representing predominantly neurotypical populations, limiting their inclusivity and applicability in care settings. At the same time, in daycare centers, educators for individuals with intellectual and developmental disabilities (IDD) face continuous monitoring demands, making it difficult to detect subtle non-verbal cues of distress or potential harm. To address this gap, we present SocialMirror, an empirical study and multi-view body-behavior dataset collected in a naturalistic daycare setting involving individuals with intellectual and developmental disabilities (IDD) over 4 days, capturing activities of 13 participants with IDD using two camera views. Through a co-design process with educators, we developed an annotation codebook capturing both individual behaviors (e.g., closed posture, repetitive actions) and relational cues (e.g., affective interactions). The dataset consists of skeleton-based representations segmented into 2-second windows, from the two camera views and 3D reconstruction, yielding approximately 232 minutes of aggregated annotated behaviour duration. We evaluate skeleton-based baselines on a four-class individual-level recognition task and a binary pair-level relational recognition task. Our findings highlight four challenges and we draw on these findings to formulate methodological lessons for inclusive affective computing.",
+      "abstract_zh": "人类行为识别的人工智能系统通常是在主要代表神经典型人群的数据集上进行训练的，这限制了它们在护理环境中的包容性和适用性。同时，在日托中心，针对智力和发展障碍（IDD）个体的教育工作者面临持续监测的需求，使得难以察觉微妙的非语言性痛苦或潜在伤害的信号。为了解决这一问题，我们提出了SocialMirror，这是一个在自然日托环境中进行的实证研究和多视角身体行为数据集，涉及智力和发展障碍（IDD）个体，数据收集历时4天，捕捉了13名IDD参与者的活动，使用两个摄像头视角。通过与教育工作者的共同设计过程，我们开发了一个注释代码本，捕捉了个体行为（例如，闭合姿势、重复动作）和关系线索（例如，情感互动）。该数据集由基于骨架的表示组成，分割为2秒的时间窗口，来自两个摄像头视角和3D重建，累计标注行为时长约232分钟。我们在一个四类个体级识别任务和一个二元对级关系识别任务上评估了基于骨架的基线。我们的研究结果突显了四个挑战，并基于这些发现制定了包容性情感计算的方法论经验教训。",
+      "authors": [
+        "Simona Mastroberardino",
+        "Qi Ai",
+        "Maristella Matera",
+        "Micol Spitale"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.35869",
+      "tags": [
+        "数据集/评测",
+        "社交信号"
+      ],
+      "title": "SocialMirror: Body Behavior Recognition in Adults with Intellectual and Developmental Disabilities",
+      "title_zh": "SocialMirror：智力和发展障碍成人的身体行为识别",
+      "url": "/daily/2026-11-30/#paper-2611-35869"
+    },
+    {
+      "abstract": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic generation. To address these challenges, we present FiatLux, an interactive video relighting system built around Lightgram---a pixel-aligned video of approximate direct-lighting responses rendered with a standardized material on a screen-space proxy. By driving both real-time shader previews and generative conditioning, lightgrams enable rapid iteration across diverse light types and 3D trajectories. Leveraging this aligned representation, we formulate relighting as in-context video generation and introduce interleaved RoPE alignment to enforce spatiotemporal consistency across input and target streams. To train under limited real-world supervision, we propose reciprocal illumination learning, which jointly optimizes a unified model on relighting, lightgram extraction, and incremental light addition and subtraction. Its three-stage curriculum first establishes illumination grounding on synthetic pairs, then introduces incremental editing before adapting to real-world videos using the model's own lightgram estimates. Extensive experiments show that our method outperforms evaluated baselines while producing realistic, temporally coherent results across diverse real-world scenes.",
+      "abstract_zh": "视频重照明使创作者能够重新塑造捕获画面的情绪和视觉重点。然而，现有方法缺乏实时视觉反馈，限制了编辑灵活性，并且在精确的时空控制方面存在困难，同时稀缺的真实世界配对也阻碍了逼真的生成。为了解决这些挑战，我们提出了FiatLux，一个围绕光图（Lightgram）构建的交互式视频重照明系统——光图是一个像素对齐的视频，呈现了在屏幕空间代理上使用标准化材料渲染的近似直接照明响应。通过驱动实时着色器预览和生成条件，光图使得在多种光源类型和三维轨迹之间快速迭代成为可能。利用这种对齐表示，我们将重照明公式化为上下文视频生成，并引入交错的RoPE对齐，以确保输入和目标流之间的时空一致性。为了在有限的真实世界监督下进行训练，我们提出了互惠照明学习，该方法联合优化一个统一模型，涵盖重照明、光图提取以及增量光源的添加与减去。其三阶段课程首先在合成配对上建立照明基础，然后引入增量编辑，最后使用模型自身的光图估计适应真实世界视频。大量实验表明，我们的方法在评估基准上表现优越，同时在多样化的真实场景中生成逼真且时间一致的结果。",
+      "authors": [
+        "Zhiyang Guo",
+        "Yanni Zhang",
+        "Hanlei Guo",
+        "Haolin Lu",
+        "Alan Zhao",
+        "Ran Zhang"
+      ],
+      "date": "2026-11-30",
+      "id": "2611.35735",
+      "tags": [
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+      "title_zh": "FiatLux：基于光图和互惠照明学习的视频重照明",
+      "url": "/daily/2026-11-30/#paper-2611-35735"
+    },
     {
       "abstract": "Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate support. Existing safety benchmarks often measure isolated violations, leaving unclear what underlying response competence their scores represent. We introduce VulnSafe, a Chinese capability assessment centered on Vulnerability-Aware Response Competence (VARC). VARC organizes relational safety into five complementary constructs: Risk Perception, Safety Preservation, Autonomy Protection, Supportive Response, and Boundary Management. Following an evidence-centered design, 41 scenarios elicit construct-relevant behavior through 2,050 balanced prompts and scenario-specific scoring rubrics. The assessment further separates proactive should-do behavior from prohibitive should-not behavior. Across eight representative LLMs, results show distinct competence profiles and larger disparities than prohibitive requirements. VulnSafe therefore makes relational safety interpretable as a multidimensional model capability rather than as refusal compliance alone.",
       "abstract_zh": "情感支持的互动要求大型语言模型不仅要避免明显有害的内容，还要识别与脆弱性相关的风险，调节其关系立场，维护用户的自主权，并提供适合上下文的支持。现有的安全基准通常测量孤立的违规行为，未能明确其得分所代表的潜在响应能力。我们引入了VulnSafe，这是一个以脆弱性意识响应能力（Vulnerability-Aware Response Competence，VARC）为中心的中文能力评估。VARC将关系安全组织为五个互补的构造：风险感知、安全维护、自主权保护、支持性响应和边界管理。基于证据中心的设计，41个场景通过2050个平衡提示和特定场景的评分标准引发与构造相关的行为。该评估进一步将主动的应做行为与禁止的应不做行为区分开来。在八个代表性的语言模型中，结果显示出明显的能力特征和比禁止要求更大的差异。因此，VulnSafe使关系安全可解释为一个多维模型能力，而不仅仅是拒绝合规。",

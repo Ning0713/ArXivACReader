@@ -1,0 +1,49 @@
+{
+  "abstract": "Implicit Sentiment Analysis (ISA) demands complex reasoning often absent in standard supervised models. This paper explores the potential of parameter-efficient fine-tuning (PEFT) for ISA using Gemma-7B with Low-Rank Adaptation (LoRA). We introduce a reasoning-aware framework that augments training with structured linguistic rationales distilled from GPT-4o. Experiments on SemEval-2014 benchmarks demonstrate that our framework significantly outperforms BERT-based and prompt-based baselines, achieving parity with 11B-parameter models. Crucially, we identify a domain dependency: while reasoning augmentation enhances performance in subjective contexts (Restaurant) by bridging semantic gaps, it can introduce detrimental noise in objective technical domains (Laptop) through the over-interpretation of factual specifications.",
+  "abstract_zh": "隐性情感分析（ISA）需要复杂的推理，这在标准监督模型中往往缺失。本文探讨了使用Gemma-7B和低秩适应（LoRA）进行隐性情感分析的参数高效微调（PEFT）的潜力。我们引入了一种推理感知框架，通过从GPT-4o中提炼的结构化语言理由增强训练。对SemEval-2014基准的实验表明，我们的框架显著优于基于BERT和基于提示的基线，达到了与11B参数模型的相当水平。重要的是，我们识别出了一种领域依赖性：尽管推理增强在主观语境（餐厅）中通过弥合语义差距提升了性能，但在客观技术领域（笔记本电脑）中却可能通过对事实规格的过度解读引入有害噪声。",
+  "arxiv_id": "2611.36255",
+  "arxiv_url": "https://arxiv.org/abs/2611.36255v1",
+  "authors": [
+    "Hoang Nguyen Minh",
+    "Huy Luu Gia",
+    "Dang Van Thin"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.912509+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.36255v1",
+  "published_at": "2026-11-26T15:34:53Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "sentiment analysis",
+      "情感分析",
+      "reasoning",
+      "识别",
+      "推理"
+    ],
+    "reasons": [
+      "明确的情感计算任务"
+    ],
+    "score": 65.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.36255v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": []
+  },
+  "title": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis",
+  "title_zh": "研究推理增强在参数高效微调中对隐性情感分析的作用",
+  "translation_url": "https://hjfy.top/arxiv/2611.36255"
+}

@@ -1,0 +1,51 @@
+{
+  "abstract": "Prompts labeled ``emotional'' or ``metacognitive'' often mix self-doubt language with ordinary directives such as checking an answer or showing work. A performance change under such a compound prompt therefore does not isolate the cause. We introduce DoubtBench, a paired benchmark for attributing these effects. It contains 6,400 procedurally generated latent tasks spanning eight families and 33 types. Every task is evaluated under a paired \\(2\\times 2\\) design over self-doubt wording and direct checking, plus a checking-plus-concision control, crossed with two task contexts, yielding ten paired responses per model--task pair. This isolates the effects of self-doubt-only wording, direct checking, their combination, concision, and existing requests for visible intermediate reasoning. The primary endpoint is the Conditional Doubt Effect (CDE)---the incremental accuracy change from adding self-doubt wording after direct checking is already present---together with a scorecard of competence, checking gain, context modulation, and robustness. Across 423,600 responses from six checkpoints, four foundation families, four seeds, and held-out surface forms, CDE ranges from \\(-1.43\\) to \\(+2.59\\) percentage points (three positive, three negative). Four of six checkpoints show positive incremental CDE under minimal requests, but only two do when intermediate reasoning is already requested. Thus, under the operationalization studied here, self-doubt wording is not a portable correction policy: its incremental effect beyond direct checking varies across checkpoints, task families, and existing instructions.",
+  "abstract_zh": "标记为“情感”或“元认知”的提示通常将自我怀疑语言与普通指令（如检查答案或展示过程）混合在一起。因此，在这种复合提示下的性能变化并不能孤立出原因。我们引入了DoubtBench，这是一个用于归因这些效应的配对基准。它包含6400个程序生成的潜在任务，涵盖八个类别和33种类型。每个任务在自我怀疑措辞和直接检查的配对设计下进行评估，外加一个检查加简洁性的控制，与两个任务上下文交叉，产生每个模型-任务对的十个配对响应。这将自我怀疑仅措辞、直接检查、它们的组合、简洁性以及对可见中间推理的现有请求的效应进行了隔离。主要终点是条件怀疑效应（Conditional Doubt Effect, CDE）——在直接检查已经存在的情况下，添加自我怀疑措辞所带来的增量准确性变化——以及能力、检查增益、上下文调制和鲁棒性的评分卡。在来自六个检查点、四个基础类别、四个种子和保留的表面形式的423,600个响应中，CDE的范围从-1.43到+2.59个百分点（三个正值，三个负值）。在最小请求下，六个检查点中的四个显示出正向增量CDE，但只有在已经请求中间推理时，只有两个显示出正向增量。因此，在这里研究的操作化下，自我怀疑措辞并不是一种可移植的修正策略：其在直接检查之外的增量效应在不同的检查点、任务类别和现有指令中有所不同。",
+  "arxiv_id": "2611.37318",
+  "arxiv_url": "https://arxiv.org/abs/2611.37318v1",
+  "authors": [
+    "Rishi Ahuja",
+    "Rajeev Ranjan Dwivedi",
+    "Vinod Kumar Kurmi"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.906383+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.37318v1",
+  "published_at": "2026-11-27T11:51:59Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "reasoning",
+      "benchmark",
+      "推理",
+      "生成"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.37318v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "鲁棒性/偏差"
+    ]
+  },
+  "title": "DoubtBench: Does Self-Doubt Help Language Models---or Just Make Them Check?",
+  "title_zh": "DoubtBench：自我怀疑是否有助于语言模型——还是仅仅让它们进行检查？",
+  "translation_url": "https://hjfy.top/arxiv/2611.37318"
+}

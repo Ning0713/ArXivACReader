@@ -1,0 +1,54 @@
+{
+  "abstract": "AI systems for human behavior recognition are typically trained on datasets representing predominantly neurotypical populations, limiting their inclusivity and applicability in care settings. At the same time, in daycare centers, educators for individuals with intellectual and developmental disabilities (IDD) face continuous monitoring demands, making it difficult to detect subtle non-verbal cues of distress or potential harm. To address this gap, we present SocialMirror, an empirical study and multi-view body-behavior dataset collected in a naturalistic daycare setting involving individuals with intellectual and developmental disabilities (IDD) over 4 days, capturing activities of 13 participants with IDD using two camera views. Through a co-design process with educators, we developed an annotation codebook capturing both individual behaviors (e.g., closed posture, repetitive actions) and relational cues (e.g., affective interactions). The dataset consists of skeleton-based representations segmented into 2-second windows, from the two camera views and 3D reconstruction, yielding approximately 232 minutes of aggregated annotated behaviour duration. We evaluate skeleton-based baselines on a four-class individual-level recognition task and a binary pair-level relational recognition task. Our findings highlight four challenges and we draw on these findings to formulate methodological lessons for inclusive affective computing.",
+  "abstract_zh": "人类行为识别的人工智能系统通常是在主要代表神经典型人群的数据集上进行训练的，这限制了它们在护理环境中的包容性和适用性。同时，在日托中心，针对智力和发展障碍（IDD）个体的教育工作者面临持续监测的需求，使得难以察觉微妙的非语言性痛苦或潜在伤害的信号。为了解决这一问题，我们提出了SocialMirror，这是一个在自然日托环境中进行的实证研究和多视角身体行为数据集，涉及智力和发展障碍（IDD）个体，数据收集历时4天，捕捉了13名IDD参与者的活动，使用两个摄像头视角。通过与教育工作者的共同设计过程，我们开发了一个注释代码本，捕捉了个体行为（例如，闭合姿势、重复动作）和关系线索（例如，情感互动）。该数据集由基于骨架的表示组成，分割为2秒的时间窗口，来自两个摄像头视角和3D重建，累计标注行为时长约232分钟。我们在一个四类个体级识别任务和一个二元对级关系识别任务上评估了基于骨架的基线。我们的研究结果突显了四个挑战，并基于这些发现制定了包容性情感计算的方法论经验教训。",
+  "arxiv_id": "2611.35869",
+  "arxiv_url": "https://arxiv.org/abs/2611.35869v1",
+  "authors": [
+    "Simona Mastroberardino",
+    "Qi Ai",
+    "Maristella Matera",
+    "Micol Spitale"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.873186+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.35869v1",
+  "published_at": "2026-11-26T10:26:04Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective computing",
+      "情感计算",
+      "affective",
+      "recognition",
+      "dataset",
+      "识别"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 71.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.35869v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "社交信号"
+    ]
+  },
+  "title": "SocialMirror: Body Behavior Recognition in Adults with Intellectual and Developmental Disabilities",
+  "title_zh": "SocialMirror：智力和发展障碍成人的身体行为识别",
+  "translation_url": "https://hjfy.top/arxiv/2611.35869"
+}

@@ -1,0 +1,52 @@
+{
+  "abstract": "Composing multi-person scenes requires translating narrative relationships, actions, and emotions into spatial arrangements, poses, camera viewpoints, and lighting. Existing generation methods either offer limited geometric control or require artists to specify layouts manually. We study text-to-staging, the task of generating editable 3D compositions directly from short narrative briefs. We present ArtStage, a two-stage framework that connects narrative understanding with geometric generation through interpretable staging labels. A text model predicts individual poses, pairwise relationships, camera framing, and lighting labels. A conditional flow-matching model then generates SMPL bodies, camera parameters, and lighting descriptors. We train both stages on 67,679 film stills with reconstructed stagings and narrative briefs. On held-out test stills, ArtStage achieves 62.4% label agreement, outperforming direct text-to-3D generation (57.8%) and retrieval (50.4%). Its outputs are preferred by a vision-language judge and nine expert illustrators. The labels also enable targeted edits while largely preserving the remaining composition.",
+  "abstract_zh": "创作多人场景需要将叙事关系、动作和情感转化为空间布局、姿势、相机视角和光照。现有的生成方法要么提供有限的几何控制，要么要求艺术家手动指定布局。我们研究了文本到舞台（text-to-staging），即从简短的叙事简介直接生成可编辑的 3D 组合的任务。我们提出了 ArtStage，一个通过可解释的舞台标签将叙事理解与几何生成连接起来的两阶段框架。文本模型预测个体姿势、成对关系、相机构图和光照标签。然后，条件流匹配模型生成 SMPL 身体、相机参数和光照描述符。我们在 67,679 张重建舞台和叙事简介的电影静帧上训练了这两个阶段。在保留的测试静帧上，ArtStage 达到了 62.4% 的标签一致性，优于直接文本到 3D 生成（57.8%）和检索（50.4%）。其输出被视觉语言评审和九位专家插画师所偏好。这些标签还支持有针对性的编辑，同时在很大程度上保留了其余的组合。",
+  "arxiv_id": "2611.36037",
+  "arxiv_url": "https://arxiv.org/abs/2611.36037v1",
+  "authors": [
+    "Yunge Wen",
+    "George Xi Wang",
+    "Chengze Li"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.875244+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.36037v1",
+  "published_at": "2026-11-26T13:00:10Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotions",
+      "vision language",
+      "generation",
+      "预测",
+      "生成"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.36037v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": [
+      "情感大模型",
+      "情感生成"
+    ]
+  },
+  "title": "From Story to Staging: 3D Figures, Camera, and Light References Learned from Film",
+  "title_zh": "从故事到舞台：从电影中学习的 3D 角色、相机和光照参考",
+  "translation_url": "https://hjfy.top/arxiv/2611.36037"
+}

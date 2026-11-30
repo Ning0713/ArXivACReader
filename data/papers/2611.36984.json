@@ -1,0 +1,64 @@
+{
+  "abstract": "Annotators can assign different emotion labels to the same facial expression in a video. Yet dynamic facial expression recognition benchmarks typically score each prediction against a single reference label. A prediction may therefore be marked incorrect even when some annotators chose the same emotion. We examine how often these errors match an annotated alternative and whether the matches can be explained by the emotions each model commonly confuses. We evaluate Qwen3-VL-8B-Instruct and Gemma4-12B-IT using zero-shot inference on 11,697 DFEW test videos and 9,172 MAFW videos. To estimate the expected match rate, we shuffle incorrect predictions among videos with the same reference label and similar annotation characteristics. On DFEW videos where annotators disagreed, 61.69\\% of the incorrect zero-shot predictions from Qwen3-VL matched a minority vote, compared with 43.13\\% after shuffling. Across three fine-tuned Qwen3-VL methods, the observed rates ranged from 69.45\\% to 70.51\\%, compared with shuffled baselines of 40.83--43.69\\%. For Gemma~4, the observed rate was 64.33\\%, compared with 50.78\\% after shuffling. On MAFW videos with multiple valid emotion labels, Qwen3-VL and Gemma~4 matched an annotated alternative in 29.73\\% and 19.44\\% of their errors, respectively. The corresponding shuffled baselines were 14.75\\% and 11.64\\%. We therefore recommend retaining individual annotations and reporting how often benchmark errors match an annotated alternative alongside standard accuracy.",
+  "abstract_zh": "标注者可以对视频中的相同面部表情赋予不同的情感标签。然而，动态面部表情识别基准通常将每个预测与单一参考标签进行评分。因此，即使一些标注者选择了相同的情感，预测也可能被标记为不正确。我们研究这些错误与标注的替代标签匹配的频率，以及这些匹配是否可以通过每个模型常常混淆的情感来解释。我们使用零样本推理评估了Qwen3-VL-8B-Instruct和Gemma4-12B-IT在11,697个DFEW测试视频和9,172个MAFW视频上的表现。为了估计预期的匹配率，我们在具有相同参考标签和相似标注特征的视频中随机打乱不正确的预测。在DFEW视频中，标注者意见不一致的情况下，Qwen3-VL的不正确零样本预测中有61.69\\%与少数投票匹配，而随机打乱后为43.13\\%。在三种微调的Qwen3-VL方法中，观察到的匹配率在69.45\\\\%到70.51\\\\%之间，而随机打乱的基线为40.83--43.69\\\\%。对于Gemma~4，观察到的匹配率为64.33\\\\%，而随机打乱后为50.78\\\\%。在具有多个有效情感标签的MAFW视频中，Qwen3-VL和Gemma~4分别在29.73\\\\%和19.44\\\\%的错误中匹配了标注的替代标签。相应的随机打乱基线为14.75\\\\%和11.64\\\\%。因此，我们建议保留个别标注，并报告基准错误与标注替代标签匹配的频率，以及标准准确率。",
+  "arxiv_id": "2611.36984",
+  "arxiv_url": "https://arxiv.org/abs/2611.36984v1",
+  "authors": [
+    "Yash Pandey",
+    "Mahsa Baktashmotlagh",
+    "Marius Portmann",
+    "Sara Dolnicar",
+    "Siamak Layeghy"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.HC"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.884071+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.36984v1",
+  "published_at": "2026-11-27T06:47:32Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "facial expression recognition",
+      "表情识别",
+      "MAFW",
+      "DFEW",
+      "emotion",
+      "emotions",
+      "recognition",
+      "prediction",
+      "benchmark",
+      "识别",
+      "预测",
+      "推理"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 100.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.36984v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "面部表情",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "When Models Disagree with the Majority: Human-Supported Errors in Dynamic Facial Expression Recognition",
+  "title_zh": "当模型与多数意见不一致时：动态面部表情识别中的人类支持错误",
+  "translation_url": "https://hjfy.top/arxiv/2611.36984"
+}

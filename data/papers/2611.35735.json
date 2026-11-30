@@ -1,0 +1,53 @@
+{
+  "abstract": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic generation. To address these challenges, we present FiatLux, an interactive video relighting system built around Lightgram---a pixel-aligned video of approximate direct-lighting responses rendered with a standardized material on a screen-space proxy. By driving both real-time shader previews and generative conditioning, lightgrams enable rapid iteration across diverse light types and 3D trajectories. Leveraging this aligned representation, we formulate relighting as in-context video generation and introduce interleaved RoPE alignment to enforce spatiotemporal consistency across input and target streams. To train under limited real-world supervision, we propose reciprocal illumination learning, which jointly optimizes a unified model on relighting, lightgram extraction, and incremental light addition and subtraction. Its three-stage curriculum first establishes illumination grounding on synthetic pairs, then introduces incremental editing before adapting to real-world videos using the model's own lightgram estimates. Extensive experiments show that our method outperforms evaluated baselines while producing realistic, temporally coherent results across diverse real-world scenes.",
+  "abstract_zh": "视频重照明使创作者能够重新塑造捕获画面的情绪和视觉重点。然而，现有方法缺乏实时视觉反馈，限制了编辑灵活性，并且在精确的时空控制方面存在困难，同时稀缺的真实世界配对也阻碍了逼真的生成。为了解决这些挑战，我们提出了FiatLux，一个围绕光图（Lightgram）构建的交互式视频重照明系统——光图是一个像素对齐的视频，呈现了在屏幕空间代理上使用标准化材料渲染的近似直接照明响应。通过驱动实时着色器预览和生成条件，光图使得在多种光源类型和三维轨迹之间快速迭代成为可能。利用这种对齐表示，我们将重照明公式化为上下文视频生成，并引入交错的RoPE对齐，以确保输入和目标流之间的时空一致性。为了在有限的真实世界监督下进行训练，我们提出了互惠照明学习，该方法联合优化一个统一模型，涵盖重照明、光图提取以及增量光源的添加与减去。其三阶段课程首先在合成配对上建立照明基础，然后引入增量编辑，最后使用模型自身的光图估计适应真实世界视频。大量实验表明，我们的方法在评估基准上表现优越，同时在多样化的真实场景中生成逼真且时间一致的结果。",
+  "arxiv_id": "2611.35735",
+  "arxiv_url": "https://arxiv.org/abs/2611.35735v1",
+  "authors": [
+    "Zhiyang Guo",
+    "Yanni Zhang",
+    "Hanlei Guo",
+    "Haolin Lu",
+    "Alan Zhao",
+    "Ran Zhang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.871967+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.35735v1",
+  "published_at": "2026-11-26T08:17:33Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "mood",
+      "情绪",
+      "generation",
+      "生成"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.35735v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感生成",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+  "title_zh": "FiatLux：基于光图和互惠照明学习的视频重照明",
+  "translation_url": "https://hjfy.top/arxiv/2611.35735"
+}

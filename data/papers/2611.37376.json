@@ -1,0 +1,53 @@
+{
+  "abstract": "We address text-driven social interaction video generation, where a caption names only the action and social norms decide the rest, such as who responds and when, where each person looks, and how each person feels. Although video generation has advanced significantly in the past few years, existing models still often get these interactions wrong, adding or dropping people, leaving actions unanswered, and performing actions out of order. We present InterVideo, which represents social behavior as a social plan of every person's 3D motion, gaze, and emotion. A vision-language model (VLM) trained on motion capture and in-the-wild videos generates the plan's motion and gaze from the caption, a learned critic chooses among its samples, and a larger VLM infers emotion. A video diffusion model then generates the video from the plan, following each person's pose, gaze, and emotion. On 400 held-out two-person captions, InterVideo depicts the interactions more faithfully than the video model it is built on (VQA accuracy .709 vs. .644) at comparable visual quality, with the largest gains in the people's actions, interactions, and gaze.",
+  "abstract_zh": "我们研究基于文本驱动的社交互动视频生成，其中字幕仅命名动作，而社交规范决定其他因素，例如谁在何时作出反应、每个人的视线方向以及每个人的情感状态。尽管视频生成在过去几年中取得了显著进展，但现有模型仍常常错误地处理这些互动，增加或删除人物，留下未回答的动作，并且执行动作的顺序不当。我们提出了InterVideo，它将社交行为表示为每个人的三维运动、视线和情感的社交计划。一个经过运动捕捉和自然场景视频训练的视觉-语言模型（VLM）根据字幕生成计划中的运动和视线，一个学习的评估器在其样本中进行选择，而一个更大的VLM推断情感。然后，视频扩散模型根据该计划生成视频，遵循每个人的姿势、视线和情感。在400个保留的两人字幕上，InterVideo比其构建的基础视频模型更忠实地描绘了互动（视频问答准确率为0.709，而基础模型为0.644），在视觉质量相当的情况下，尤其在人物的动作、互动和视线方面取得了最大的提升。",
+  "arxiv_id": "2611.37376",
+  "arxiv_url": "https://arxiv.org/abs/2611.37376v1",
+  "authors": [
+    "Hamza Tahboub",
+    "Hanhui Wang",
+    "Huaizu Jiang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-11-30",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-11-30T16:44:39.888511+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.37376v1",
+  "published_at": "2026-11-27T12:44:25Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "vision language",
+      "VLM",
+      "generation",
+      "生成"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-11-30"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2611.37376v1",
+    "axi": "https://paper.axi404.top/daily/2026-11-30",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-11-30"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "社交信号",
+    "secondary": [
+      "文本情感",
+      "情感大模型"
+    ]
+  },
+  "title": "Social Interaction Video Generation Needs a Social Plan",
+  "title_zh": "社交互动视频生成需要一个社交计划",
+  "translation_url": "https://hjfy.top/arxiv/2611.37376"
+}
