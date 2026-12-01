@@ -1,0 +1,68 @@
+{
+  "abstract": "Speech emotion recognition is a key task in affective computing and multimedia analysis. However, most existing systems rely on supervised learning with predefined emotion categories and labeled data, making them unsuitable for long-form, real-world conversations where emotional states evolve over time and manual annotation is costly or impractical. In this work, we propose an unsupervised framework for emotion analysis in extended spoken interactions. The method integrates speaker diarization, acoustic feature extraction via a fine-tuned Wav2Vec2.0 model, and clustering techniques to automatically uncover latent emotional patterns without the need for labeled datasets. A distinctive contribution of our approach is the use of Large Language Models to interpret the resulting clusters, generating context-aware, human-readable descriptions that go beyond discrete emotion tags. We evaluate the system on multi-speaker conversations across diverse topics, comparing three analysis strategies: audio-only, text-only, and a hybrid approach that combines acoustic and linguistic cues. Results show that the hybrid method yields the most coherent and interpretable emotional analyses, preserving contextual consistency and supporting nuanced affective interpretations. The proposed framework offers a scalable and domain-adaptable solution for emotion-rich speech analysis, opening new opportunities in customer service, media monitoring, and empathic human-computer interaction. The code is publicly available at: https://github.com/justivanr/unsupervised_emotion_discovery.",
+  "abstract_zh": "语音情感识别是情感计算和多媒体分析中的一项关键任务。然而，现有的大多数系统依赖于带有预定义情感类别和标注数据的监督学习，这使得它们不适合于情感状态随时间演变的长篇现实对话，并且人工标注成本高昂或不切实际。在本研究中，我们提出了一种用于扩展口语互动的情感分析的无监督框架。该方法整合了说话人分离、通过微调的 Wav2Vec2.0 模型进行的声学特征提取和聚类技术，能够在无需标注数据集的情况下自动发现潜在的情感模式。我们方法的一个独特贡献是使用大型语言模型来解释生成的聚类，生成超越离散情感标签的上下文敏感、可读性强的描述。我们在多说话者的多样话题对话中评估该系统，比较了三种分析策略：仅音频、仅文本以及结合声学和语言线索的混合方法。结果表明，混合方法产生了最连贯和可解释的情感分析，保持了上下文的一致性，并支持细致的情感解读。所提出的框架为情感丰富的语音分析提供了一种可扩展且适应领域的解决方案，为客户服务、媒体监测和富有同理心的人机交互开辟了新的机会。代码可在以下网址公开获取：https://github.com/justivanr/unsupervised_emotion_discovery。",
+  "arxiv_id": "2611.38916",
+  "arxiv_url": "https://arxiv.org/abs/2611.38916",
+  "authors": [
+    "Francesco Manco",
+    "Ivan Rinaldi",
+    "Roberto Anglani",
+    "Eufemia Lella",
+    "Giovanna Castellano",
+    "Gennaro Vessio"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.AI",
+    "cs.MM"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.709819+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.38916",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective computing",
+      "emotion recognition",
+      "emotion analysis",
+      "情感计算",
+      "情感识别",
+      "情感分析",
+      "emotion",
+      "emotional",
+      "affective",
+      "empathic",
+      "large language models",
+      "recognition",
+      "speech",
+      "audio",
+      "识别",
+      "生成",
+      "对话"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 100.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情绪识别",
+      "文本情感"
+    ]
+  },
+  "title": "Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation",
+  "title_zh": "通过声学聚类和语言模型解释进行长篇语音中的无监督情感模式发现",
+  "translation_url": "https://hjfy.top/arxiv/2611.38916"
+}

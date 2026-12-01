@@ -1,0 +1,28 @@
+{
+  "candidate_count": 1083,
+  "date": "2026-12-01",
+  "filter_version": "affective-computing-v3",
+  "generated_at": "2026-12-01T23:39:52.635995+00:00",
+  "paper_ids": [
+    "2611.38189",
+    "2611.38605",
+    "2611.39332",
+    "2611.41312",
+    "2611.38916",
+    "2611.40462",
+    "2611.41071",
+    "2611.37984",
+    "2611.38303",
+    "2611.38526",
+    "2611.40726",
+    "2611.40844"
+  ],
+  "raw_count": 1117,
+  "selected_count": 12,
+  "source_hash": "2ac6466f9a5aa9b6f897b01281ff07024940169a686e9c7e0cd2fe582a57e253",
+  "source_mode": "axi",
+  "source_url": "https://paper.axi404.top/api/daily/2026-12-01",
+  "warnings": [
+    "arXiv metadata enrichment failed: Unable to fetch arXiv API (id_list=2611.38189%2C2611.38605%2C2611.39332%2C2611.41312%2C2611.38916%2C2611.40462%2C2611.41071%2C2611.37984%2C2611.38303%2C2611.38526%2C2611.40726%2C2611.40844&max_results=12): Client error '403 Forbidden' for url 'https://export.arxiv.org/api/query?id_list=2611.38189%2C2611.38605%2C2611.39332%2C2611.41312%2C2611.38916%2C2611.40462%2C2611.41071%2C2611.37984%2C2611.38303%2C2611.38526%2C2611.40726%2C2611.40844&max_results=12'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ]
+}

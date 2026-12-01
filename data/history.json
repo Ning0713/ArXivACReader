@@ -3472,8 +3472,145 @@
         "情感大模型"
       ],
       "title": "Social Interaction Video Generation Needs a Social Plan"
+    },
+    "2611.37984": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "Interactions with large language models increase support for refugees"
+    },
+    "2611.38189": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "数据集/评测",
+        "面部表情"
+      ],
+      "title": "FLINCH: Preserving Subtle to Large Facial Expressions in 3D Face Models"
+    },
+    "2611.38303": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "文本情感",
+        "数据集/评测"
+      ],
+      "title": "The BamNLP Emotion Hub: Towards Generalizing Models for Multiple Tasks in Emotion Analysis"
+    },
+    "2611.38526": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "文本情感",
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "LLM Polishing as Dynamic Range Compression of Social Signals"
+    },
+    "2611.38605": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "生理信号",
+        "数据集/评测",
+        "多模态情感"
+      ],
+      "title": "A Unified Framework for EEG-Video Emotion Recognition with Brain Anatomy and Temporal Priors"
+    },
+    "2611.38916": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "语音情感",
+        "情绪识别",
+        "文本情感"
+      ],
+      "title": "Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation"
+    },
+    "2611.39332": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "多模态情感",
+        "情感生成",
+        "语音情感"
+      ],
+      "title": "Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing"
+    },
+    "2611.40462": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "心理状态/福祉"
+      ],
+      "title": "Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents"
+    },
+    "2611.40726": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "文本情感"
+      ],
+      "title": "Emotions and Appraisals in Human and AI-Generated Song Lyrics about Queer Lives"
+    },
+    "2611.40844": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "数据集/评测",
+        "多模态情感",
+        "情感大模型"
+      ],
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces"
+    },
+    "2611.41071": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "情感大模型",
+        "鲁棒性/偏差",
+        "数据集/评测"
+      ],
+      "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection"
+    },
+    "2611.41312": {
+      "dates": [
+        "2026-12-01"
+      ],
+      "first_seen": "2026-12-01",
+      "tags": [
+        "数据集/评测"
+      ],
+      "title": "EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments"
     }
   },
-  "total": 302,
-  "updated_at": "2026-11-30T16:44:47.118014+00:00"
+  "total": 314,
+  "updated_at": "2026-12-01T23:39:52.635995+00:00"
 }

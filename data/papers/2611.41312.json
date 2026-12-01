@@ -1,0 +1,52 @@
+{
+  "abstract": "Understanding human emotional responses to 3D environments is important for affect-aware spatial design and virtual environment creation. However, existing visual affective datasets primarily focus on images and videos, with limited resources capturing human emotional responses to immersive 3D environments. To address this gap, we introduce EmoRama3D, a human-annotated dataset for affective perception of 3D environments, featuring diverse and editable 3D scenes, immersive VR-based annotations, and both dimensional and categorical affective representations (i.e., valence, arousal, and dominance (VAD) dimensions and Mikels-8 emotion categories). EmoRama3D comprises 159 editable 3D scenes and 186 panoramic renderings, annotated by 22 participants through immersive VR. To construct the dataset, we develop a pipeline for collecting and rendering 3D scenes, along with a VR-based annotation system for capturing human emotional responses. We further evaluate existing visual models on predicting human emotional responses to 3D environments, demonstrating the utility of EmoRama3D for computational affective understanding of spatial environments.",
+  "abstract_zh": "理解人类对3D环境的情感反应对于情感感知的空间设计和虚拟环境创建至关重要。然而，现有的视觉情感数据集主要集中于图像和视频，缺乏捕捉人类对沉浸式3D环境情感反应的资源。为了解决这一问题，我们引入了EmoRama3D，一个用于3D环境情感感知的人类标注数据集，具有多样化和可编辑的3D场景、沉浸式虚拟现实（VR）基础的注释，以及维度和类别的情感表示（即情感的愉悦度、唤醒度和支配度（VAD）维度以及Mikels-8情感类别）。EmoRama3D包含159个可编辑的3D场景和186个全景渲染，由22名参与者通过沉浸式VR进行标注。为了构建该数据集，我们开发了一套用于收集和渲染3D场景的管道，以及一个基于VR的注释系统来捕捉人类的情感反应。我们还评估了现有的视觉模型在预测人类对3D环境情感反应方面的表现，展示了EmoRama3D在空间环境计算情感理解中的实用性。",
+  "arxiv_id": "2611.41312",
+  "arxiv_url": "https://arxiv.org/abs/2611.41312",
+  "authors": [
+    "Qiqi Liu",
+    "Shengqi Dang",
+    "Jiaxin Li",
+    "Chenxi Zhang",
+    "Nan Cao"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.701464+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.41312",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "情感理解",
+      "emotion",
+      "emotional",
+      "affective",
+      "dataset",
+      "预测"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 52.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": []
+  },
+  "title": "EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments",
+  "title_zh": "EmoRama3D：用于3D环境情感感知的人类标注数据集",
+  "translation_url": "https://hjfy.top/arxiv/2611.41312"
+}

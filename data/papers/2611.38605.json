@@ -1,0 +1,67 @@
+{
+  "abstract": "Recent studies in video- and EEG-based emotion recognition have shown notable progress. However, multi-modal emotion recognition remains largely unexplored, particularly the integration of physiological signals with video. This integration is crucial, as EEG-video fusion combines observable behavioral cues with internal neural dynamics and enables a more comprehensive and robust characterization of human emotion. To this end, we propose EVER, a novel EEG-Video Emotion Recognition framework that integrates information from both modalities. Specifically, EVER models the anatomical organization of multi-channel EEG signals and the temporal relationships among video clips through graph-based representations. These structured features are subsequently integrated with global modality representation using an inter-modal graph for emotion prediction. To provide a comprehensive evaluation, we establish a benchmark across two public EEG-video paired datasets, Emognition and MDMER. We evaluate 12 representative models, consisting of 5 EEG-only, 5 video-only, and 2 EEG-video models. Experiments show that EVER achieves the highest average accuracy among the evaluated models on both datasets by jointly modeling behavioral cues from video and physiological responses.",
+  "abstract_zh": "近期在视频和EEG（脑电图）基础上的情感识别研究中取得了显著进展。然而，多模态情感识别仍然在很大程度上未被探索，特别是生理信号与视频的结合。这种结合至关重要，因为EEG-视频融合将可观察的行为线索与内部神经动态相结合，使得对人类情感的表征更加全面和稳健。为此，我们提出了EVER，一个新颖的EEG-视频情感识别框架，整合了来自两种模态的信息。具体而言，EVER通过基于图的表示建模多通道EEG信号的解剖组织和视频片段之间的时间关系。这些结构化特征随后通过使用跨模态图与全局模态表示相结合，以进行情感预测。为了提供全面的评估，我们在两个公共EEG-视频配对数据集Emognition和MDMER上建立了基准。我们评估了12个代表性模型，包括5个仅基于EEG的模型、5个仅基于视频的模型和2个EEG-视频模型。实验表明，EVER在两个数据集上通过联合建模视频中的行为线索和生理反应，实现了评估模型中最高的平均准确率。",
+  "arxiv_id": "2611.38605",
+  "arxiv_url": "https://arxiv.org/abs/2611.38605",
+  "authors": [
+    "JangHyun Kim",
+    "Seongro Yoon",
+    "Mingyun Jeong",
+    "Temo Saghinadze",
+    "Aowen Shi",
+    "Donghyeon Cho",
+    "François Brémond",
+    "Jinsun Park"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.679223+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.38605",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "emotion prediction",
+      "情感识别",
+      "情感预测",
+      "emotion",
+      "multi modal",
+      "recognition",
+      "prediction",
+      "benchmark",
+      "EEG",
+      "physiological",
+      "多模态",
+      "识别",
+      "预测"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 100.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "生理信号",
+    "secondary": [
+      "数据集/评测",
+      "多模态情感"
+    ]
+  },
+  "title": "A Unified Framework for EEG-Video Emotion Recognition with Brain Anatomy and Temporal Priors",
+  "title_zh": "基于脑解剖和时间先验的统一EEG-视频情感识别框架",
+  "translation_url": "https://hjfy.top/arxiv/2611.38605"
+}

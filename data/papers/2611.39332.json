@@ -1,0 +1,52 @@
+{
+  "abstract": "Precise control over expressive dynamics in audio-driven talking face generation remains challenging due to a lack of granular control signals. Existing methods typically rely on coarse categorical emotion labels applied across an entire video, resulting in rigid, unchanging facial poses that lack temporal diversity. To address this, we propose IUFace, a framework that utilizes Action Units (AUs) as a continuous, multimodal conditioning signal for anatomically grounded, frame-level expression control. To ensure these movements translate naturally across diverse subjects, we introduce Identity-Aware AU Conditioning to personalize AU activations based on specific facial structures. Furthermore, our Neutral-Reference Debiasing paradigm explicitly decouples static identity from dynamic expression during training, effectively eliminating expression leakage and reference-pose tethering. Extensive evaluations demonstrate that IUFace achieves state-of-the-art performance in fine-grained expression alignment, temporal coherence, and reliable generation.",
+  "abstract_zh": "在音频驱动的对话面孔生成中，精确控制表达动态仍然具有挑战性，因为缺乏细粒度的控制信号。现有方法通常依赖于应用于整个视频的粗略类别情感标签，导致面部姿态僵硬且不变，缺乏时间上的多样性。为了解决这一问题，我们提出了IUFace，一个利用动作单元（Action Units, AUs）作为连续的多模态条件信号的框架，以实现解剖学基础的逐帧表达控制。为了确保这些动作在不同个体之间自然转换，我们引入了身份感知的动作单元条件，根据特定的面部结构个性化动作单元的激活。此外，我们的中性参考去偏差范式在训练过程中明确将静态身份与动态表达解耦，有效消除了表达泄漏和参考姿态的绑定。广泛的评估表明，IUFace在细粒度表达对齐、时间一致性和可靠生成方面达到了最先进的性能。",
+  "arxiv_id": "2611.39332",
+  "arxiv_url": "https://arxiv.org/abs/2611.39332",
+  "authors": [
+    "Tri Ton",
+    "Chang D. Yoo"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.685258+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.39332",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "multimodal",
+      "generation",
+      "audio",
+      "多模态",
+      "生成",
+      "对话"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 24.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "情感生成",
+      "语音情感"
+    ]
+  },
+  "title": "Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing",
+  "title_zh": "通过身份感知的动作单元条件和中性参考去偏差实现可表达控制的对话面孔生成",
+  "translation_url": "https://hjfy.top/arxiv/2611.39332"
+}

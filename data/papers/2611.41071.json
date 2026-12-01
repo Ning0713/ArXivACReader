@@ -1,0 +1,49 @@
+{
+  "abstract": "Modern large language model (LLM) production relies on continual checkpointing and model selection across fine-tuning runs, prompts, and adaptation recipes. Because decoding and verification are costly, selection typically rests on a single pass over a finite validation panel. Under the classical winner's curse, picking the top scorer without adjustment incurs upward bias from favorable random error realizations. Standard practice therefore discards these cached scores when auditing a follow-up update, forfeiting up to half the paired sample under a fixed evaluation budget. We invert this bias into a provable safeguard for upgrade certification: because parent optimism enters the child-minus-parent gain negatively, panel reuse suppresses false upgrades while supplying up to twice as many pairs. Building on this asymmetry, HybridCertified pairs an exact one-sided McNemar gate that guarantees conditional finite-sample false-upgrade control under arbitrary within-item candidate correlation with deterministic completion certificates for zero-distortion early stopping. Across 224 LLM cohorts spanning Qwen3-8B and Mistral-7B, HybridCertified reliably blocks forgetting and overfitting regressions while preserving beneficial updates, eliminates normal-test Type-I inflation, improves accuracy over a calibrated fresh audit on power-limited updates, and saves up to twice as many virtual queries, skipping over 70% of the budget on degrading updates.",
+  "abstract_zh": "现代大型语言模型（LLM）的生产依赖于持续的检查点和在微调运行、提示和适应方案中的模型选择。由于解码和验证的成本较高，选择通常基于对有限验证面板的单次评估。在经典的赢家诅咒下，未经调整地选择最高得分者会因有利的随机误差实现而产生向上的偏差。因此，标准做法在审计后续更新时会丢弃这些缓存得分，在固定评估预算下放弃多达一半的配对样本。我们将这种偏差转化为可证明的升级认证保护：由于父代的乐观情绪在子代减去父代的收益中以负值形式进入，面板重用抑制了虚假升级，同时提供多达两倍的配对数量。基于这种不对称性，HybridCertified 配对了一个精确的单边 McNemar 门，保证在任意项目内候选相关性下的条件有限样本虚假升级控制，并提供零失真早停的确定性完成证书。在涵盖 Qwen3-8B 和 Mistral-7B 的 224 个 LLM 队列中，HybridCertified 可靠地阻止了遗忘和过拟合回归，同时保留了有益的更新，消除了常规测试的第一类错误膨胀，提高了在功率有限更新上的准确性，相较于经过校准的新审计节省了多达两倍的虚拟查询，跳过了超过 70% 的降级更新预算。",
+  "arxiv_id": "2611.41071",
+  "arxiv_url": "https://arxiv.org/abs/2611.41071",
+  "authors": [
+    "Qianyi Chen",
+    "Bo Li"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.AI",
+    "stat.ME"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.716831+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.41071",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "情绪",
+      "large language model",
+      "LLM"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "鲁棒性/偏差",
+      "数据集/评测"
+    ]
+  },
+  "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+  "title_zh": "赢家的诅咒如何保护：LLM模型选择后的精确更新审计",
+  "translation_url": "https://hjfy.top/arxiv/2611.41071"
+}

@@ -1,6 +1,303 @@
 {
-  "generated_at": "2026-11-30T16:44:47.118014+00:00",
+  "generated_at": "2026-12-01T23:39:52.635995+00:00",
   "items": [
+    {
+      "abstract": "Understanding human emotional responses to 3D environments is important for affect-aware spatial design and virtual environment creation. However, existing visual affective datasets primarily focus on images and videos, with limited resources capturing human emotional responses to immersive 3D environments. To address this gap, we introduce EmoRama3D, a human-annotated dataset for affective perception of 3D environments, featuring diverse and editable 3D scenes, immersive VR-based annotations, and both dimensional and categorical affective representations (i.e., valence, arousal, and dominance (VAD) dimensions and Mikels-8 emotion categories). EmoRama3D comprises 159 editable 3D scenes and 186 panoramic renderings, annotated by 22 participants through immersive VR. To construct the dataset, we develop a pipeline for collecting and rendering 3D scenes, along with a VR-based annotation system for capturing human emotional responses. We further evaluate existing visual models on predicting human emotional responses to 3D environments, demonstrating the utility of EmoRama3D for computational affective understanding of spatial environments.",
+      "abstract_zh": "理解人类对3D环境的情感反应对于情感感知的空间设计和虚拟环境创建至关重要。然而，现有的视觉情感数据集主要集中于图像和视频，缺乏捕捉人类对沉浸式3D环境情感反应的资源。为了解决这一问题，我们引入了EmoRama3D，一个用于3D环境情感感知的人类标注数据集，具有多样化和可编辑的3D场景、沉浸式虚拟现实（VR）基础的注释，以及维度和类别的情感表示（即情感的愉悦度、唤醒度和支配度（VAD）维度以及Mikels-8情感类别）。EmoRama3D包含159个可编辑的3D场景和186个全景渲染，由22名参与者通过沉浸式VR进行标注。为了构建该数据集，我们开发了一套用于收集和渲染3D场景的管道，以及一个基于VR的注释系统来捕捉人类的情感反应。我们还评估了现有的视觉模型在预测人类对3D环境情感反应方面的表现，展示了EmoRama3D在空间环境计算情感理解中的实用性。",
+      "authors": [
+        "Qiqi Liu",
+        "Shengqi Dang",
+        "Jiaxin Li",
+        "Chenxi Zhang",
+        "Nan Cao"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.41312",
+      "tags": [
+        "数据集/评测"
+      ],
+      "title": "EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments",
+      "title_zh": "EmoRama3D：用于3D环境情感感知的人类标注数据集",
+      "url": "/daily/2026-12-01/#paper-2611-41312"
+    },
+    {
+      "abstract": "Modern large language model (LLM) production relies on continual checkpointing and model selection across fine-tuning runs, prompts, and adaptation recipes. Because decoding and verification are costly, selection typically rests on a single pass over a finite validation panel. Under the classical winner's curse, picking the top scorer without adjustment incurs upward bias from favorable random error realizations. Standard practice therefore discards these cached scores when auditing a follow-up update, forfeiting up to half the paired sample under a fixed evaluation budget. We invert this bias into a provable safeguard for upgrade certification: because parent optimism enters the child-minus-parent gain negatively, panel reuse suppresses false upgrades while supplying up to twice as many pairs. Building on this asymmetry, HybridCertified pairs an exact one-sided McNemar gate that guarantees conditional finite-sample false-upgrade control under arbitrary within-item candidate correlation with deterministic completion certificates for zero-distortion early stopping. Across 224 LLM cohorts spanning Qwen3-8B and Mistral-7B, HybridCertified reliably blocks forgetting and overfitting regressions while preserving beneficial updates, eliminates normal-test Type-I inflation, improves accuracy over a calibrated fresh audit on power-limited updates, and saves up to twice as many virtual queries, skipping over 70% of the budget on degrading updates.",
+      "abstract_zh": "现代大型语言模型（LLM）的生产依赖于持续的检查点和在微调运行、提示和适应方案中的模型选择。由于解码和验证的成本较高，选择通常基于对有限验证面板的单次评估。在经典的赢家诅咒下，未经调整地选择最高得分者会因有利的随机误差实现而产生向上的偏差。因此，标准做法在审计后续更新时会丢弃这些缓存得分，在固定评估预算下放弃多达一半的配对样本。我们将这种偏差转化为可证明的升级认证保护：由于父代的乐观情绪在子代减去父代的收益中以负值形式进入，面板重用抑制了虚假升级，同时提供多达两倍的配对数量。基于这种不对称性，HybridCertified 配对了一个精确的单边 McNemar 门，保证在任意项目内候选相关性下的条件有限样本虚假升级控制，并提供零失真早停的确定性完成证书。在涵盖 Qwen3-8B 和 Mistral-7B 的 224 个 LLM 队列中，HybridCertified 可靠地阻止了遗忘和过拟合回归，同时保留了有益的更新，消除了常规测试的第一类错误膨胀，提高了在功率有限更新上的准确性，相较于经过校准的新审计节省了多达两倍的虚拟查询，跳过了超过 70% 的降级更新预算。",
+      "authors": [
+        "Qianyi Chen",
+        "Bo Li"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.41071",
+      "tags": [
+        "情感大模型",
+        "鲁棒性/偏差",
+        "数据集/评测"
+      ],
+      "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+      "title_zh": "赢家的诅咒如何保护：LLM模型选择后的精确更新审计",
+      "url": "/daily/2026-12-01/#paper-2611-41071"
+    },
+    {
+      "abstract": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified tasks such as recommendation and fact retrieval. We introduce JARVIS-Bench, a new benchmark for evaluating personal intelligence agents, curated from real users' daily traces and augmented with synthetic trajectory expansions grounded in implicit-preference insights from surveys and structured personas. Specifically, JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas, and a 100-question implicit-preference survey spanning eight domains. JARVIS-Bench supports four downstream task surfaces: Implicit Preference Reasoning, Proactive Help Prediction, Emotion-Aware Modeling, and Cross-Domain Transfer, all consumed through a single uniform event iterator and evaluation pipeline with long-horizon user memory. We benchmark 54 LLMs from 11 model families (e.g., GPT, Claude, Gemini, Qwen, Grok) across a five-condition input ladder, ranging from no memory to lifelong memory. Results show that memory and model scaling improve personalization, yet current frontier models remain far from robust personal intelligence within the population covered by our dataset.",
+      "abstract_zh": "个人智能代理旨在通过从长期互动中学习用户的偏好、日常习惯、需求和情感状态，来支持用户完成日常生活任务。它们被期望能够预测用户需求，主动提供帮助，并推断用户从未明确表达的偏好。现有的针对大型语言模型（LLM）个性化的基准缺乏跨多个领域的真实用户数据，且通常将个性化简化为推荐和事实检索等简化任务。我们推出了JARVIS-Bench，这是一个用于评估个人智能代理的新基准，基于真实用户的日常轨迹并结合了基于调查和结构化角色的隐性偏好洞察的合成轨迹扩展。具体而言，JARVIS-Bench由参与者提供的28到44天的多模态自我跟踪日志、结构化角色和涵盖八个领域的100个问题的隐性偏好调查构建而成。JARVIS-Bench支持四个下游任务表面：隐性偏好推理、主动帮助预测、情感感知建模和跨领域迁移，所有任务通过单一统一的事件迭代器和具有长期用户记忆的评估管道进行处理。我们在五种条件输入梯度下对来自11个模型家族（如GPT、Claude、Gemini、Qwen、Grok）的54个LLM进行了基准测试，条件从无记忆到终身记忆。结果表明，记忆和模型扩展提高了个性化能力，但当前的前沿模型在我们数据集覆盖的人群中仍远未达到稳健的个人智能水平。",
+      "authors": [
+        "Weizhi Zhang",
+        "Wei-Chieh Huang",
+        "Yueqing Liang",
+        "Liwei Jiang",
+        "Zhengxiang Wang",
+        "Liangwei Yang",
+        "Zechen Li",
+        "Yuchen Wu",
+        "Haozhen Zhang",
+        "Yu Wang",
+        "Yuanchen Bei",
+        "Yue Zhou",
+        "Siqi Zhu",
+        "Henry Peng Zou",
+        "Jiahong Liu",
+        "Xinni Zhang",
+        "Paul Martin",
+        "Joseph Marvin Imperial",
+        "Yuyang Luo",
+        "Xiongxiao Xu",
+        "Baixiang Huang",
+        "Shanglin Wu",
+        "Lucas Resck",
+        "Yibo Wang",
+        "Yuqing Liu",
+        "Langzhou He",
+        "Chengze Li",
+        "Yuxin Tian",
+        "Kening Zheng",
+        "Enze Ma",
+        "Boi Huynh",
+        "Zheng Hui",
+        "Rui Yang",
+        "Tao Feng",
+        "Jie Yang",
+        "Shanghao Li",
+        "Haoran Wang",
+        "Wooseong Yang",
+        "Hanrong Zhang",
+        "Huanhuan Ma",
+        "Daye Yoon",
+        "Yaozu Wu",
+        "Shikan Lian",
+        "Xiaoqian Ruan",
+        "Fangxin Wang",
+        "Hyeonjeong Park",
+        "Hins Hu",
+        "Wenzhe Fan",
+        "Chen Wang",
+        "Yifan Wang",
+        "Jintao Huang",
+        "Yijun Wang",
+        "Haixin Wang",
+        "Yating Wu",
+        "Cheng Qian",
+        "Yifan Gu",
+        "Dongyuan Li",
+        "Song Wang",
+        "Aylin Caliskan",
+        "Jindong Wang",
+        "Xiao Luo",
+        "Yankai Chen",
+        "Kai Shu",
+        "Xue Liu",
+        "Yuexing Hao",
+        "Xiaomin Li",
+        "Philip S. Yu"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.40844",
+      "tags": [
+        "数据集/评测",
+        "多模态情感",
+        "情感大模型"
+      ],
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "title_zh": "JARVIS-Bench：在长期真实用户日常轨迹上评估个人智能代理的基准",
+      "url": "/daily/2026-12-01/#paper-2611-40844"
+    },
+    {
+      "abstract": "Songs influence how listeners think about people. With AI music services, which write and sing a song about any group on request, producing such songs on purpose and at scale has become easy. We therefore ask how AI-generated songs represent queer lives, compared to human-written songs. We compare four groups of song lyrics: human-composed songs associated with queer communities and other human-composed songs from the Genius data set, and AI-generated songs for prompts with and without a queer identity from the Sounds Queer data set. For the analysis, we apply an emotion model from the BamNLP Emotion Hub to predict emotion categories, valence and arousal, and appraisals, i.e., how an event mentioned in the text is evaluated. Our main findings are as follows: Human queer songs are more joyful than other human songs. AI songs are much more joyful than human songs in every genre, with or without a queer identity in the prompt. What distinguishes the AI's queer songs are the emotion trajectories: they move from sadness and confinement to joy and self-determination, while human songs show no unified emotional story arc.",
+      "abstract_zh": "歌曲影响听众对人们的看法。随着AI音乐服务的出现，这些服务可以根据请求为任何群体创作和演唱歌曲，因此有意且大规模地制作此类歌曲变得容易。因此，我们探讨AI生成的歌曲如何表现酷儿生活，与人类创作的歌曲相比。我们比较了四组歌曲歌词：与酷儿社区相关的人类创作歌曲和来自Genius数据集的其他人类创作歌曲，以及来自Sounds Queer数据集的有和没有酷儿身份提示的AI生成歌曲。在分析中，我们应用了BamNLP情感中心的情感模型来预测情感类别、效价和唤醒度，以及评估，即文本中提到的事件如何被评估。我们的主要发现如下：人类的酷儿歌曲比其他人类歌曲更快乐。AI歌曲在每个流派中，无论提示中是否包含酷儿身份，都比人类歌曲快乐得多。AI的酷儿歌曲的独特之处在于情感轨迹：它们从悲伤和压抑转向快乐和自我决定，而人类歌曲则没有统一的情感故事弧。",
+      "authors": [
+        "Roman Klinger",
+        "Sabine Weber"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.40726",
+      "tags": [
+        "文本情感"
+      ],
+      "title": "Emotions and Appraisals in Human and AI-Generated Song Lyrics about Queer Lives",
+      "title_zh": "关于酷儿生活的人类与AI生成歌曲歌词中的情感与评估",
+      "url": "/daily/2026-12-01/#paper-2611-40726"
+    },
+    {
+      "abstract": "In emotional support conversations, user needs are dynamic, shifting across turns between emotional soothing, cognitive guidance, and their combinations. Existing methods often optimize a single user-state objective, such as emotional relief or cognitive growth, making it difficult to capture such need shifts. In this paper, we formulate emotional support dialogue as a need-aware multi-objective optimization problem, where agents learn to generate responses that balance multiple support objectives according to users' evolving needs. We propose MindFlow, a psychologically grounded user simulator that tracks users' emotional and cognitive needs at each turn, derives state-dependent preference vectors from personalized arousal curves, and models mental-state transitions with a dual-process system. Building on MindFlow, we introduce NeMo, a need-aware multi-objective reinforcement learning framework that estimates local multi-turn effects through forward simulation and dynamically aggregates emotional and cognitive rewards based on current support preferences. By converting delayed, multi-dimensional feedback into step-level optimization signals, NeMo improves credit assignment and aligns policy learning with long-term user-state improvement. Experiments show that NeMo consistently improves user-side state metrics and response-level supportive quality, with robust generalization under both Sim2Sim and Sim2Real evaluations.",
+      "abstract_zh": "在情感支持对话中，用户需求是动态的，在情感安慰、认知指导及其组合之间不断变化。现有方法通常优化单一的用户状态目标，如情感缓解或认知成长，这使得捕捉这种需求变化变得困难。在本文中，我们将情感支持对话形式化为一个关注需求的多目标优化问题，代理学习生成响应，以根据用户不断变化的需求平衡多个支持目标。我们提出了MindFlow，一个基于心理学的用户模拟器，能够跟踪用户在每个回合的情感和认知需求，从个性化的唤醒曲线中推导出状态依赖的偏好向量，并通过双重过程系统建模心理状态的转变。在MindFlow的基础上，我们引入了NeMo，一个关注需求的多目标强化学习框架，通过前向模拟估计局部多回合效果，并根据当前支持偏好动态聚合情感和认知奖励。通过将延迟的多维反馈转化为逐步优化信号，NeMo改善了信用分配，并将策略学习与长期用户状态改善对齐。实验表明，NeMo在用户侧状态指标和响应级支持质量上始终有所提升，并在Sim2Sim和Sim2Real评估中表现出强大的泛化能力。",
+      "authors": [
+        "Xiaohe Bo",
+        "Xueyang Feng",
+        "Rui Li",
+        "Zihang Tian",
+        "Xu Chen",
+        "Quanyu Dai"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.40462",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "心理状态/福祉"
+      ],
+      "title": "Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents",
+      "title_zh": "关注需求的多目标强化学习用于情感智能的LLM代理",
+      "url": "/daily/2026-12-01/#paper-2611-40462"
+    },
+    {
+      "abstract": "Precise control over expressive dynamics in audio-driven talking face generation remains challenging due to a lack of granular control signals. Existing methods typically rely on coarse categorical emotion labels applied across an entire video, resulting in rigid, unchanging facial poses that lack temporal diversity. To address this, we propose IUFace, a framework that utilizes Action Units (AUs) as a continuous, multimodal conditioning signal for anatomically grounded, frame-level expression control. To ensure these movements translate naturally across diverse subjects, we introduce Identity-Aware AU Conditioning to personalize AU activations based on specific facial structures. Furthermore, our Neutral-Reference Debiasing paradigm explicitly decouples static identity from dynamic expression during training, effectively eliminating expression leakage and reference-pose tethering. Extensive evaluations demonstrate that IUFace achieves state-of-the-art performance in fine-grained expression alignment, temporal coherence, and reliable generation.",
+      "abstract_zh": "在音频驱动的对话面孔生成中，精确控制表达动态仍然具有挑战性，因为缺乏细粒度的控制信号。现有方法通常依赖于应用于整个视频的粗略类别情感标签，导致面部姿态僵硬且不变，缺乏时间上的多样性。为了解决这一问题，我们提出了IUFace，一个利用动作单元（Action Units, AUs）作为连续的多模态条件信号的框架，以实现解剖学基础的逐帧表达控制。为了确保这些动作在不同个体之间自然转换，我们引入了身份感知的动作单元条件，根据特定的面部结构个性化动作单元的激活。此外，我们的中性参考去偏差范式在训练过程中明确将静态身份与动态表达解耦，有效消除了表达泄漏和参考姿态的绑定。广泛的评估表明，IUFace在细粒度表达对齐、时间一致性和可靠生成方面达到了最先进的性能。",
+      "authors": [
+        "Tri Ton",
+        "Chang D. Yoo"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.39332",
+      "tags": [
+        "多模态情感",
+        "情感生成",
+        "语音情感"
+      ],
+      "title": "Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing",
+      "title_zh": "通过身份感知的动作单元条件和中性参考去偏差实现可表达控制的对话面孔生成",
+      "url": "/daily/2026-12-01/#paper-2611-39332"
+    },
+    {
+      "abstract": "Speech emotion recognition is a key task in affective computing and multimedia analysis. However, most existing systems rely on supervised learning with predefined emotion categories and labeled data, making them unsuitable for long-form, real-world conversations where emotional states evolve over time and manual annotation is costly or impractical. In this work, we propose an unsupervised framework for emotion analysis in extended spoken interactions. The method integrates speaker diarization, acoustic feature extraction via a fine-tuned Wav2Vec2.0 model, and clustering techniques to automatically uncover latent emotional patterns without the need for labeled datasets. A distinctive contribution of our approach is the use of Large Language Models to interpret the resulting clusters, generating context-aware, human-readable descriptions that go beyond discrete emotion tags. We evaluate the system on multi-speaker conversations across diverse topics, comparing three analysis strategies: audio-only, text-only, and a hybrid approach that combines acoustic and linguistic cues. Results show that the hybrid method yields the most coherent and interpretable emotional analyses, preserving contextual consistency and supporting nuanced affective interpretations. The proposed framework offers a scalable and domain-adaptable solution for emotion-rich speech analysis, opening new opportunities in customer service, media monitoring, and empathic human-computer interaction. The code is publicly available at: https://github.com/justivanr/unsupervised_emotion_discovery.",
+      "abstract_zh": "语音情感识别是情感计算和多媒体分析中的一项关键任务。然而，现有的大多数系统依赖于带有预定义情感类别和标注数据的监督学习，这使得它们不适合于情感状态随时间演变的长篇现实对话，并且人工标注成本高昂或不切实际。在本研究中，我们提出了一种用于扩展口语互动的情感分析的无监督框架。该方法整合了说话人分离、通过微调的 Wav2Vec2.0 模型进行的声学特征提取和聚类技术，能够在无需标注数据集的情况下自动发现潜在的情感模式。我们方法的一个独特贡献是使用大型语言模型来解释生成的聚类，生成超越离散情感标签的上下文敏感、可读性强的描述。我们在多说话者的多样话题对话中评估该系统，比较了三种分析策略：仅音频、仅文本以及结合声学和语言线索的混合方法。结果表明，混合方法产生了最连贯和可解释的情感分析，保持了上下文的一致性，并支持细致的情感解读。所提出的框架为情感丰富的语音分析提供了一种可扩展且适应领域的解决方案，为客户服务、媒体监测和富有同理心的人机交互开辟了新的机会。代码可在以下网址公开获取：https://github.com/justivanr/unsupervised_emotion_discovery。",
+      "authors": [
+        "Francesco Manco",
+        "Ivan Rinaldi",
+        "Roberto Anglani",
+        "Eufemia Lella",
+        "Giovanna Castellano",
+        "Gennaro Vessio"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.38916",
+      "tags": [
+        "语音情感",
+        "情绪识别",
+        "文本情感"
+      ],
+      "title": "Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation",
+      "title_zh": "通过声学聚类和语言模型解释进行长篇语音中的无监督情感模式发现",
+      "url": "/daily/2026-12-01/#paper-2611-38916"
+    },
+    {
+      "abstract": "Recent studies in video- and EEG-based emotion recognition have shown notable progress. However, multi-modal emotion recognition remains largely unexplored, particularly the integration of physiological signals with video. This integration is crucial, as EEG-video fusion combines observable behavioral cues with internal neural dynamics and enables a more comprehensive and robust characterization of human emotion. To this end, we propose EVER, a novel EEG-Video Emotion Recognition framework that integrates information from both modalities. Specifically, EVER models the anatomical organization of multi-channel EEG signals and the temporal relationships among video clips through graph-based representations. These structured features are subsequently integrated with global modality representation using an inter-modal graph for emotion prediction. To provide a comprehensive evaluation, we establish a benchmark across two public EEG-video paired datasets, Emognition and MDMER. We evaluate 12 representative models, consisting of 5 EEG-only, 5 video-only, and 2 EEG-video models. Experiments show that EVER achieves the highest average accuracy among the evaluated models on both datasets by jointly modeling behavioral cues from video and physiological responses.",
+      "abstract_zh": "近期在视频和EEG（脑电图）基础上的情感识别研究中取得了显著进展。然而，多模态情感识别仍然在很大程度上未被探索，特别是生理信号与视频的结合。这种结合至关重要，因为EEG-视频融合将可观察的行为线索与内部神经动态相结合，使得对人类情感的表征更加全面和稳健。为此，我们提出了EVER，一个新颖的EEG-视频情感识别框架，整合了来自两种模态的信息。具体而言，EVER通过基于图的表示建模多通道EEG信号的解剖组织和视频片段之间的时间关系。这些结构化特征随后通过使用跨模态图与全局模态表示相结合，以进行情感预测。为了提供全面的评估，我们在两个公共EEG-视频配对数据集Emognition和MDMER上建立了基准。我们评估了12个代表性模型，包括5个仅基于EEG的模型、5个仅基于视频的模型和2个EEG-视频模型。实验表明，EVER在两个数据集上通过联合建模视频中的行为线索和生理反应，实现了评估模型中最高的平均准确率。",
+      "authors": [
+        "JangHyun Kim",
+        "Seongro Yoon",
+        "Mingyun Jeong",
+        "Temo Saghinadze",
+        "Aowen Shi",
+        "Donghyeon Cho",
+        "François Brémond",
+        "Jinsun Park"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.38605",
+      "tags": [
+        "生理信号",
+        "数据集/评测",
+        "多模态情感"
+      ],
+      "title": "A Unified Framework for EEG-Video Emotion Recognition with Brain Anatomy and Temporal Priors",
+      "title_zh": "基于脑解剖和时间先验的统一EEG-视频情感识别框架",
+      "url": "/daily/2026-12-01/#paper-2611-38605"
+    },
+    {
+      "abstract": "Writing assistants polish a growing share of everyday messages before they are read, rewriting them into fluent, courteous prose. Top-leading studies characterize the effect as homogenization, measured as reduced lexical and stylistic diversity of the text that leaves the sender. However, we find that a larger effect lies at the receiver: polishing compresses the signals from which a reader judges how hostile, rude, or distressed the sender is. Each ten percent of a message rewritten costs 9.7% of the toxicity signal a reader recovers and 7.8% of the politeness signal, against under 1% for irony, empathy, sentiment, and topic. More importantly, even a reader retrained on polished text recovers only 39% of the lost toxicity signal, because differently hostile messages become nearly the same text. Across six human-annotated social signals and four open-weight polishers, the loss concentrates on the most hostile and rudest messages and traces to the forms a polisher is asked to remove. Specifically, we introduce Mezzo, which models polishing as a channel from the sender's state to the reader's inference. When half of the senders polish, a toxicity ranking finds a hostile sender 73% of the time if they wrote unaided and 6% if they polished.",
+      "abstract_zh": "写作助手在日常信息中扮演着越来越重要的角色，它们在信息被阅读之前对其进行润色，将其改写为流畅、礼貌的散文。顶尖研究将这一效果描述为同质化，表现为发送者所发送文本的词汇和风格多样性的减少。然而，我们发现更大的影响在于接收者：润色压缩了读者判断发送者的敌意、粗鲁或困扰程度的信号。每重写百分之十的信息，读者恢复的毒性信号损失9.7%，礼貌信号损失7.8%，而讽刺、同理心、情感和主题的损失则不足1%。更重要的是，即使是经过润色文本再训练的读者也只能恢复39%的丢失毒性信号，因为不同敌意的消息几乎变成相同的文本。在六个人工标注的社会信号和四个开放权重的润色器中，损失集中在最具敌意和粗鲁的信息上，并追溯到润色者被要求去除的形式。具体而言，我们引入了Mezzo，它将润色建模为从发送者状态到读者推断的通道。当一半的发送者进行润色时，毒性排名发现，如果他们在没有帮助的情况下写作，敌意发送者的识别率为73%，而如果他们进行了润色，则仅为6%。",
+      "authors": [
+        "Zhimei Chen",
+        "Mu Chen"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.38526",
+      "tags": [
+        "文本情感",
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "LLM Polishing as Dynamic Range Compression of Social Signals",
+      "title_zh": "将大型语言模型润色视为社会信号的动态范围压缩",
+      "url": "/daily/2026-12-01/#paper-2611-38526"
+    },
+    {
+      "abstract": "Emotion analysis in text comprises several tasks, from the classification of emotion categories over valence and arousal regression to appraisal prediction, emotion component detection, and the labeling of experiencers and stimuli. Each of these tasks has been studied on corpora with their own label sets, annotation perspectives, and kinds of text. Models trained on one corpus are rarely evaluated on another. Therefore, practitioners who want to analyse their own texts do not know which model to trust, and researchers do not know which phenomena remain unsolved. To make the current situation more transparent, we present the BamNLP Emotion Hub, a website that brings together 48 emotion corpora (24 of our own and 24 of other groups) in one format, models trained on each corpus and on combinations of corpora, and the evaluation of every model on every corpus. The cross-corpus evaluation shows that models reach a median of 65% of the performance of the model trained on the target corpus when both share the kind of text, but only 53% across kinds of text; valence and arousal transfer well (86-90%), appraisals less so (61-64%). We further contribute a general model, trained jointly on all human-annotated corpora, that predicts categories, valence-arousal, appraisals and emotion components, in two variants: a perspective model, which is told whose emotion is meant, and a no-perspective model, which we use in the case studies. It comes close to the single-corpus models on their own data but drops on texts that no corpus covers. We illustrate the use of the hub with various case studies.",
+      "abstract_zh": "文本中的情感分析包括多个任务，从情感类别的分类到情感价值和唤醒度的回归，再到评价预测、情感成分检测以及经历者和刺激的标注。这些任务各自在具有不同标签集、注释视角和文本类型的语料库上进行了研究。训练于一个语料库的模型很少在另一个语料库上进行评估。因此，想要分析自己文本的实践者不知道该信任哪个模型，而研究者也不清楚哪些现象仍未解决。为了使当前情况更加透明，我们提出了BamNLP情感中心，这是一个将48个情感语料库（我们自己的24个和其他团队的24个）整合为一种格式的网站，展示了在每个语料库及其组合上训练的模型，以及每个模型在每个语料库上的评估结果。跨语料库评估显示，当目标语料库与源语料库共享文本类型时，模型的性能中位数达到目标语料库模型的65%，但在不同文本类型之间仅为53%；情感价值和唤醒度的迁移效果良好（86-90%），而评价的迁移效果较差（61-64%）。我们进一步贡献了一个通用模型，该模型在所有人工标注的语料库上联合训练，能够预测类别、情感价值-唤醒度、评价和情感成分，分为两种变体：一种是视角模型，明确指出情感的归属者；另一种是无视角模型，我们在案例研究中使用。该模型在其自身数据上接近单一语料库模型的表现，但在没有语料库覆盖的文本上表现较差。我们通过各种案例研究展示了该中心的使用。",
+      "authors": [
+        "Roman Klinger"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.38303",
+      "tags": [
+        "文本情感",
+        "数据集/评测"
+      ],
+      "title": "The BamNLP Emotion Hub: Towards Generalizing Models for Multiple Tasks in Emotion Analysis",
+      "title_zh": "BamNLP情感中心：朝着情感分析多任务模型的通用化迈进",
+      "url": "/daily/2026-12-01/#paper-2611-38303"
+    },
+    {
+      "abstract": "Low-intensity facial expressions move the face by less than a millimetre on average. A slight tightening of the eyelids is one example. Such expressions make avatars look alive in video calls, games, film and augmented and virtual reality. Avatar pipelines store each frame as a short expression code, and face-tracking headsets send every expression through it. This code is fitted to average squared error, so large expressions dominate it and low-intensity ones are lost. We present FLINCH (Facial Libraries for INtensity-Conditioned Human expressions), an intensity-conditioned expression representation. It has one shape library per intensity band of root-mean-square (RMS) displacement from the neutral face: Subtle (0.1 to 0.3 mm), Mild (0.3 to 1 mm), Moderate (1 to 3 mm) and Large(above 3 mm). Each frame is stored as the parameters of whichever library reconstructs it best, plus a 2-bit index. Decoding stays linear, and the code is only 2 bits longer than a standard code with the same number of parameters. Evaluating each band separately reveals the loss that a single average error hides. On the FaMoS dataset at 70 parameters, FLINCH has 53% lower squared error than PCA trained on the same data on Subtle expressions and 26% lower on Mild ones, with no measurable loss on Large ones. PCA needs 117 parameters to match FLINCH on Subtle expressions. FLINCH preserves Subtle expressions better at every code size tested, from 8 to 383 parameters. It also has lower error than the expression spaces of FLAME and GNM, a VR headset rig and mesh autoencoders. It keeps 99% of a Subtle eyelid movement, against 86% for FLAME 2023. Refitted on Ava-256, FLINCH again has lower error than PCA in every band. It also lowers error on real spontaneous micro-expressions captured in 4D(4DME). We also build FLINCH-4D, a benchmark of over a million Ava-256 frames labelled by expression intensity, for release.",
+      "abstract_zh": "低强度的面部表情平均移动面部不到一毫米。眼睑的轻微收紧就是一个例子。这类表情使得虚拟形象在视频通话、游戏、电影以及增强现实和虚拟现实中看起来更具生气。虚拟形象处理管道将每一帧存储为一个短的表情代码，面部追踪耳机将每个表情通过该管道发送。该代码是基于均方误差进行拟合的，因此大幅表情主导了它，而低强度的表情则被忽略。我们提出了FLINCH（面部库用于强度条件的人类表情），一种强度条件的表情表示。它为每个根均方（RMS）位移强度带提供一个形状库，位移是相对于中性面部的：细微（0.1到0.3毫米）、轻微（0.3到1毫米）、中等（1到3毫米）和大（超过3毫米）。每一帧存储为重建效果最佳的库的参数，加上一个2位索引。解码保持线性，且该代码仅比具有相同参数数量的标准代码多2位。分别评估每个强度带揭示了单一平均误差所隐藏的损失。在FaMoS数据集上，使用70个参数，FLINCH在细微表情上的均方误差比在相同数据上训练的PCA低53%，在轻微表情上低26%，而在大幅表情上没有可测量的损失。PCA需要117个参数才能在细微表情上与FLINCH匹配。FLINCH在每个测试的代码大小（从8到383个参数）上都更好地保留了细微表情。它的误差也低于FLAME和GNM（虚拟现实耳机设备和网格自编码器）的表情空间。它保留了99%的细微眼睑运动，而FLAME 2023仅为86%。在Ava-256上重新拟合后，FLINCH在每个强度带上的误差再次低于PCA。它还降低了在4D（4DME）中捕获的真实自发微表情的误差。我们还构建了FLINCH-4D，这是一个超过一百万个由表情强度标注的Ava-256帧的基准，准备发布。",
+      "authors": [
+        "Swethasree Sribabu",
+        "Vishnu Raj",
+        "Gouthaman KV",
+        "Manivannan Muniyandi"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.38189",
+      "tags": [
+        "数据集/评测",
+        "面部表情"
+      ],
+      "title": "FLINCH: Preserving Subtle to Large Facial Expressions in 3D Face Models",
+      "title_zh": "FLINCH：在3D人脸模型中保留细微到大幅的面部表情",
+      "url": "/daily/2026-12-01/#paper-2611-38189"
+    },
+    {
+      "abstract": "Public support for refugees remains limited across many countries, and, in particular, scalable strategies to increase support are still scarce. Here, we test whether brief conversations with large language models (LLMs) can positively shift attitudes toward refugees and related policy support. For this, we introduce a set of dialogue-based LLM interventions designed to promote reflection, empathy, and perspective-taking; these include: (1) an interview-style interaction to encourage self-reflection, (2) an empathy-focused dialogue, and (3) an immersive roleplay. For comparison, we also test (4) a debunking condition that provides factual corrections. We evaluate these interventions across three large, preregistered experiments ($N = 1358$ in total). In Study 1 ($N = 554$, U.K.), we find significant within-subject effects for both the empathy-focused and the roleplay intervention. For example, the roleplay intervention increased support for refugee support by $9.7$ percentage points (p.p.) and policy endorsement by $5.7$ p.p. (both $p < 0.001$). In Study 2 ($N = 250$, Kenya), we replicate these effects in a non-WEIRD country, again observing that empathy and roleplay are effective. In Study 3 ($N = 554$, U.K.), we examine long-term effects using a between-subject design. Together, these findings demonstrate that brief, LLM-based dialogues can serve as scalable interventions to increase support for refugees. Moreover, the results provide insights into the mechanisms underlying these effects and provide recommendations for designing effective interventions that promote more supportive attitudes toward refugees.",
+      "abstract_zh": "在许多国家，公众对难民的支持仍然有限，特别是可扩展的增加支持的策略仍然稀缺。在此，我们测试了与大型语言模型（LLMs）进行简短对话是否能够积极改变对难民及相关政策支持的态度。为此，我们引入了一组基于对话的LLM干预措施，旨在促进反思、同理心和视角转换；这些措施包括：（1）鼓励自我反思的访谈式互动，（2）以同理心为重点的对话，以及（3）沉浸式角色扮演。为了进行比较，我们还测试了（4）提供事实纠正的反驳条件。我们在三个大型的预注册实验中评估这些干预措施（总样本量 $N = 1358$）。在研究1（$N = 554$，英国）中，我们发现同理心聚焦和角色扮演干预均产生了显著的被试内效应。例如，角色扮演干预使对难民支持的支持增加了 $9.7$ 个百分点（p.p.），对政策的支持增加了 $5.7$ 个百分点（均 $p < 0.001$）。在研究2（$N = 250$，肯尼亚）中，我们在一个非WEIRD国家重复了这些效应，再次观察到同理心和角色扮演是有效的。在研究3（$N = 554$，英国）中，我们使用被试间设计考察了长期效应。综合来看，这些发现表明，简短的基于LLM的对话可以作为可扩展的干预措施来增加对难民的支持。此外，结果提供了对这些效应背后机制的见解，并为设计有效的干预措施以促进对难民更支持的态度提供了建议。",
+      "authors": [
+        "Amirsiavosh Bashardoust",
+        "Ksenia Bykanova",
+        "Sebastian Maier",
+        "Abdurahman Maarouf",
+        "Dominique Geissler",
+        "Yash Raj Shrestha",
+        "Stefan Feuerriegel"
+      ],
+      "date": "2026-12-01",
+      "id": "2611.37984",
+      "tags": [
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "Interactions with large language models increase support for refugees",
+      "title_zh": "与大型语言模型的互动增加了对难民的支持",
+      "url": "/daily/2026-12-01/#paper-2611-37984"
+    },
     {
       "abstract": "We address text-driven social interaction video generation, where a caption names only the action and social norms decide the rest, such as who responds and when, where each person looks, and how each person feels. Although video generation has advanced significantly in the past few years, existing models still often get these interactions wrong, adding or dropping people, leaving actions unanswered, and performing actions out of order. We present InterVideo, which represents social behavior as a social plan of every person's 3D motion, gaze, and emotion. A vision-language model (VLM) trained on motion capture and in-the-wild videos generates the plan's motion and gaze from the caption, a learned critic chooses among its samples, and a larger VLM infers emotion. A video diffusion model then generates the video from the plan, following each person's pose, gaze, and emotion. On 400 held-out two-person captions, InterVideo depicts the interactions more faithfully than the video model it is built on (VQA accuracy .709 vs. .644) at comparable visual quality, with the largest gains in the people's actions, interactions, and gaze.",
       "abstract_zh": "我们研究基于文本驱动的社交互动视频生成，其中字幕仅命名动作，而社交规范决定其他因素，例如谁在何时作出反应、每个人的视线方向以及每个人的情感状态。尽管视频生成在过去几年中取得了显著进展，但现有模型仍常常错误地处理这些互动，增加或删除人物，留下未回答的动作，并且执行动作的顺序不当。我们提出了InterVideo，它将社交行为表示为每个人的三维运动、视线和情感的社交计划。一个经过运动捕捉和自然场景视频训练的视觉-语言模型（VLM）根据字幕生成计划中的运动和视线，一个学习的评估器在其样本中进行选择，而一个更大的VLM推断情感。然后，视频扩散模型根据该计划生成视频，遵循每个人的姿势、视线和情感。在400个保留的两人字幕上，InterVideo比其构建的基础视频模型更忠实地描绘了互动（视频问答准确率为0.709，而基础模型为0.644），在视觉质量相当的情况下，尤其在人物的动作、互动和视线方面取得了最大的提升。",

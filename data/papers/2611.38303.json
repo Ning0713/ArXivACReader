@@ -1,0 +1,53 @@
+{
+  "abstract": "Emotion analysis in text comprises several tasks, from the classification of emotion categories over valence and arousal regression to appraisal prediction, emotion component detection, and the labeling of experiencers and stimuli. Each of these tasks has been studied on corpora with their own label sets, annotation perspectives, and kinds of text. Models trained on one corpus are rarely evaluated on another. Therefore, practitioners who want to analyse their own texts do not know which model to trust, and researchers do not know which phenomena remain unsolved. To make the current situation more transparent, we present the BamNLP Emotion Hub, a website that brings together 48 emotion corpora (24 of our own and 24 of other groups) in one format, models trained on each corpus and on combinations of corpora, and the evaluation of every model on every corpus. The cross-corpus evaluation shows that models reach a median of 65% of the performance of the model trained on the target corpus when both share the kind of text, but only 53% across kinds of text; valence and arousal transfer well (86-90%), appraisals less so (61-64%). We further contribute a general model, trained jointly on all human-annotated corpora, that predicts categories, valence-arousal, appraisals and emotion components, in two variants: a perspective model, which is told whose emotion is meant, and a no-perspective model, which we use in the case studies. It comes close to the single-corpus models on their own data but drops on texts that no corpus covers. We illustrate the use of the hub with various case studies.",
+  "abstract_zh": "文本中的情感分析包括多个任务，从情感类别的分类到情感价值和唤醒度的回归，再到评价预测、情感成分检测以及经历者和刺激的标注。这些任务各自在具有不同标签集、注释视角和文本类型的语料库上进行了研究。训练于一个语料库的模型很少在另一个语料库上进行评估。因此，想要分析自己文本的实践者不知道该信任哪个模型，而研究者也不清楚哪些现象仍未解决。为了使当前情况更加透明，我们提出了BamNLP情感中心，这是一个将48个情感语料库（我们自己的24个和其他团队的24个）整合为一种格式的网站，展示了在每个语料库及其组合上训练的模型，以及每个模型在每个语料库上的评估结果。跨语料库评估显示，当目标语料库与源语料库共享文本类型时，模型的性能中位数达到目标语料库模型的65%，但在不同文本类型之间仅为53%；情感价值和唤醒度的迁移效果良好（86-90%），而评价的迁移效果较差（61-64%）。我们进一步贡献了一个通用模型，该模型在所有人工标注的语料库上联合训练，能够预测类别、情感价值-唤醒度、评价和情感成分，分为两种变体：一种是视角模型，明确指出情感的归属者；另一种是无视角模型，我们在案例研究中使用。该模型在其自身数据上接近单一语料库模型的表现，但在没有语料库覆盖的文本上表现较差。我们通过各种案例研究展示了该中心的使用。",
+  "arxiv_id": "2611.38303",
+  "arxiv_url": "https://arxiv.org/abs/2611.38303",
+  "authors": [
+    "Roman Klinger"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.720117+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.38303",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion analysis",
+      "情感分析",
+      "emotion",
+      "classification",
+      "detection",
+      "prediction",
+      "分类",
+      "检测",
+      "预测"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 80.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "The BamNLP Emotion Hub: Towards Generalizing Models for Multiple Tasks in Emotion Analysis",
+  "title_zh": "BamNLP情感中心：朝着情感分析多任务模型的通用化迈进",
+  "translation_url": "https://hjfy.top/arxiv/2611.38303"
+}

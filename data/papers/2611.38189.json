@@ -1,0 +1,50 @@
+{
+  "abstract": "Low-intensity facial expressions move the face by less than a millimetre on average. A slight tightening of the eyelids is one example. Such expressions make avatars look alive in video calls, games, film and augmented and virtual reality. Avatar pipelines store each frame as a short expression code, and face-tracking headsets send every expression through it. This code is fitted to average squared error, so large expressions dominate it and low-intensity ones are lost. We present FLINCH (Facial Libraries for INtensity-Conditioned Human expressions), an intensity-conditioned expression representation. It has one shape library per intensity band of root-mean-square (RMS) displacement from the neutral face: Subtle (0.1 to 0.3 mm), Mild (0.3 to 1 mm), Moderate (1 to 3 mm) and Large(above 3 mm). Each frame is stored as the parameters of whichever library reconstructs it best, plus a 2-bit index. Decoding stays linear, and the code is only 2 bits longer than a standard code with the same number of parameters. Evaluating each band separately reveals the loss that a single average error hides. On the FaMoS dataset at 70 parameters, FLINCH has 53% lower squared error than PCA trained on the same data on Subtle expressions and 26% lower on Mild ones, with no measurable loss on Large ones. PCA needs 117 parameters to match FLINCH on Subtle expressions. FLINCH preserves Subtle expressions better at every code size tested, from 8 to 383 parameters. It also has lower error than the expression spaces of FLAME and GNM, a VR headset rig and mesh autoencoders. It keeps 99% of a Subtle eyelid movement, against 86% for FLAME 2023. Refitted on Ava-256, FLINCH again has lower error than PCA in every band. It also lowers error on real spontaneous micro-expressions captured in 4D(4DME). We also build FLINCH-4D, a benchmark of over a million Ava-256 frames labelled by expression intensity, for release.",
+  "abstract_zh": "低强度的面部表情平均移动面部不到一毫米。眼睑的轻微收紧就是一个例子。这类表情使得虚拟形象在视频通话、游戏、电影以及增强现实和虚拟现实中看起来更具生气。虚拟形象处理管道将每一帧存储为一个短的表情代码，面部追踪耳机将每个表情通过该管道发送。该代码是基于均方误差进行拟合的，因此大幅表情主导了它，而低强度的表情则被忽略。我们提出了FLINCH（面部库用于强度条件的人类表情），一种强度条件的表情表示。它为每个根均方（RMS）位移强度带提供一个形状库，位移是相对于中性面部的：细微（0.1到0.3毫米）、轻微（0.3到1毫米）、中等（1到3毫米）和大（超过3毫米）。每一帧存储为重建效果最佳的库的参数，加上一个2位索引。解码保持线性，且该代码仅比具有相同参数数量的标准代码多2位。分别评估每个强度带揭示了单一平均误差所隐藏的损失。在FaMoS数据集上，使用70个参数，FLINCH在细微表情上的均方误差比在相同数据上训练的PCA低53%，在轻微表情上低26%，而在大幅表情上没有可测量的损失。PCA需要117个参数才能在细微表情上与FLINCH匹配。FLINCH在每个测试的代码大小（从8到383个参数）上都更好地保留了细微表情。它的误差也低于FLAME和GNM（虚拟现实耳机设备和网格自编码器）的表情空间。它保留了99%的细微眼睑运动，而FLAME 2023仅为86%。在Ava-256上重新拟合后，FLINCH在每个强度带上的误差再次低于PCA。它还降低了在4D（4DME）中捕获的真实自发微表情的误差。我们还构建了FLINCH-4D，这是一个超过一百万个由表情强度标注的Ava-256帧的基准，准备发布。",
+  "arxiv_id": "2611.38189",
+  "arxiv_url": "https://arxiv.org/abs/2611.38189",
+  "authors": [
+    "Swethasree Sribabu",
+    "Vishnu Raj",
+    "Gouthaman KV",
+    "Manivannan Muniyandi"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.676395+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.38189",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "微表情",
+      "benchmark",
+      "dataset"
+    ],
+    "reasons": [
+      "明确的情感计算任务"
+    ],
+    "score": 34.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "面部表情"
+    ]
+  },
+  "title": "FLINCH: Preserving Subtle to Large Facial Expressions in 3D Face Models",
+  "title_zh": "FLINCH：在3D人脸模型中保留细微到大幅的面部表情",
+  "translation_url": "https://hjfy.top/arxiv/2611.38189"
+}

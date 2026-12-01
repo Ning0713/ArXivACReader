@@ -1,0 +1,46 @@
+{
+  "abstract": "Songs influence how listeners think about people. With AI music services, which write and sing a song about any group on request, producing such songs on purpose and at scale has become easy. We therefore ask how AI-generated songs represent queer lives, compared to human-written songs. We compare four groups of song lyrics: human-composed songs associated with queer communities and other human-composed songs from the Genius data set, and AI-generated songs for prompts with and without a queer identity from the Sounds Queer data set. For the analysis, we apply an emotion model from the BamNLP Emotion Hub to predict emotion categories, valence and arousal, and appraisals, i.e., how an event mentioned in the text is evaluated. Our main findings are as follows: Human queer songs are more joyful than other human songs. AI songs are much more joyful than human songs in every genre, with or without a queer identity in the prompt. What distinguishes the AI's queer songs are the emotion trajectories: they move from sadness and confinement to joy and self-determination, while human songs show no unified emotional story arc.",
+  "abstract_zh": "歌曲影响听众对人们的看法。随着AI音乐服务的出现，这些服务可以根据请求为任何群体创作和演唱歌曲，因此有意且大规模地制作此类歌曲变得容易。因此，我们探讨AI生成的歌曲如何表现酷儿生活，与人类创作的歌曲相比。我们比较了四组歌曲歌词：与酷儿社区相关的人类创作歌曲和来自Genius数据集的其他人类创作歌曲，以及来自Sounds Queer数据集的有和没有酷儿身份提示的AI生成歌曲。在分析中，我们应用了BamNLP情感中心的情感模型来预测情感类别、效价和唤醒度，以及评估，即文本中提到的事件如何被评估。我们的主要发现如下：人类的酷儿歌曲比其他人类歌曲更快乐。AI歌曲在每个流派中，无论提示中是否包含酷儿身份，都比人类歌曲快乐得多。AI的酷儿歌曲的独特之处在于情感轨迹：它们从悲伤和压抑转向快乐和自我决定，而人类歌曲则没有统一的情感故事弧。",
+  "arxiv_id": "2611.40726",
+  "arxiv_url": "https://arxiv.org/abs/2611.40726",
+  "authors": [
+    "Roman Klinger",
+    "Sabine Weber"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.726761+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.40726",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotions",
+      "emotional",
+      "预测"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 21.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": []
+  },
+  "title": "Emotions and Appraisals in Human and AI-Generated Song Lyrics about Queer Lives",
+  "title_zh": "关于酷儿生活的人类与AI生成歌曲歌词中的情感与评估",
+  "translation_url": "https://hjfy.top/arxiv/2611.40726"
+}

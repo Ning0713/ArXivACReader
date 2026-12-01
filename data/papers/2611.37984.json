@@ -1,0 +1,56 @@
+{
+  "abstract": "Public support for refugees remains limited across many countries, and, in particular, scalable strategies to increase support are still scarce. Here, we test whether brief conversations with large language models (LLMs) can positively shift attitudes toward refugees and related policy support. For this, we introduce a set of dialogue-based LLM interventions designed to promote reflection, empathy, and perspective-taking; these include: (1) an interview-style interaction to encourage self-reflection, (2) an empathy-focused dialogue, and (3) an immersive roleplay. For comparison, we also test (4) a debunking condition that provides factual corrections. We evaluate these interventions across three large, preregistered experiments ($N = 1358$ in total). In Study 1 ($N = 554$, U.K.), we find significant within-subject effects for both the empathy-focused and the roleplay intervention. For example, the roleplay intervention increased support for refugee support by $9.7$ percentage points (p.p.) and policy endorsement by $5.7$ p.p. (both $p < 0.001$). In Study 2 ($N = 250$, Kenya), we replicate these effects in a non-WEIRD country, again observing that empathy and roleplay are effective. In Study 3 ($N = 554$, U.K.), we examine long-term effects using a between-subject design. Together, these findings demonstrate that brief, LLM-based dialogues can serve as scalable interventions to increase support for refugees. Moreover, the results provide insights into the mechanisms underlying these effects and provide recommendations for designing effective interventions that promote more supportive attitudes toward refugees.",
+  "abstract_zh": "在许多国家，公众对难民的支持仍然有限，特别是可扩展的增加支持的策略仍然稀缺。在此，我们测试了与大型语言模型（LLMs）进行简短对话是否能够积极改变对难民及相关政策支持的态度。为此，我们引入了一组基于对话的LLM干预措施，旨在促进反思、同理心和视角转换；这些措施包括：（1）鼓励自我反思的访谈式互动，（2）以同理心为重点的对话，以及（3）沉浸式角色扮演。为了进行比较，我们还测试了（4）提供事实纠正的反驳条件。我们在三个大型的预注册实验中评估这些干预措施（总样本量 $N = 1358$）。在研究1（$N = 554$，英国）中，我们发现同理心聚焦和角色扮演干预均产生了显著的被试内效应。例如，角色扮演干预使对难民支持的支持增加了 $9.7$ 个百分点（p.p.），对政策的支持增加了 $5.7$ 个百分点（均 $p < 0.001$）。在研究2（$N = 250$，肯尼亚）中，我们在一个非WEIRD国家重复了这些效应，再次观察到同理心和角色扮演是有效的。在研究3（$N = 554$，英国）中，我们使用被试间设计考察了长期效应。综合来看，这些发现表明，简短的基于LLM的对话可以作为可扩展的干预措施来增加对难民的支持。此外，结果提供了对这些效应背后机制的见解，并为设计有效的干预措施以促进对难民更支持的态度提供了建议。",
+  "arxiv_id": "2611.37984",
+  "arxiv_url": "https://arxiv.org/abs/2611.37984",
+  "authors": [
+    "Amirsiavosh Bashardoust",
+    "Ksenia Bykanova",
+    "Sebastian Maier",
+    "Abdurahman Maarouf",
+    "Dominique Geissler",
+    "Yash Raj Shrestha",
+    "Stefan Feuerriegel"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.719558+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.37984",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "empathy",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "dialogue",
+      "对话"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 21.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "共情交互"
+    ]
+  },
+  "title": "Interactions with large language models increase support for refugees",
+  "title_zh": "与大型语言模型的互动增加了对难民的支持",
+  "translation_url": "https://hjfy.top/arxiv/2611.37984"
+}

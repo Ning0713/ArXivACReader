@@ -1,0 +1,58 @@
+{
+  "abstract": "In emotional support conversations, user needs are dynamic, shifting across turns between emotional soothing, cognitive guidance, and their combinations. Existing methods often optimize a single user-state objective, such as emotional relief or cognitive growth, making it difficult to capture such need shifts. In this paper, we formulate emotional support dialogue as a need-aware multi-objective optimization problem, where agents learn to generate responses that balance multiple support objectives according to users' evolving needs. We propose MindFlow, a psychologically grounded user simulator that tracks users' emotional and cognitive needs at each turn, derives state-dependent preference vectors from personalized arousal curves, and models mental-state transitions with a dual-process system. Building on MindFlow, we introduce NeMo, a need-aware multi-objective reinforcement learning framework that estimates local multi-turn effects through forward simulation and dynamically aggregates emotional and cognitive rewards based on current support preferences. By converting delayed, multi-dimensional feedback into step-level optimization signals, NeMo improves credit assignment and aligns policy learning with long-term user-state improvement. Experiments show that NeMo consistently improves user-side state metrics and response-level supportive quality, with robust generalization under both Sim2Sim and Sim2Real evaluations.",
+  "abstract_zh": "在情感支持对话中，用户需求是动态的，在情感安慰、认知指导及其组合之间不断变化。现有方法通常优化单一的用户状态目标，如情感缓解或认知成长，这使得捕捉这种需求变化变得困难。在本文中，我们将情感支持对话形式化为一个关注需求的多目标优化问题，代理学习生成响应，以根据用户不断变化的需求平衡多个支持目标。我们提出了MindFlow，一个基于心理学的用户模拟器，能够跟踪用户在每个回合的情感和认知需求，从个性化的唤醒曲线中推导出状态依赖的偏好向量，并通过双重过程系统建模心理状态的转变。在MindFlow的基础上，我们引入了NeMo，一个关注需求的多目标强化学习框架，通过前向模拟估计局部多回合效果，并根据当前支持偏好动态聚合情感和认知奖励。通过将延迟的多维反馈转化为逐步优化信号，NeMo改善了信用分配，并将策略学习与长期用户状态改善对齐。实验表明，NeMo在用户侧状态指标和响应级支持质量上始终有所提升，并在Sim2Sim和Sim2Real评估中表现出强大的泛化能力。",
+  "arxiv_id": "2611.40462",
+  "arxiv_url": "https://arxiv.org/abs/2611.40462",
+  "authors": [
+    "Xiaohe Bo",
+    "Xueyang Feng",
+    "Rui Li",
+    "Zihang Tian",
+    "Xu Chen",
+    "Quanyu Dai"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.715276+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.40462",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional support",
+      "情感智能",
+      "情感支持",
+      "emotional",
+      "LLM",
+      "dialogue",
+      "生成",
+      "对话"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 100.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "共情交互",
+      "心理状态/福祉"
+    ]
+  },
+  "title": "Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents",
+  "title_zh": "关注需求的多目标强化学习用于情感智能的LLM代理",
+  "translation_url": "https://hjfy.top/arxiv/2611.40462"
+}

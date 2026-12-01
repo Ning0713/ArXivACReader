@@ -1,0 +1,48 @@
+{
+  "abstract": "Writing assistants polish a growing share of everyday messages before they are read, rewriting them into fluent, courteous prose. Top-leading studies characterize the effect as homogenization, measured as reduced lexical and stylistic diversity of the text that leaves the sender. However, we find that a larger effect lies at the receiver: polishing compresses the signals from which a reader judges how hostile, rude, or distressed the sender is. Each ten percent of a message rewritten costs 9.7% of the toxicity signal a reader recovers and 7.8% of the politeness signal, against under 1% for irony, empathy, sentiment, and topic. More importantly, even a reader retrained on polished text recovers only 39% of the lost toxicity signal, because differently hostile messages become nearly the same text. Across six human-annotated social signals and four open-weight polishers, the loss concentrates on the most hostile and rudest messages and traces to the forms a polisher is asked to remove. Specifically, we introduce Mezzo, which models polishing as a channel from the sender's state to the reader's inference. When half of the senders polish, a toxicity ranking finds a hostile sender 73% of the time if they wrote unaided and 6% if they polished.",
+  "abstract_zh": "写作助手在日常信息中扮演着越来越重要的角色，它们在信息被阅读之前对其进行润色，将其改写为流畅、礼貌的散文。顶尖研究将这一效果描述为同质化，表现为发送者所发送文本的词汇和风格多样性的减少。然而，我们发现更大的影响在于接收者：润色压缩了读者判断发送者的敌意、粗鲁或困扰程度的信号。每重写百分之十的信息，读者恢复的毒性信号损失9.7%，礼貌信号损失7.8%，而讽刺、同理心、情感和主题的损失则不足1%。更重要的是，即使是经过润色文本再训练的读者也只能恢复39%的丢失毒性信号，因为不同敌意的消息几乎变成相同的文本。在六个人工标注的社会信号和四个开放权重的润色器中，损失集中在最具敌意和粗鲁的信息上，并追溯到润色者被要求去除的形式。具体而言，我们引入了Mezzo，它将润色建模为从发送者状态到读者推断的通道。当一半的发送者进行润色时，毒性排名发现，如果他们在没有帮助的情况下写作，敌意发送者的识别率为73%，而如果他们进行了润色，则仅为6%。",
+  "arxiv_id": "2611.38526",
+  "arxiv_url": "https://arxiv.org/abs/2611.38526",
+  "authors": [
+    "Zhimei Chen",
+    "Mu Chen"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-01",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-01T23:39:34.720731+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2611.38526",
+  "published_at": "2026-12-01",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "empathy",
+      "LLM",
+      "识别"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-01"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-01",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-01"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": [
+      "情感大模型",
+      "共情交互"
+    ]
+  },
+  "title": "LLM Polishing as Dynamic Range Compression of Social Signals",
+  "title_zh": "将大型语言模型润色视为社会信号的动态范围压缩",
+  "translation_url": "https://hjfy.top/arxiv/2611.38526"
+}
