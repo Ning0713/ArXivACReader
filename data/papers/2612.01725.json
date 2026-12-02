@@ -1,0 +1,56 @@
+{
+  "abstract": "Large Language Models (LLMs) and memory system agents have become essential for long-term conversational interactions. However, existing LLM-based conversational agents typically treat emotional information as general contextual tokens, resulting in uniform memory processing that dilutes personalization and undermines user trust. To bridge this gap, we propose an \\textbf{E}motion-Disentangled \\textbf{M}emory \\textbf{M}anagement Framework for LLM \\textbf{A}gents (\\textbf{EMMA}). First, we introduce an \\textbf{A}ffective \\textbf{R}outing \\textbf{G}ate Network (\\textbf{ARG-Net}) that decouples memory encoding into two distinct routes: an affective route preserving sentiment polarity and intensity, and a contextual route capturing factual event progress. This disentanglement prevents emotional decay during memory consolidation. Second, we design a dynamic information maintenance and archival module that continuously updates high-frequency memories while offloading low-frequency information into long-term storage. To balance speed and accuracy, we propose a two-stage hybrid retrieval method that jointly accesses memories across both high-frequency memory pools and low-frequency vector databases. We evaluate our framework on EvoEmo and HLME datasets across five core metrics. Results show consistent superiority over state-of-the-art baselines in effectiveness and efficiency, with over 10\\% gains in emotional recall, personalization alignment, and dialogue consistency.",
+  "abstract_zh": "大型语言模型（LLMs）和记忆系统代理在长期对话互动中变得至关重要。然而，现有的基于LLM的对话代理通常将情感信息视为一般上下文标记，导致统一的记忆处理，这稀释了个性化并削弱了用户信任。为了解决这一问题，我们提出了一种情感解耦记忆管理框架（Emotion-Disentangled Memory Management Framework for LLM Agents，简称EMMA）。首先，我们引入了一种情感路由门网络（Affective Routing Gate Network，简称ARG-Net），将记忆编码解耦为两条不同的路径：一条情感路径保留情感极性和强度，另一条上下文路径捕捉事实事件的进展。这种解耦防止了记忆巩固过程中的情感衰减。其次，我们设计了一个动态信息维护和归档模块，持续更新高频记忆，同时将低频信息转移到长期存储中。为了平衡速度和准确性，我们提出了一种两阶段混合检索方法，联合访问高频记忆池和低频向量数据库。我们在EvoEmo和HLME数据集上评估了我们的框架，涵盖五个核心指标。结果显示，在有效性和效率上，EMMA在情感回忆、个性化对齐和对话一致性方面均比最先进的基线方法有超过10%的提升。",
+  "arxiv_id": "2612.01725",
+  "arxiv_url": "https://arxiv.org/abs/2612.01725",
+  "authors": [
+    "Peng Liu",
+    "Jihao Zhao",
+    "Zhen Tao",
+    "Yansong Zhang",
+    "Cuiping Li",
+    "Suyun Zhao",
+    "Zhiyu Li",
+    "Hong Chen"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.643610+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.01725",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotional",
+      "affective",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "dialogue",
+      "对话"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 33.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": []
+  },
+  "title": "Emotion-Disentangled Memory Management Framework for LLM Agents",
+  "title_zh": "情感解耦记忆管理框架用于大型语言模型代理",
+  "translation_url": "https://hjfy.top/arxiv/2612.01725"
+}

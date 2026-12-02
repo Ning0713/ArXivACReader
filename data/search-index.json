@@ -1,6 +1,204 @@
 {
-  "generated_at": "2026-12-01T23:39:52.635995+00:00",
+  "generated_at": "2026-12-02T06:56:48.147742+00:00",
   "items": [
+    {
+      "abstract": "Linguistic features play a significant role in models of text comprehension and multiple text comprehension. This study takes a novel perspective on linguistic features by specifically focusing on selected semantic grammatical features whose functions are directly related to the skills required in scenarios of online reasoning by students. Students need to evaluate the truth and credibility of online information and synthesize or reconcile information obtained from different sources. Evaluating information can be facilitated by the use of features from the semantic domains of modality (the truth status or necessity of a proposition), irrealis/mood (its reality status or hypotheticality) and evidentiality (indicating its direct or indirect source). Synthesizing or reconciling information can be associated with the use of conjunctions (e.g. if, because) for establishing semantic relations between individual clauses and weighing them against each other. The data are from scenario-based tasks. Undergraduate students were asked to write responses of about 200 words on the basis of unrestricted internet search. A sample of 100 responses from a domain-specific task in economics was analyzed qualitatively and quantitatively. The study examined correlations between the scores assigned to students' task responses with the use of individual grammatical features from the selected semantic domains. The main results are: First, the quantitative analysis showed significant correlations that highlight the potential of the linguistic modeling of these features for assessing students' critical reasoning skills. Second, the qualitative analysis revealed that the scoring cannot be explained solely by frequency of use. It should also be explained by variation in the use of different markers and specific patterns of feature combination when constructing coherent argumentative texts.",
+      "abstract_zh": "语言特征在文本理解和多文本理解模型中扮演着重要角色。本研究从一个新颖的视角探讨语言特征，特别关注与学生在线推理场景中所需技能直接相关的特定语义语法特征。学生需要评估在线信息的真实性和可信度，并综合或调和来自不同来源的信息。评估信息可以通过使用来自语义领域的特征来促进，包括情态（命题的真实性状态或必要性）、非现实/语气（其现实状态或假设性）和证据性（指示其直接或间接来源）。综合或调和信息可以与使用连词（例如 if, because）建立个别子句之间的语义关系并相互权衡相关联。数据来自基于情境的任务。要求本科生在不受限制的互联网搜索基础上撰写约200字的回应。对来自经济学领域特定任务的100个回应样本进行了定性和定量分析。本研究考察了学生任务回应得分与所选语义领域中个别语法特征使用之间的相关性。主要结果为：首先，定量分析显示出显著相关性，突显了这些特征的语言建模在评估学生批判性推理技能方面的潜力。其次，定性分析揭示得分不能仅通过使用频率来解释，还应通过不同标记的使用变化和在构建连贯论证文本时特征组合的特定模式来解释。",
+      "authors": [
+        "Walter Bisang",
+        "Alexander Mehler",
+        "Patryk Czerwinski",
+        "Maxim Konca",
+        "Jeremias Graf"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.02158",
+      "tags": [
+        "文本情感"
+      ],
+      "title": "The semantics of grammatical features as an indicator of students' performance in Critical Online Reasoning tasks in economics",
+      "title_zh": "语法特征的语义作为学生在经济学在线批判性推理任务中表现的指标",
+      "url": "/daily/2026-12-02/#paper-2612-02158"
+    },
+    {
+      "abstract": "Achieving natural and controllable emotional expression remains a key challenge in text-to-speech (TTS) synthesis. Reinforcement learning offers a promising approach through emotion reward optimization. However, such optimization relies on reward models that can reliably recognize emotions in synthesized speech. Since human-verified emotional labels for synthesized speech are scarce, existing methods typically employ speech emotion recognition (SER) models trained on real human speech as reward models. Yet, we identify a substantial misalignment between such models and human judgments on synthesized speech. To address this issue, we curate an open-source dataset of manually filtered synthesized speech with clear emotional expression and train a de-biased emotion reward model that better aligns with human judgments. Based on this model, we introduce Dr.EMO, a post-training framework that integrates human-aligned emotion reward modeling with multi-objective group relative policy optimization to enhance emotional expressiveness while preserving general TTS capabilities. Experiments demonstrate that Dr.EMO achieves state-of-the-art emotional expressiveness among the evaluated systems, with over 90% of synthesized utterances exhibiting clear emotional expression. Our findings highlight the importance of reliable, de-biased rewards for effective emotional TTS training.",
+      "abstract_zh": "实现自然且可控的情感表达仍然是文本到语音（TTS）合成中的一项关键挑战。强化学习通过情感奖励优化提供了一种有前景的方法。然而，这种优化依赖于能够可靠识别合成语音中情感的奖励模型。由于经过人工验证的合成语音情感标签稀缺，现有方法通常采用基于真实人类语音训练的语音情感识别（SER）模型作为奖励模型。然而，我们发现这些模型与人类对合成语音的判断之间存在显著的不一致。为了解决这一问题，我们整理了一个开源数据集，包含经过人工筛选的具有明确情感表达的合成语音，并训练了一个去偏见的情感奖励模型，使其与人类判断更好地对齐。基于该模型，我们提出了Dr.EMO，一个后训练框架，将人类对齐的情感奖励建模与多目标组相对策略优化相结合，以增强情感表现力，同时保持一般的TTS能力。实验表明，Dr.EMO在评估系统中实现了最先进的情感表现力，超过90%的合成语音表现出清晰的情感表达。我们的研究结果强调了可靠的去偏见奖励在有效情感TTS训练中的重要性。",
+      "authors": [
+        "Haishu Zhao",
+        "Yuan Ge",
+        "Bingsen Zhou",
+        "Bingyu Liu",
+        "AoKai Hao",
+        "Kaiyang Ye",
+        "Junxiang Zhang",
+        "Chenglong Wang",
+        "Jingbo Zhu",
+        "Zhengtao Yu",
+        "Tong Xiao"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.01849",
+      "tags": [
+        "情感生成",
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech",
+      "title_zh": "Dr.EMO：情感表达文本到语音的去偏见奖励优化",
+      "url": "/daily/2026-12-02/#paper-2612-01849"
+    },
+    {
+      "abstract": "Large Language Models (LLMs) and memory system agents have become essential for long-term conversational interactions. However, existing LLM-based conversational agents typically treat emotional information as general contextual tokens, resulting in uniform memory processing that dilutes personalization and undermines user trust. To bridge this gap, we propose an \\textbf{E}motion-Disentangled \\textbf{M}emory \\textbf{M}anagement Framework for LLM \\textbf{A}gents (\\textbf{EMMA}). First, we introduce an \\textbf{A}ffective \\textbf{R}outing \\textbf{G}ate Network (\\textbf{ARG-Net}) that decouples memory encoding into two distinct routes: an affective route preserving sentiment polarity and intensity, and a contextual route capturing factual event progress. This disentanglement prevents emotional decay during memory consolidation. Second, we design a dynamic information maintenance and archival module that continuously updates high-frequency memories while offloading low-frequency information into long-term storage. To balance speed and accuracy, we propose a two-stage hybrid retrieval method that jointly accesses memories across both high-frequency memory pools and low-frequency vector databases. We evaluate our framework on EvoEmo and HLME datasets across five core metrics. Results show consistent superiority over state-of-the-art baselines in effectiveness and efficiency, with over 10\\% gains in emotional recall, personalization alignment, and dialogue consistency.",
+      "abstract_zh": "大型语言模型（LLMs）和记忆系统代理在长期对话互动中变得至关重要。然而，现有的基于LLM的对话代理通常将情感信息视为一般上下文标记，导致统一的记忆处理，这稀释了个性化并削弱了用户信任。为了解决这一问题，我们提出了一种情感解耦记忆管理框架（Emotion-Disentangled Memory Management Framework for LLM Agents，简称EMMA）。首先，我们引入了一种情感路由门网络（Affective Routing Gate Network，简称ARG-Net），将记忆编码解耦为两条不同的路径：一条情感路径保留情感极性和强度，另一条上下文路径捕捉事实事件的进展。这种解耦防止了记忆巩固过程中的情感衰减。其次，我们设计了一个动态信息维护和归档模块，持续更新高频记忆，同时将低频信息转移到长期存储中。为了平衡速度和准确性，我们提出了一种两阶段混合检索方法，联合访问高频记忆池和低频向量数据库。我们在EvoEmo和HLME数据集上评估了我们的框架，涵盖五个核心指标。结果显示，在有效性和效率上，EMMA在情感回忆、个性化对齐和对话一致性方面均比最先进的基线方法有超过10%的提升。",
+      "authors": [
+        "Peng Liu",
+        "Jihao Zhao",
+        "Zhen Tao",
+        "Yansong Zhang",
+        "Cuiping Li",
+        "Suyun Zhao",
+        "Zhiyu Li",
+        "Hong Chen"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.01725",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "Emotion-Disentangled Memory Management Framework for LLM Agents",
+      "title_zh": "情感解耦记忆管理框架用于大型语言模型代理",
+      "url": "/daily/2026-12-02/#paper-2612-01725"
+    },
+    {
+      "abstract": "Personal diaries, sensors, and questionnaires describe daily life at different temporal and semantic scales, making it difficult to connect observations that belong to the same situation. We propose a knowledge-based Situational Context Model that represents daily life as sequences of episodes. Each episode connects a person's perceived place and activity with the people and objects involved. Adjacent episodes can be grouped by place as activities change or by activity as places change. The Enhanced Entity Type Graph specifies these relationships and guides their tabular implementation. We evaluated the model using four weeks of SmartUnitn2 observations from 158 university students in Trento, enriched with OpenStreetMap data. Across 79,693 complete diary records, the number of representational units fell by 48.88% for episodes, 76.45% for place contexts, and 50.99% for activity contexts. Assigning the first reported mood in each episode to all its member records recovered 90.87\\% of the original mood labels. In current-state classification on matched diary records under chronological and whole-component holdouts, the evaluated contextual features showed no consistent Macro-F1 advantage over identical integrated attributes and simpler temporal summaries. These findings identify a practical trade-off between compact summaries and the within-situation changes needed for downstream analysis.",
+      "abstract_zh": "个人日记、传感器和问卷在不同的时间和语义尺度上描述日常生活，这使得连接属于同一情境的观察变得困难。我们提出了一种基于知识的情境上下文模型，将日常生活表示为一系列情节。每个情节将一个人感知的地点和活动与相关的人和物体连接起来。相邻的情节可以根据活动变化而按地点分组，或根据地点变化而按活动分组。增强实体类型图（Enhanced Entity Type Graph）指定了这些关系并指导其表格实现。我们使用来自特伦托的158名大学生的四周SmartUnitn2观察数据进行模型评估，并结合了OpenStreetMap数据。在79,693条完整的日记记录中，情节的表现单元数量减少了48.88%，地点上下文减少了76.45%，活动上下文减少了50.99%。将每个情节中首次报告的情绪分配给其所有成员记录，恢复了90.87%的原始情绪标签。在按时间顺序和整体组件保留的匹配日记记录上的当前状态分类中，评估的上下文特征在宏观F1值上未显示出相对于相同集成属性和更简单时间摘要的一致优势。这些发现揭示了紧凑摘要与下游分析所需的情境内变化之间的实际权衡。",
+      "authors": [
+        "Xiaoyue Li",
+        "Fausto Giunchiglia",
+        "Haonan Zhao"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.01545",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "A Situational Context Model for Context-aware Prediction",
+      "title_zh": "情境感知预测的情境上下文模型",
+      "url": "/daily/2026-12-02/#paper-2612-01545"
+    },
+    {
+      "abstract": "Portrait photography is ubiquitous and has become an integral part of everyday life for recording moments and expressing emotions. Professional photographers can easily determine where to stand and how to pose by analyzing the shooting subject and environment, which is difficult for ordinary people. Recent advances in Multimodal Large Language Models (MLLMs) have demonstrated their potential for photography guidance. However, the extent to which advanced MLLMs lag behind professional photographers in portrait photography remains underexplored. To address the above challenges, we first contribute PortraitBench, a comprehensive benchmark for evaluating the capabilities of MLLMs in portrait photography Understanding and Recommendation. Specifically, PortraitBench-U assesses the capability of photographer-oriented visual understanding using question answering, including pose, orientation, lateral displacement, and depth. PortraitBench-R measures the capability of shooting recommendation through hierarchical comparisons with photographer-captured portraits across different levels of shooting difficulty. Based on PortraitBench, we further propose PortraitGuide, a unified understand-then-recommend framework that delivers both concrete textual suggestions and intuitive visual reference for portrait photography. A conditional tokenization mechanism is designed to identify aesthetic issues by considering subject physique and scene geometry, based on which a multi-objective generation scheme is proposed to derive posing and positioning recommendations. PortraitBench reveals the limitations of state-of-the-art MLLMs in portrait photography. Extensive experiments and comparisons also demonstrate the superiority of the proposed PortraitGuide.",
+      "abstract_zh": "肖像摄影无处不在，已成为记录瞬间和表达情感的日常生活中不可或缺的一部分。专业摄影师通过分析拍摄对象和环境，能够轻松判断站位和摆姿势，而这对于普通人来说则较为困难。近年来，多模态大型语言模型（Multimodal Large Language Models, MLLMs）的进展展示了其在摄影指导方面的潜力。然而，先进的 MLLMs 在肖像摄影方面与专业摄影师之间的差距仍然未得到充分探索。为了解决上述挑战，我们首先贡献了 PortraitBench，这是一个全面的基准测试，用于评估 MLLMs 在肖像摄影理解与推荐方面的能力。具体而言，PortraitBench-U 通过问答评估摄影师导向的视觉理解能力，包括姿势、方向、横向位移和深度。PortraitBench-R 通过与不同拍摄难度水平的摄影师拍摄肖像进行分层比较，衡量拍摄推荐的能力。基于 PortraitBench，我们进一步提出了 PortraitGuide，一个统一的理解-推荐框架，提供具体的文本建议和直观的视觉参考，以用于肖像摄影。设计了一种条件标记机制，通过考虑拍摄对象的体型和场景几何来识别美学问题，并基于此提出了一种多目标生成方案，以推导姿势和定位建议。PortraitBench 揭示了当前最先进的 MLLMs 在肖像摄影中的局限性。大量实验和比较也证明了所提出的 PortraitGuide 的优越性。",
+      "authors": [
+        "Zhichao Yang",
+        "Tianjiao Gu",
+        "Zhixuan Yan",
+        "Leida Li",
+        "Xiangfei Sheng",
+        "Pengfei Chen",
+        "Giuseppe Valenzise"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.00832",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "情感大模型"
+      ],
+      "title": "From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography",
+      "title_zh": "从理解到推荐：基准测试与赋能多模态大型语言模型在肖像摄影中的应用",
+      "url": "/daily/2026-12-02/#paper-2612-00832"
+    },
+    {
+      "abstract": "Multimodal Aspect-Based Sentiment Analysis (MABSA) integrates textual and visual information to identify aspect terms and predict their sentiment polarities in multimodal social media posts. Existing methods mainly rely on aspect--image alignment followed by multimodal fusion, overlooking that aligned visual information may not provide useful sentiment evidence. To address this limitation, we propose ACER, an Aspect-Centered Evidence Reasoning framework for end-to-end MABSA. Going beyond alignment-based fusion, ACER treats each candidate aspect as an independent reasoning unit and evaluates its supporting evidence before prediction. Specifically, it collects aspect-specific textual and visual evidence through query-conditioned attention, and progressively estimates aspect--image alignment, visual sentiment usefulness, and overall evidence sufficiency. These evidence decisions guide the filtering of unsupported aspect candidates and the selective weighting of visual information according to its sentiment usefulness. To supervise the intermediate reasoning process, we employ large language models and multimodal large language models as offline teachers to generate structured aspect-level annotations, while inference requires only the original text--image pair. We further introduce a human-verified evidence-level diagnostic protocol for evaluating textual evidence grounding, aspect--image alignment, visual sentiment usefulness, and aspect-specific visual evidence roles beyond conventional task-level metrics. Experiments on Twitter-2015 and Twitter-2017 show that ACER achieves state-of-the-art performance and substantially outperforms recent large multimodal models, demonstrating the effectiveness of aspect-centered evidence reasoning.",
+      "abstract_zh": "多模态基于方面的情感分析（MABSA）整合文本和视觉信息，以识别方面术语并预测其在多模态社交媒体帖子中的情感极性。现有方法主要依赖于方面与图像的对齐，然后进行多模态融合，忽视了对齐的视觉信息可能并未提供有用的情感证据。为了解决这一局限性，我们提出了ACER，一个面向方面的证据推理框架，用于端到端的MABSA。ACER超越了基于对齐的融合，将每个候选方面视为独立的推理单元，并在预测之前评估其支持证据。具体而言，它通过查询条件注意机制收集特定于方面的文本和视觉证据，并逐步估计方面与图像的对齐、视觉情感的有用性以及整体证据的充分性。这些证据决策指导过滤不支持的方面候选，并根据其情感有用性选择性加权视觉信息。为了监督中间推理过程，我们采用大型语言模型和多模态大型语言模型作为离线教师生成结构化的方面级注释，而推理仅需原始的文本-图像对。我们进一步引入了一种经过人工验证的证据级诊断协议，用于评估文本证据的基础、方面与图像的对齐、视觉情感的有用性以及超越传统任务级指标的特定于方面的视觉证据角色。在Twitter-2015和Twitter-2017上的实验表明，ACER实现了最先进的性能，并显著超越了近期的大型多模态模型，展示了基于方面的证据推理的有效性。",
+      "authors": [
+        "Yitong Zhu",
+        "Hao Zheng",
+        "Yiwen Chen",
+        "Man Luo",
+        "David Whitney"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.00684",
+      "tags": [
+        "文本情感",
+        "多模态情感",
+        "情感大模型"
+      ],
+      "title": "Alignment Is Not Usefulness: Aspect-Centered Evidence Reasoning for Multimodal Aspect-Based Sentiment Analysis",
+      "title_zh": "对齐并非有用性：面向多模态基于方面的情感分析的基于方面的证据推理",
+      "url": "/daily/2026-12-02/#paper-2612-00684"
+    },
+    {
+      "abstract": "The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypothesis space distilled from a 200-instance EChO benchmark, coupled with HumanLM, chosen specifically to ground qualitative emotional and behavioral evidence without the semantic drift of standard autoregressive LLMs. The framework evaluates team responses across five psychologically grounded dimensions: emotional stage, energy, attitude, EVLN response, and resistance type. Experimental results demonstrate high rule-adherence faithfulness, reaching 97.9%, while characterizing a quantified rule-adherence-performance trade-off. These findings demonstrate that higher-order symbolic constraints enable explainable behavioral prediction across multidimensional psychological constructs, establishing a quantifiable benchmark for neuro-symbolic execution faithfulness.",
+      "abstract_zh": "本研究的主要问题是：在一个结构化的组织变革基准（EChO）中，通过高阶归纳发现的类别级规则在多大程度上能够系统性地引导状态对齐的神经执行器实现可信且可解释的团队层级行为预测，以及规则遵循与无约束模型性能之间的权衡关系是什么？为了解决这个问题，我们引入了15条学习到的类别级规则，作为从200个实例的EChO基准中提炼出的可检视假设空间，并结合HumanLM，特别选择该模型以确保定性情感和行为证据的基础，而不受标准自回归LLM的语义漂移影响。该框架在五个心理学基础维度上评估团队反应：情感阶段、能量、态度、EVLN反应和抵抗类型。实验结果表明，规则遵循的可信度高达97.9%，同时量化了规则遵循与性能之间的权衡。这些发现表明，高阶符号约束使得在多维心理构念中实现可解释的行为预测成为可能，为神经符号执行的可信性建立了一个可量化的基准。",
+      "authors": [
+        "Nisrine Ait Khayi"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.00610",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "心理状态/福祉"
+      ],
+      "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+      "title_zh": "高阶符号引导下的可信LLM推理：一种神经符号方法用于团队层级行为预测",
+      "url": "/daily/2026-12-02/#paper-2612-00610"
+    },
+    {
+      "abstract": "On-device virtual assistants run dozens of lightweight text classifiers--spanning intent detection, topic routing, sentiment analysis, and spam filtering---and the standard engineering solution is to train, store, and maintain one separate neural model per task. In this paper, we show that a single vocabulary-free encoder of 1.1,MB can serve all of them simultaneously and extend to brand-new tasks without a single gradient step. Each task owns a 1,KB low-rank similarity lens; when a new task arrives, its lens is solved in closed form from just 20 labelled examples per class. The central technical obstacle is that a compact hashed encoder knows nothing about words absent from its initial training tasks. We overcome this bottleneck by pre-filling the shared hash table via sparse least squares against a sentence-embedding teacher's word vectors, and then distilling that teacher over a general English corpus during multi-task training. Across eight public benchmarks, one shared encoder matches or outperforms eight separate models (93.1 vs.\\ 92.1 average over the seven classification tasks) while cutting total storage across all eight tasks from 7,960 to 1,096,KB. Added from 20 shots per class, unseen tasks come within about one point of a TF-IDF classifier trained on the same shots and substantially outperform per-task neural models trained from scratch, while trailing a $7\\times$ larger static embedding model. On spoken utterances (SLURP transcribed with Whisper), an ASR-invariance objective improves intent accuracy across every word-error-rate band. Finally, we present an honest baseline audit showing that simple TF-IDF classifiers beat several published tiny-model numbers when per-task memory is unconstrained, and we release code that reproduces every table on a single free GPU.",
+      "abstract_zh": "设备内虚拟助手运行着数十个轻量级文本分类器，涵盖意图检测、主题路由、情感分析和垃圾邮件过滤，而标准的工程解决方案是为每个任务训练、存储和维护一个独立的神经模型。本文展示了一个1.1MB的无词汇编码器可以同时服务于所有这些任务，并且在没有任何梯度步骤的情况下扩展到全新的任务。每个任务拥有一个1KB的低秩相似性透镜；当新任务到来时，其透镜可以通过每个类别仅20个标记示例以封闭形式求解。主要的技术障碍在于，一个紧凑的哈希编码器对其初始训练任务中缺失的单词一无所知。我们通过对句子嵌入教师的词向量进行稀疏最小二乘法，预填充共享哈希表，从而克服了这一瓶颈，然后在多任务训练期间对该教师进行蒸馏。在八个公共基准测试中，一个共享编码器的性能与八个独立模型相当或更优（在七个分类任务中平均为93.1对92.1），同时将所有八个任务的总存储从7960KB减少到1096KB。通过每个类别20个样本添加的未见任务，其性能接近于在相同样本上训练的TF-IDF分类器，并显著优于从头训练的每个任务神经模型，但落后于一个$7 imes$更大的静态嵌入模型。在口语表达（使用Whisper转录的SLURP）中，一个ASR不变性目标提高了每个字错误率区间的意图准确性。最后，我们提供了一个诚实的基线审计，显示简单的TF-IDF分类器在每个任务内存不受限制时超越了几篇已发布的小模型数据，并发布了代码，以在单个免费GPU上重现每个表格。",
+      "authors": [
+        "Sayan Rakshit"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.00445",
+      "tags": [
+        "文本情感",
+        "数据集/评测"
+      ],
+      "title": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form",
+      "title_zh": "一个编码器，多种细微差别：以封闭形式添加设备内文本分类任务",
+      "url": "/daily/2026-12-02/#paper-2612-00445"
+    },
+    {
+      "abstract": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms at the median, compared with 35.15 ms for Wav2Small. My first student gave nearly identical arousal and dominance scores and struggled to distinguish happy from angry speech. I kept the architecture fixed and revised the training targets and loss weights. On a 14-speaker CREMA-D subset, the student's AUC for ranking happy speech above angry speech rose from 0.40 to 0.707. This improvement came at the same inference cost.",
+      "abstract_zh": "我蒸馏了Wav2Nano，一个157 KB的语音模型，其参数数量大约是WavLM教师模型的1/10,000，用于在iPhone和Android上估计声调情感。该模型评估声音的活力、果断性以及积极或消极的情感。对于十秒的语音，Wav2Nano需要0.840亿次浮点运算（GFLOPs），而WavLM需要360.624 GFLOPs，Wav2Small的重新实现需要1.564 GFLOPs。在一条Apple M3 CPU线程上，Wav2Nano在中位数下以19.52毫秒的时间完成相同的窗口，而Wav2Small则为35.15毫秒。我的第一位学生给出了几乎相同的唤醒度和主导度评分，并且在区分快乐与愤怒的语音时遇到了困难。我保持架构不变，修订了训练目标和损失权重。在一个包含14位说话者的CREMA-D子集上，学生在将快乐语音排名高于愤怒语音的AUC从0.40提升至0.707。这一改进是在相同的推理成本下实现的。",
+      "authors": [
+        "Sabber Ahamed"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.00324",
+      "tags": [
+        "语音情感"
+      ],
+      "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+      "title_zh": "Wav2Nano：一个157 KB的蒸馏语音模型用于设备上的声调情感估计",
+      "url": "/daily/2026-12-02/#paper-2612-00324"
+    },
+    {
+      "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) produce descriptions that often sound plausible but fail to track their directions. We propose Natural Language Dictionaries (NLD), which learns a small set of natural-language descriptions directly from examples of the behavior. Each description starts as a trainable soft prompt that the model uses to rate how strongly a response expresses it. NLD trains these prompts so that their ratings together explain how responses with the behavior differ from one another, and then finds directions in the model's activations that track and steer each one. Across social sycophancy, deception, and emotion, NLD's descriptions consistently match their directions more closely than those of PCA and SAEs. NLD dictionaries are also more selective, as steering along one entry changes its own behavior more than the others. Finally, both NLD's descriptions and its directions detect the behavior in new datasets, matching or exceeding PCA, SAEs, and expert taxonomies.",
+      "abstract_zh": "大型语言模型（LLM）研究通常将诸如谄媚等广泛行为视为一个单一单位。然而，分享广泛行为的响应可能反映出不同的潜在行为。一种谄媚的响应可能会同意用户，而另一种则会称赞他们。这不仅仅是措辞上的差异，因为模型本身将这些行为分别表示。但手动拆分广泛行为可能会忽视这种内部结构，而主成分分析（PCA）和稀疏自编码器（SAEs）等方法产生的描述往往听起来合理，但未能追踪其方向。我们提出了自然语言词典（NLD），它直接从行为示例中学习一小组自然语言描述。每个描述最初作为一个可训练的软提示，模型利用它来评估响应表达该描述的强度。NLD训练这些提示，使得它们的评分共同解释具有该行为的响应之间的差异，然后在模型的激活中找到跟踪和引导每个描述的方向。在社交谄媚、欺骗和情感等方面，NLD的描述与其方向的匹配程度始终优于PCA和SAEs。此外，NLD词典的选择性更强，因为沿着一个条目的引导会比其他条目更显著地改变其自身行为。最后，NLD的描述及其方向在新数据集中也能检测到该行为，匹配或超越PCA、SAEs和专家分类法。",
+      "authors": [
+        "Daniel Vennemeyer",
+        "Saptarshi Ghosh",
+        "Yidan Jin",
+        "Tommaso Giovannini",
+        "Tianyu Jiang"
+      ],
+      "date": "2026-12-02",
+      "id": "2612.00242",
+      "tags": [
+        "情感大模型",
+        "社交信号",
+        "数据集/评测"
+      ],
+      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+      "title_zh": "自然语言词典：学习大型语言模型行为的可解释分解",
+      "url": "/daily/2026-12-02/#paper-2612-00242"
+    },
     {
       "abstract": "Understanding human emotional responses to 3D environments is important for affect-aware spatial design and virtual environment creation. However, existing visual affective datasets primarily focus on images and videos, with limited resources capturing human emotional responses to immersive 3D environments. To address this gap, we introduce EmoRama3D, a human-annotated dataset for affective perception of 3D environments, featuring diverse and editable 3D scenes, immersive VR-based annotations, and both dimensional and categorical affective representations (i.e., valence, arousal, and dominance (VAD) dimensions and Mikels-8 emotion categories). EmoRama3D comprises 159 editable 3D scenes and 186 panoramic renderings, annotated by 22 participants through immersive VR. To construct the dataset, we develop a pipeline for collecting and rendering 3D scenes, along with a VR-based annotation system for capturing human emotional responses. We further evaluate existing visual models on predicting human emotional responses to 3D environments, demonstrating the utility of EmoRama3D for computational affective understanding of spatial environments.",
       "abstract_zh": "理解人类对3D环境的情感反应对于情感感知的空间设计和虚拟环境创建至关重要。然而，现有的视觉情感数据集主要集中于图像和视频，缺乏捕捉人类对沉浸式3D环境情感反应的资源。为了解决这一问题，我们引入了EmoRama3D，一个用于3D环境情感感知的人类标注数据集，具有多样化和可编辑的3D场景、沉浸式虚拟现实（VR）基础的注释，以及维度和类别的情感表示（即情感的愉悦度、唤醒度和支配度（VAD）维度以及Mikels-8情感类别）。EmoRama3D包含159个可编辑的3D场景和186个全景渲染，由22名参与者通过沉浸式VR进行标注。为了构建该数据集，我们开发了一套用于收集和渲染3D场景的管道，以及一个基于VR的注释系统来捕捉人类的情感反应。我们还评估了现有的视觉模型在预测人类对3D环境情感反应方面的表现，展示了EmoRama3D在空间环境计算情感理解中的实用性。",

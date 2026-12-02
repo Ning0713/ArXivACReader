@@ -1,0 +1,53 @@
+{
+  "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) produce descriptions that often sound plausible but fail to track their directions. We propose Natural Language Dictionaries (NLD), which learns a small set of natural-language descriptions directly from examples of the behavior. Each description starts as a trainable soft prompt that the model uses to rate how strongly a response expresses it. NLD trains these prompts so that their ratings together explain how responses with the behavior differ from one another, and then finds directions in the model's activations that track and steer each one. Across social sycophancy, deception, and emotion, NLD's descriptions consistently match their directions more closely than those of PCA and SAEs. NLD dictionaries are also more selective, as steering along one entry changes its own behavior more than the others. Finally, both NLD's descriptions and its directions detect the behavior in new datasets, matching or exceeding PCA, SAEs, and expert taxonomies.",
+  "abstract_zh": "大型语言模型（LLM）研究通常将诸如谄媚等广泛行为视为一个单一单位。然而，分享广泛行为的响应可能反映出不同的潜在行为。一种谄媚的响应可能会同意用户，而另一种则会称赞他们。这不仅仅是措辞上的差异，因为模型本身将这些行为分别表示。但手动拆分广泛行为可能会忽视这种内部结构，而主成分分析（PCA）和稀疏自编码器（SAEs）等方法产生的描述往往听起来合理，但未能追踪其方向。我们提出了自然语言词典（NLD），它直接从行为示例中学习一小组自然语言描述。每个描述最初作为一个可训练的软提示，模型利用它来评估响应表达该描述的强度。NLD训练这些提示，使得它们的评分共同解释具有该行为的响应之间的差异，然后在模型的激活中找到跟踪和引导每个描述的方向。在社交谄媚、欺骗和情感等方面，NLD的描述与其方向的匹配程度始终优于PCA和SAEs。此外，NLD词典的选择性更强，因为沿着一个条目的引导会比其他条目更显著地改变其自身行为。最后，NLD的描述及其方向在新数据集中也能检测到该行为，匹配或超越PCA、SAEs和专家分类法。",
+  "arxiv_id": "2612.00242",
+  "arxiv_url": "https://arxiv.org/abs/2612.00242",
+  "authors": [
+    "Daniel Vennemeyer",
+    "Saptarshi Ghosh",
+    "Yidan Jin",
+    "Tommaso Giovannini",
+    "Tianyu Jiang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.640677+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.00242",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "large language model",
+      "LLM",
+      "分类",
+      "检测"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "社交信号",
+      "数据集/评测"
+    ]
+  },
+  "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+  "title_zh": "自然语言词典：学习大型语言模型行为的可解释分解",
+  "translation_url": "https://hjfy.top/arxiv/2612.00242"
+}

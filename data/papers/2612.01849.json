@@ -1,0 +1,64 @@
+{
+  "abstract": "Achieving natural and controllable emotional expression remains a key challenge in text-to-speech (TTS) synthesis. Reinforcement learning offers a promising approach through emotion reward optimization. However, such optimization relies on reward models that can reliably recognize emotions in synthesized speech. Since human-verified emotional labels for synthesized speech are scarce, existing methods typically employ speech emotion recognition (SER) models trained on real human speech as reward models. Yet, we identify a substantial misalignment between such models and human judgments on synthesized speech. To address this issue, we curate an open-source dataset of manually filtered synthesized speech with clear emotional expression and train a de-biased emotion reward model that better aligns with human judgments. Based on this model, we introduce Dr.EMO, a post-training framework that integrates human-aligned emotion reward modeling with multi-objective group relative policy optimization to enhance emotional expressiveness while preserving general TTS capabilities. Experiments demonstrate that Dr.EMO achieves state-of-the-art emotional expressiveness among the evaluated systems, with over 90% of synthesized utterances exhibiting clear emotional expression. Our findings highlight the importance of reliable, de-biased rewards for effective emotional TTS training.",
+  "abstract_zh": "实现自然且可控的情感表达仍然是文本到语音（TTS）合成中的一项关键挑战。强化学习通过情感奖励优化提供了一种有前景的方法。然而，这种优化依赖于能够可靠识别合成语音中情感的奖励模型。由于经过人工验证的合成语音情感标签稀缺，现有方法通常采用基于真实人类语音训练的语音情感识别（SER）模型作为奖励模型。然而，我们发现这些模型与人类对合成语音的判断之间存在显著的不一致。为了解决这一问题，我们整理了一个开源数据集，包含经过人工筛选的具有明确情感表达的合成语音，并训练了一个去偏见的情感奖励模型，使其与人类判断更好地对齐。基于该模型，我们提出了Dr.EMO，一个后训练框架，将人类对齐的情感奖励建模与多目标组相对策略优化相结合，以增强情感表现力，同时保持一般的TTS能力。实验表明，Dr.EMO在评估系统中实现了最先进的情感表现力，超过90%的合成语音表现出清晰的情感表达。我们的研究结果强调了可靠的去偏见奖励在有效情感TTS训练中的重要性。",
+  "arxiv_id": "2612.01849",
+  "arxiv_url": "https://arxiv.org/abs/2612.01849",
+  "authors": [
+    "Haishu Zhao",
+    "Yuan Ge",
+    "Bingsen Zhou",
+    "Bingyu Liu",
+    "AoKai Hao",
+    "Kaiyang Ye",
+    "Junxiang Zhang",
+    "Chenglong Wang",
+    "Jingbo Zhu",
+    "Zhengtao Yu",
+    "Tong Xiao"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.644161+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.01849",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "情感识别",
+      "emotion",
+      "emotions",
+      "emotional",
+      "recognition",
+      "dataset",
+      "speech",
+      "识别"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 86.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感生成",
+    "secondary": [
+      "情绪识别",
+      "语音情感"
+    ]
+  },
+  "title": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech",
+  "title_zh": "Dr.EMO：情感表达文本到语音的去偏见奖励优化",
+  "translation_url": "https://hjfy.top/arxiv/2612.01849"
+}

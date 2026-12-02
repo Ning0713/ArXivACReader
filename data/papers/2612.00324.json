@@ -1,0 +1,47 @@
+{
+  "abstract": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms at the median, compared with 35.15 ms for Wav2Small. My first student gave nearly identical arousal and dominance scores and struggled to distinguish happy from angry speech. I kept the architecture fixed and revised the training targets and loss weights. On a 14-speaker CREMA-D subset, the student's AUC for ranking happy speech above angry speech rose from 0.40 to 0.707. This improvement came at the same inference cost.",
+  "abstract_zh": "我蒸馏了Wav2Nano，一个157 KB的语音模型，其参数数量大约是WavLM教师模型的1/10,000，用于在iPhone和Android上估计声调情感。该模型评估声音的活力、果断性以及积极或消极的情感。对于十秒的语音，Wav2Nano需要0.840亿次浮点运算（GFLOPs），而WavLM需要360.624 GFLOPs，Wav2Small的重新实现需要1.564 GFLOPs。在一条Apple M3 CPU线程上，Wav2Nano在中位数下以19.52毫秒的时间完成相同的窗口，而Wav2Small则为35.15毫秒。我的第一位学生给出了几乎相同的唤醒度和主导度评分，并且在区分快乐与愤怒的语音时遇到了困难。我保持架构不变，修订了训练目标和损失权重。在一个包含14位说话者的CREMA-D子集上，学生在将快乐语音排名高于愤怒语音的AUC从0.40提升至0.707。这一改进是在相同的推理成本下实现的。",
+  "arxiv_id": "2612.00324",
+  "arxiv_url": "https://arxiv.org/abs/2612.00324",
+  "authors": [
+    "Sabber Ahamed"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.SD",
+    "cs.AI",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.599787+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.00324",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "CREMA D",
+      "speech",
+      "推理"
+    ],
+    "reasons": [
+      "情感计算数据集证据"
+    ],
+    "score": 26.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": []
+  },
+  "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+  "title_zh": "Wav2Nano：一个157 KB的蒸馏语音模型用于设备上的声调情感估计",
+  "translation_url": "https://hjfy.top/arxiv/2612.00324"
+}

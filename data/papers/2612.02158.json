@@ -1,0 +1,48 @@
+{
+  "abstract": "Linguistic features play a significant role in models of text comprehension and multiple text comprehension. This study takes a novel perspective on linguistic features by specifically focusing on selected semantic grammatical features whose functions are directly related to the skills required in scenarios of online reasoning by students. Students need to evaluate the truth and credibility of online information and synthesize or reconcile information obtained from different sources. Evaluating information can be facilitated by the use of features from the semantic domains of modality (the truth status or necessity of a proposition), irrealis/mood (its reality status or hypotheticality) and evidentiality (indicating its direct or indirect source). Synthesizing or reconciling information can be associated with the use of conjunctions (e.g. if, because) for establishing semantic relations between individual clauses and weighing them against each other. The data are from scenario-based tasks. Undergraduate students were asked to write responses of about 200 words on the basis of unrestricted internet search. A sample of 100 responses from a domain-specific task in economics was analyzed qualitatively and quantitatively. The study examined correlations between the scores assigned to students' task responses with the use of individual grammatical features from the selected semantic domains. The main results are: First, the quantitative analysis showed significant correlations that highlight the potential of the linguistic modeling of these features for assessing students' critical reasoning skills. Second, the qualitative analysis revealed that the scoring cannot be explained solely by frequency of use. It should also be explained by variation in the use of different markers and specific patterns of feature combination when constructing coherent argumentative texts.",
+  "abstract_zh": "语言特征在文本理解和多文本理解模型中扮演着重要角色。本研究从一个新颖的视角探讨语言特征，特别关注与学生在线推理场景中所需技能直接相关的特定语义语法特征。学生需要评估在线信息的真实性和可信度，并综合或调和来自不同来源的信息。评估信息可以通过使用来自语义领域的特征来促进，包括情态（命题的真实性状态或必要性）、非现实/语气（其现实状态或假设性）和证据性（指示其直接或间接来源）。综合或调和信息可以与使用连词（例如 if, because）建立个别子句之间的语义关系并相互权衡相关联。数据来自基于情境的任务。要求本科生在不受限制的互联网搜索基础上撰写约200字的回应。对来自经济学领域特定任务的100个回应样本进行了定性和定量分析。本研究考察了学生任务回应得分与所选语义领域中个别语法特征使用之间的相关性。主要结果为：首先，定量分析显示出显著相关性，突显了这些特征的语言建模在评估学生批判性推理技能方面的潜力。其次，定性分析揭示得分不能仅通过使用频率来解释，还应通过不同标记的使用变化和在构建连贯论证文本时特征组合的特定模式来解释。",
+  "arxiv_id": "2612.02158",
+  "arxiv_url": "https://arxiv.org/abs/2612.02158",
+  "authors": [
+    "Walter Bisang",
+    "Alexander Mehler",
+    "Patryk Czerwinski",
+    "Maxim Konca",
+    "Jeremias Graf"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.645214+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.02158",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "mood",
+      "reasoning",
+      "推理"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": []
+  },
+  "title": "The semantics of grammatical features as an indicator of students' performance in Critical Online Reasoning tasks in economics",
+  "title_zh": "语法特征的语义作为学生在经济学在线批判性推理任务中表现的指标",
+  "translation_url": "https://hjfy.top/arxiv/2612.02158"
+}

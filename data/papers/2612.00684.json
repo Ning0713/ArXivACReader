@@ -1,0 +1,60 @@
+{
+  "abstract": "Multimodal Aspect-Based Sentiment Analysis (MABSA) integrates textual and visual information to identify aspect terms and predict their sentiment polarities in multimodal social media posts. Existing methods mainly rely on aspect--image alignment followed by multimodal fusion, overlooking that aligned visual information may not provide useful sentiment evidence. To address this limitation, we propose ACER, an Aspect-Centered Evidence Reasoning framework for end-to-end MABSA. Going beyond alignment-based fusion, ACER treats each candidate aspect as an independent reasoning unit and evaluates its supporting evidence before prediction. Specifically, it collects aspect-specific textual and visual evidence through query-conditioned attention, and progressively estimates aspect--image alignment, visual sentiment usefulness, and overall evidence sufficiency. These evidence decisions guide the filtering of unsupported aspect candidates and the selective weighting of visual information according to its sentiment usefulness. To supervise the intermediate reasoning process, we employ large language models and multimodal large language models as offline teachers to generate structured aspect-level annotations, while inference requires only the original text--image pair. We further introduce a human-verified evidence-level diagnostic protocol for evaluating textual evidence grounding, aspect--image alignment, visual sentiment usefulness, and aspect-specific visual evidence roles beyond conventional task-level metrics. Experiments on Twitter-2015 and Twitter-2017 show that ACER achieves state-of-the-art performance and substantially outperforms recent large multimodal models, demonstrating the effectiveness of aspect-centered evidence reasoning.",
+  "abstract_zh": "多模态基于方面的情感分析（MABSA）整合文本和视觉信息，以识别方面术语并预测其在多模态社交媒体帖子中的情感极性。现有方法主要依赖于方面与图像的对齐，然后进行多模态融合，忽视了对齐的视觉信息可能并未提供有用的情感证据。为了解决这一局限性，我们提出了ACER，一个面向方面的证据推理框架，用于端到端的MABSA。ACER超越了基于对齐的融合，将每个候选方面视为独立的推理单元，并在预测之前评估其支持证据。具体而言，它通过查询条件注意机制收集特定于方面的文本和视觉证据，并逐步估计方面与图像的对齐、视觉情感的有用性以及整体证据的充分性。这些证据决策指导过滤不支持的方面候选，并根据其情感有用性选择性加权视觉信息。为了监督中间推理过程，我们采用大型语言模型和多模态大型语言模型作为离线教师生成结构化的方面级注释，而推理仅需原始的文本-图像对。我们进一步引入了一种经过人工验证的证据级诊断协议，用于评估文本证据的基础、方面与图像的对齐、视觉情感的有用性以及超越传统任务级指标的特定于方面的视觉证据角色。在Twitter-2015和Twitter-2017上的实验表明，ACER实现了最先进的性能，并显著超越了近期的大型多模态模型，展示了基于方面的证据推理的有效性。",
+  "arxiv_id": "2612.00684",
+  "arxiv_url": "https://arxiv.org/abs/2612.00684",
+  "authors": [
+    "Yitong Zhu",
+    "Hao Zheng",
+    "Yiwen Chen",
+    "Man Luo",
+    "David Whitney"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.631008+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.00684",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "sentiment analysis",
+      "情感分析",
+      "multimodal",
+      "large language models",
+      "prediction",
+      "reasoning",
+      "多模态",
+      "识别",
+      "预测",
+      "推理",
+      "生成"
+    ],
+    "reasons": [
+      "明确的情感计算任务"
+    ],
+    "score": 83.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "文本情感",
+    "secondary": [
+      "多模态情感",
+      "情感大模型"
+    ]
+  },
+  "title": "Alignment Is Not Usefulness: Aspect-Centered Evidence Reasoning for Multimodal Aspect-Based Sentiment Analysis",
+  "title_zh": "对齐并非有用性：面向多模态基于方面的情感分析的基于方面的证据推理",
+  "translation_url": "https://hjfy.top/arxiv/2612.00684"
+}

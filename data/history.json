@@ -3609,8 +3609,119 @@
         "数据集/评测"
       ],
       "title": "EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments"
+    },
+    "2612.00242": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "情感大模型",
+        "社交信号",
+        "数据集/评测"
+      ],
+      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior"
+    },
+    "2612.00324": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "语音情感"
+      ],
+      "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation"
+    },
+    "2612.00445": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "文本情感",
+        "数据集/评测"
+      ],
+      "title": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form"
+    },
+    "2612.00610": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "心理状态/福祉"
+      ],
+      "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction"
+    },
+    "2612.00684": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "文本情感",
+        "多模态情感",
+        "情感大模型"
+      ],
+      "title": "Alignment Is Not Usefulness: Aspect-Centered Evidence Reasoning for Multimodal Aspect-Based Sentiment Analysis"
+    },
+    "2612.00832": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "情感大模型"
+      ],
+      "title": "From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography"
+    },
+    "2612.01545": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "A Situational Context Model for Context-aware Prediction"
+    },
+    "2612.01725": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "Emotion-Disentangled Memory Management Framework for LLM Agents"
+    },
+    "2612.01849": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "情感生成",
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech"
+    },
+    "2612.02158": {
+      "dates": [
+        "2026-12-02"
+      ],
+      "first_seen": "2026-12-02",
+      "tags": [
+        "文本情感"
+      ],
+      "title": "The semantics of grammatical features as an indicator of students' performance in Critical Online Reasoning tasks in economics"
     }
   },
-  "total": 314,
-  "updated_at": "2026-12-01T23:39:52.635995+00:00"
+  "total": 324,
+  "updated_at": "2026-12-02T06:56:48.147742+00:00"
 }

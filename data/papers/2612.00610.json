@@ -1,0 +1,51 @@
+{
+  "abstract": "The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypothesis space distilled from a 200-instance EChO benchmark, coupled with HumanLM, chosen specifically to ground qualitative emotional and behavioral evidence without the semantic drift of standard autoregressive LLMs. The framework evaluates team responses across five psychologically grounded dimensions: emotional stage, energy, attitude, EVLN response, and resistance type. Experimental results demonstrate high rule-adherence faithfulness, reaching 97.9%, while characterizing a quantified rule-adherence-performance trade-off. These findings demonstrate that higher-order symbolic constraints enable explainable behavioral prediction across multidimensional psychological constructs, establishing a quantifiable benchmark for neuro-symbolic execution faithfulness.",
+  "abstract_zh": "本研究的主要问题是：在一个结构化的组织变革基准（EChO）中，通过高阶归纳发现的类别级规则在多大程度上能够系统性地引导状态对齐的神经执行器实现可信且可解释的团队层级行为预测，以及规则遵循与无约束模型性能之间的权衡关系是什么？为了解决这个问题，我们引入了15条学习到的类别级规则，作为从200个实例的EChO基准中提炼出的可检视假设空间，并结合HumanLM，特别选择该模型以确保定性情感和行为证据的基础，而不受标准自回归LLM的语义漂移影响。该框架在五个心理学基础维度上评估团队反应：情感阶段、能量、态度、EVLN反应和抵抗类型。实验结果表明，规则遵循的可信度高达97.9%，同时量化了规则遵循与性能之间的权衡。这些发现表明，高阶符号约束使得在多维心理构念中实现可解释的行为预测成为可能，为神经符号执行的可信性建立了一个可量化的基准。",
+  "arxiv_id": "2612.00610",
+  "arxiv_url": "https://arxiv.org/abs/2612.00610",
+  "authors": [
+    "Nisrine Ait Khayi"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.630636+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.00610",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "LLM",
+      "LLMs",
+      "prediction",
+      "reasoning",
+      "benchmark",
+      "预测"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 24.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "数据集/评测",
+      "心理状态/福祉"
+    ]
+  },
+  "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+  "title_zh": "高阶符号引导下的可信LLM推理：一种神经符号方法用于团队层级行为预测",
+  "translation_url": "https://hjfy.top/arxiv/2612.00610"
+}

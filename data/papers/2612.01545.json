@@ -1,0 +1,49 @@
+{
+  "abstract": "Personal diaries, sensors, and questionnaires describe daily life at different temporal and semantic scales, making it difficult to connect observations that belong to the same situation. We propose a knowledge-based Situational Context Model that represents daily life as sequences of episodes. Each episode connects a person's perceived place and activity with the people and objects involved. Adjacent episodes can be grouped by place as activities change or by activity as places change. The Enhanced Entity Type Graph specifies these relationships and guides their tabular implementation. We evaluated the model using four weeks of SmartUnitn2 observations from 158 university students in Trento, enriched with OpenStreetMap data. Across 79,693 complete diary records, the number of representational units fell by 48.88% for episodes, 76.45% for place contexts, and 50.99% for activity contexts. Assigning the first reported mood in each episode to all its member records recovered 90.87\\% of the original mood labels. In current-state classification on matched diary records under chronological and whole-component holdouts, the evaluated contextual features showed no consistent Macro-F1 advantage over identical integrated attributes and simpler temporal summaries. These findings identify a practical trade-off between compact summaries and the within-situation changes needed for downstream analysis.",
+  "abstract_zh": "个人日记、传感器和问卷在不同的时间和语义尺度上描述日常生活，这使得连接属于同一情境的观察变得困难。我们提出了一种基于知识的情境上下文模型，将日常生活表示为一系列情节。每个情节将一个人感知的地点和活动与相关的人和物体连接起来。相邻的情节可以根据活动变化而按地点分组，或根据地点变化而按活动分组。增强实体类型图（Enhanced Entity Type Graph）指定了这些关系并指导其表格实现。我们使用来自特伦托的158名大学生的四周SmartUnitn2观察数据进行模型评估，并结合了OpenStreetMap数据。在79,693条完整的日记记录中，情节的表现单元数量减少了48.88%，地点上下文减少了76.45%，活动上下文减少了50.99%。将每个情节中首次报告的情绪分配给其所有成员记录，恢复了90.87%的原始情绪标签。在按时间顺序和整体组件保留的匹配日记记录上的当前状态分类中，评估的上下文特征在宏观F1值上未显示出相对于相同集成属性和更简单时间摘要的一致优势。这些发现揭示了紧凑摘要与下游分析所需的情境内变化之间的实际权衡。",
+  "arxiv_id": "2612.01545",
+  "arxiv_url": "https://arxiv.org/abs/2612.01545",
+  "authors": [
+    "Xiaoyue Li",
+    "Fausto Giunchiglia",
+    "Haonan Zhao"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-02",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-02T06:56:32.636091+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.01545",
+  "published_at": "2026-12-02",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "mood",
+      "情绪",
+      "classification",
+      "prediction",
+      "分类",
+      "预测"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 24.0
+  },
+  "seen_dates": [
+    "2026-12-02"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-02",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-02"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情绪识别",
+    "secondary": []
+  },
+  "title": "A Situational Context Model for Context-aware Prediction",
+  "title_zh": "情境感知预测的情境上下文模型",
+  "translation_url": "https://hjfy.top/arxiv/2612.01545"
+}
