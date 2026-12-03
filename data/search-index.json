@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-02T06:56:48.147742+00:00",
+  "generated_at": "2026-12-03T04:47:33.986932+00:00",
   "items": [
+    {
+      "abstract": "Individuals with depression may post social media content that reveals hints of their depressive states, offering opportunities for early detection and timely intervention. However, this faces several challenges. First, most social media posts are unlabeled or sparsely annotated, limiting supervised learning. Second, posts contain a complex temporal and conversational dynamics, making it difficult to capture transitions in depressive states. To address these issues, we propose CARE, a longitudinal Conversational Analysis with Relational and Evidence-guided graph learning for context-aware early depression risk detection. CARE models interactions between posts and responses as Conversational Graphs, employing localized attention to incorporate surrounding messages for context-aware understanding of a user's post. Context-enriched post embeddings are organized chronologically to form user-level temporal inter-graph connections, modeling the evolution of mental states across dialogues. These sequential representations are processed by a time-aware LSTM with adaptive forgetting, an enhanced variant of t-LSTM that dynamically adjusts memory states based on posting intervals. To handle sparse depressive annotations, CARE incorporates an evidence-guided semantic encoder enriching post representations with the Beck Depression Inventory-II (BDI-II) questionnaire and emotional features, then utilizes contextual graph pre-training to extract socially grounded depression signals. We evaluate CARE on Reddit posts from the CLEF eRisk 2025 and Moment of Change datasets. Results suggest that CARE achieves earlier and more reliable identification of at-risk users compared to state-of-the-art baselines. Beyond depression prediction, CARE unveils how unobserved mental states may underpin social media conversations, useful for studying social dynamics in mental health.",
+      "abstract_zh": "抑郁症患者可能会发布揭示其抑郁状态的社交媒体内容，这为早期检测和及时干预提供了机会。然而，这面临着几个挑战。首先，大多数社交媒体帖子未标记或标注稀疏，限制了监督学习。其次，帖子包含复杂的时间和对话动态，使得捕捉抑郁状态的转变变得困难。为了解决这些问题，我们提出了CARE，一种基于关系和证据引导的纵向对话分析图学习方法，用于上下文感知的早期抑郁风险检测。CARE将帖子与回复之间的互动建模为对话图，采用局部注意力机制结合周围消息，以实现对用户帖子上下文的理解。上下文丰富的帖子嵌入按时间顺序组织，形成用户级时间间隔图连接，模拟对话中心理状态的演变。这些序列表示通过具有自适应遗忘的时间感知长短期记忆网络（LSTM）进行处理，这是一种增强型的t-LSTM，能够根据发布间隔动态调整记忆状态。为了解决稀疏的抑郁标注问题，CARE结合了一种证据引导的语义编码器，通过贝克抑郁量表-II（BDI-II）问卷和情感特征丰富帖子表示，然后利用上下文图预训练提取社会基础的抑郁信号。我们在来自CLEF eRisk 2025和Moment of Change数据集的Reddit帖子上评估了CARE。结果表明，CARE相比于最先进的基线方法能够更早且更可靠地识别出高风险用户。除了抑郁预测，CARE还揭示了未观察到的心理状态如何可能影响社交媒体对话，这对于研究心理健康中的社会动态具有重要意义。",
+      "authors": [
+        "Tu-Phuong Mai",
+        "Phuong-Anh Chu",
+        "Minh-Ha H. Le",
+        "Duc-Luong Tran",
+        "Duy-Cat Can",
+        "Oliver Y. Chén",
+        "Hoang-Quynh Le"
+      ],
+      "date": "2026-12-03",
+      "id": "2612.03745",
+      "tags": [
+        "心理状态/福祉",
+        "社交信号"
+      ],
+      "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning",
+      "title_zh": "通过纵向对话图学习从社交媒体层次化帖子回复线程中早期检测抑郁症",
+      "url": "/daily/2026-12-03/#paper-2612-03745"
+    },
+    {
+      "abstract": "How might peace advocates such as Mahatma Gandhi and Nelson Mandela respond to hate speech online? Existing counterspeech generators often produce generic responses or condition on broad socio-pragmatic intents and emotions, overlooking the rhetorical strategies of influential philosophical personas. We introduce PeaceCONAN, a corpus of 9,792 counterspeech instances grounded in the pacifist philosophies of Gandhi and Mandela, and PULSE, a persona-guided discrete diffusion framework for counterspeech generation. PULSE learns persona-specific stylistic representations through vector quantization and fuses them with contextual features using a Continuous-Time Markov Chain formulation. In a two-phase pipeline, learned latent style codes guide the reverse diffusion process by dynamically modulating token-level transition rates. Across extensive experiments, PULSE outperforms 36 baselines, improving ROUGE-1 and BERTScore by approximately 3 points and ROUGE-2 and cosine similarity by approximately 2 points. Human evaluations further indicate strong perceived persona fidelity, fluency, and argumentative effectiveness. These findings suggest that combining persona-specific rhetorical style with contextual generation can produce more contextually relevant and rhetorically compelling counterspeech.",
+      "abstract_zh": "和平倡导者如甘地和曼德拉可能如何回应网络仇恨言论？现有的反对言论生成器往往产生通用的回应，或者基于广泛的社会语用意图和情感进行条件化，忽视了有影响力的哲学角色的修辞策略。我们介绍了PeaceCONAN，这是一个包含9,792个反对言论实例的语料库，基于甘地和曼德拉的和平主义哲学；以及PULSE，一个基于角色引导的离散扩散框架，用于反对言论生成。PULSE通过向量量化学习角色特定的风格表示，并使用连续时间马尔可夫链公式将其与上下文特征融合。在一个两阶段的流程中，学习到的潜在风格编码通过动态调节标记级转移率来指导反向扩散过程。在广泛的实验中，PULSE超越了36个基线，ROUGE-1和BERTScore提高了约3分，ROUGE-2和余弦相似度提高了约2分。人类评估进一步表明，PULSE在角色忠实性、流畅性和论证有效性方面表现出强烈的感知。这些发现表明，将角色特定的修辞风格与上下文生成相结合，可以产生更具上下文相关性和修辞吸引力的反对言论。",
+      "authors": [
+        "Aswini Kumar",
+        "Apoorv Jain",
+        "Tanmoy Chakraborty"
+      ],
+      "date": "2026-12-03",
+      "id": "2612.03629",
+      "tags": [
+        "语音情感",
+        "情感生成"
+      ],
+      "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
+      "title_zh": "以和平为名！基于角色引导的离散随机过程用于条件反对言论生成",
+      "url": "/daily/2026-12-03/#paper-2612-03629"
+    },
     {
       "abstract": "Linguistic features play a significant role in models of text comprehension and multiple text comprehension. This study takes a novel perspective on linguistic features by specifically focusing on selected semantic grammatical features whose functions are directly related to the skills required in scenarios of online reasoning by students. Students need to evaluate the truth and credibility of online information and synthesize or reconcile information obtained from different sources. Evaluating information can be facilitated by the use of features from the semantic domains of modality (the truth status or necessity of a proposition), irrealis/mood (its reality status or hypotheticality) and evidentiality (indicating its direct or indirect source). Synthesizing or reconciling information can be associated with the use of conjunctions (e.g. if, because) for establishing semantic relations between individual clauses and weighing them against each other. The data are from scenario-based tasks. Undergraduate students were asked to write responses of about 200 words on the basis of unrestricted internet search. A sample of 100 responses from a domain-specific task in economics was analyzed qualitatively and quantitatively. The study examined correlations between the scores assigned to students' task responses with the use of individual grammatical features from the selected semantic domains. The main results are: First, the quantitative analysis showed significant correlations that highlight the potential of the linguistic modeling of these features for assessing students' critical reasoning skills. Second, the qualitative analysis revealed that the scoring cannot be explained solely by frequency of use. It should also be explained by variation in the use of different markers and specific patterns of feature combination when constructing coherent argumentative texts.",
       "abstract_zh": "语言特征在文本理解和多文本理解模型中扮演着重要角色。本研究从一个新颖的视角探讨语言特征，特别关注与学生在线推理场景中所需技能直接相关的特定语义语法特征。学生需要评估在线信息的真实性和可信度，并综合或调和来自不同来源的信息。评估信息可以通过使用来自语义领域的特征来促进，包括情态（命题的真实性状态或必要性）、非现实/语气（其现实状态或假设性）和证据性（指示其直接或间接来源）。综合或调和信息可以与使用连词（例如 if, because）建立个别子句之间的语义关系并相互权衡相关联。数据来自基于情境的任务。要求本科生在不受限制的互联网搜索基础上撰写约200字的回应。对来自经济学领域特定任务的100个回应样本进行了定性和定量分析。本研究考察了学生任务回应得分与所选语义领域中个别语法特征使用之间的相关性。主要结果为：首先，定量分析显示出显著相关性，突显了这些特征的语言建模在评估学生批判性推理技能方面的潜力。其次，定性分析揭示得分不能仅通过使用频率来解释，还应通过不同标记的使用变化和在构建连贯论证文本时特征组合的特定模式来解释。",

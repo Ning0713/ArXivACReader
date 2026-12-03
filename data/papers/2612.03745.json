@@ -1,0 +1,58 @@
+{
+  "abstract": "Individuals with depression may post social media content that reveals hints of their depressive states, offering opportunities for early detection and timely intervention. However, this faces several challenges. First, most social media posts are unlabeled or sparsely annotated, limiting supervised learning. Second, posts contain a complex temporal and conversational dynamics, making it difficult to capture transitions in depressive states. To address these issues, we propose CARE, a longitudinal Conversational Analysis with Relational and Evidence-guided graph learning for context-aware early depression risk detection. CARE models interactions between posts and responses as Conversational Graphs, employing localized attention to incorporate surrounding messages for context-aware understanding of a user's post. Context-enriched post embeddings are organized chronologically to form user-level temporal inter-graph connections, modeling the evolution of mental states across dialogues. These sequential representations are processed by a time-aware LSTM with adaptive forgetting, an enhanced variant of t-LSTM that dynamically adjusts memory states based on posting intervals. To handle sparse depressive annotations, CARE incorporates an evidence-guided semantic encoder enriching post representations with the Beck Depression Inventory-II (BDI-II) questionnaire and emotional features, then utilizes contextual graph pre-training to extract socially grounded depression signals. We evaluate CARE on Reddit posts from the CLEF eRisk 2025 and Moment of Change datasets. Results suggest that CARE achieves earlier and more reliable identification of at-risk users compared to state-of-the-art baselines. Beyond depression prediction, CARE unveils how unobserved mental states may underpin social media conversations, useful for studying social dynamics in mental health.",
+  "abstract_zh": "抑郁症患者可能会发布揭示其抑郁状态的社交媒体内容，这为早期检测和及时干预提供了机会。然而，这面临着几个挑战。首先，大多数社交媒体帖子未标记或标注稀疏，限制了监督学习。其次，帖子包含复杂的时间和对话动态，使得捕捉抑郁状态的转变变得困难。为了解决这些问题，我们提出了CARE，一种基于关系和证据引导的纵向对话分析图学习方法，用于上下文感知的早期抑郁风险检测。CARE将帖子与回复之间的互动建模为对话图，采用局部注意力机制结合周围消息，以实现对用户帖子上下文的理解。上下文丰富的帖子嵌入按时间顺序组织，形成用户级时间间隔图连接，模拟对话中心理状态的演变。这些序列表示通过具有自适应遗忘的时间感知长短期记忆网络（LSTM）进行处理，这是一种增强型的t-LSTM，能够根据发布间隔动态调整记忆状态。为了解决稀疏的抑郁标注问题，CARE结合了一种证据引导的语义编码器，通过贝克抑郁量表-II（BDI-II）问卷和情感特征丰富帖子表示，然后利用上下文图预训练提取社会基础的抑郁信号。我们在来自CLEF eRisk 2025和Moment of Change数据集的Reddit帖子上评估了CARE。结果表明，CARE相比于最先进的基线方法能够更早且更可靠地识别出高风险用户。除了抑郁预测，CARE还揭示了未观察到的心理状态如何可能影响社交媒体对话，这对于研究心理健康中的社会动态具有重要意义。",
+  "arxiv_id": "2612.03745",
+  "arxiv_url": "https://arxiv.org/abs/2612.03745v1",
+  "authors": [
+    "Tu-Phuong Mai",
+    "Phuong-Anh Chu",
+    "Minh-Ha H. Le",
+    "Duc-Luong Tran",
+    "Duy-Cat Can",
+    "Oliver Y. Chén",
+    "Hoang-Quynh Le"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-03",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-03T04:47:28.390707+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.03745v1",
+  "published_at": "2026-12-02T12:35:27Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "detection",
+      "prediction",
+      "识别",
+      "检测",
+      "预测",
+      "对话"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 24.0
+  },
+  "seen_dates": [
+    "2026-12-03"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.03745v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-03",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-03"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "心理状态/福祉",
+    "secondary": [
+      "社交信号"
+    ]
+  },
+  "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning",
+  "title_zh": "通过纵向对话图学习从社交媒体层次化帖子回复线程中早期检测抑郁症",
+  "translation_url": "https://hjfy.top/arxiv/2612.03745"
+}

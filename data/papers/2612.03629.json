@@ -1,0 +1,50 @@
+{
+  "abstract": "How might peace advocates such as Mahatma Gandhi and Nelson Mandela respond to hate speech online? Existing counterspeech generators often produce generic responses or condition on broad socio-pragmatic intents and emotions, overlooking the rhetorical strategies of influential philosophical personas. We introduce PeaceCONAN, a corpus of 9,792 counterspeech instances grounded in the pacifist philosophies of Gandhi and Mandela, and PULSE, a persona-guided discrete diffusion framework for counterspeech generation. PULSE learns persona-specific stylistic representations through vector quantization and fuses them with contextual features using a Continuous-Time Markov Chain formulation. In a two-phase pipeline, learned latent style codes guide the reverse diffusion process by dynamically modulating token-level transition rates. Across extensive experiments, PULSE outperforms 36 baselines, improving ROUGE-1 and BERTScore by approximately 3 points and ROUGE-2 and cosine similarity by approximately 2 points. Human evaluations further indicate strong perceived persona fidelity, fluency, and argumentative effectiveness. These findings suggest that combining persona-specific rhetorical style with contextual generation can produce more contextually relevant and rhetorically compelling counterspeech.",
+  "abstract_zh": "和平倡导者如甘地和曼德拉可能如何回应网络仇恨言论？现有的反对言论生成器往往产生通用的回应，或者基于广泛的社会语用意图和情感进行条件化，忽视了有影响力的哲学角色的修辞策略。我们介绍了PeaceCONAN，这是一个包含9,792个反对言论实例的语料库，基于甘地和曼德拉的和平主义哲学；以及PULSE，一个基于角色引导的离散扩散框架，用于反对言论生成。PULSE通过向量量化学习角色特定的风格表示，并使用连续时间马尔可夫链公式将其与上下文特征融合。在一个两阶段的流程中，学习到的潜在风格编码通过动态调节标记级转移率来指导反向扩散过程。在广泛的实验中，PULSE超越了36个基线，ROUGE-1和BERTScore提高了约3分，ROUGE-2和余弦相似度提高了约2分。人类评估进一步表明，PULSE在角色忠实性、流畅性和论证有效性方面表现出强烈的感知。这些发现表明，将角色特定的修辞风格与上下文生成相结合，可以产生更具上下文相关性和修辞吸引力的反对言论。",
+  "arxiv_id": "2612.03629",
+  "arxiv_url": "https://arxiv.org/abs/2612.03629v1",
+  "authors": [
+    "Aswini Kumar",
+    "Apoorv Jain",
+    "Tanmoy Chakraborty"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-03",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-03T04:47:28.394086+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.03629v1",
+  "published_at": "2026-12-02T11:12:35Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotions",
+      "generation",
+      "speech",
+      "生成"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-03"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.03629v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-03",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-03"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情感生成"
+    ]
+  },
+  "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
+  "title_zh": "以和平为名！基于角色引导的离散随机过程用于条件反对言论生成",
+  "translation_url": "https://hjfy.top/arxiv/2612.03629"
+}

@@ -3720,8 +3720,30 @@
         "文本情感"
       ],
       "title": "The semantics of grammatical features as an indicator of students' performance in Critical Online Reasoning tasks in economics"
+    },
+    "2612.03629": {
+      "dates": [
+        "2026-12-03"
+      ],
+      "first_seen": "2026-12-03",
+      "tags": [
+        "语音情感",
+        "情感生成"
+      ],
+      "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation"
+    },
+    "2612.03745": {
+      "dates": [
+        "2026-12-03"
+      ],
+      "first_seen": "2026-12-03",
+      "tags": [
+        "心理状态/福祉",
+        "社交信号"
+      ],
+      "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning"
     }
   },
-  "total": 324,
-  "updated_at": "2026-12-02T06:56:48.147742+00:00"
+  "total": 326,
+  "updated_at": "2026-12-03T04:47:33.986932+00:00"
 }
