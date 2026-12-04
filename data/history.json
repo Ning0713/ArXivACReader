@@ -3742,8 +3742,31 @@
         "社交信号"
       ],
       "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning"
+    },
+    "2612.04568": {
+      "dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "tags": [
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "SoftFER: Rethinking Facial Expression Recognition from a Human-Inspired Perspective"
+    },
+    "2612.04775": {
+      "dates": [
+        "2026-12-04"
+      ],
+      "first_seen": "2026-12-04",
+      "tags": [
+        "情感大模型",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation"
     }
   },
-  "total": 326,
-  "updated_at": "2026-12-03T04:47:33.986932+00:00"
+  "total": 328,
+  "updated_at": "2026-12-04T05:49:54.865103+00:00"
 }

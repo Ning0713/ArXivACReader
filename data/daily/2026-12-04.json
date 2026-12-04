@@ -1,0 +1,16 @@
+{
+  "candidate_count": 540,
+  "date": "2026-12-04",
+  "filter_version": "affective-computing-v3",
+  "generated_at": "2026-12-04T05:49:54.865103+00:00",
+  "paper_ids": [
+    "2612.04568",
+    "2612.04775"
+  ],
+  "raw_count": 558,
+  "selected_count": 2,
+  "source_hash": "1b5cc86491efd8e63b1e2122d085dd1874760d2124d462f3de52e83ba48e82d3",
+  "source_mode": "axi",
+  "source_url": "https://paper.axi404.top/api/daily/2026-12-04",
+  "warnings": []
+}

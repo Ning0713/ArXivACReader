@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-03T04:47:33.986932+00:00",
+  "generated_at": "2026-12-04T05:49:54.865103+00:00",
   "items": [
+    {
+      "abstract": "Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging from 0.98 to 1.06. We benchmarked PsyCogSim against Carl Rogers psychotherapy transcripts, PsyCo Diagnosis synthetic transcripts, and National Public Radio transcripts. PsyCogSim yielded mixed results against Carl Rogers' transcripts: higher ratings in 2 of 11 dimensions, lower in 4, and no significant difference in 5. PsyCogSim received higher ratings than PsyCo Diagnosis transcripts in all 11 dimensions and higher ratings than generalist NPR transcripts in 9 of 11 dimensions. Findings suggest that CBT-informed cognitive formulations can increase the psychological coherence and depth of multi-turn synthetic psychiatric interviews. Given the reliance on LLM judges and small comparator samples, independent validation by clinical raters is needed.",
+      "abstract_zh": "",
+      "authors": [
+        "Akshaj Sachdeva",
+        "Jeffrey LeDue",
+        "Federico Bolanos",
+        "Joseph Tham",
+        "Timothy H. Murphy"
+      ],
+      "date": "2026-12-04",
+      "id": "2612.04775",
+      "tags": [
+        "情感大模型",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "title_zh": "",
+      "url": "/daily/2026-12-04/#paper-2612-04775"
+    },
+    {
+      "abstract": "Facial Expression Recognition (FER) is commonly formulated as a single-label classification problem, even though facial expressions often convey several plausible emotions simultaneously. This formulation discards information about competing emotions that may better reflect how people perceive facial expressions. We introduce SoftFER, a human-inspired FER framework that uses the multi-emotion soft-labels of AffectNet+ without replacing the conventional categorical objective. Our first component, Compatibility-Weighted Soft-Label Supervision (CWS), learns from an auxiliary soft-label head while reducing contradictory soft supervision according to its agreement with the hard label. Our second component, Soft-Label-Guided Local Facial Evidence (LFE), uses the predicted soft-label structure to estimate expression ambiguity, weight landmark-guided facial regions, and selectively refine the primary FER prediction through a protected residual correction. SoftFER reaches 64.25% accuracy on the full eight-class AffectNet+ evaluation with only a small parameter increase over POSTER++, and improves the retrained backbone across multiple AffectNet+ subsets and four external FER datasets. Detailed ambiguity analysis further shows that the local branch provides its strongest validation gain on highly ambiguous samples. These results suggest that modeling multi-emotion soft-labels that have been shown through human evaluation to better reflect facial-expression perception can complement one-hot FER supervision and provide a useful signal for when local facial evidence should influence recognition. The code will be made publicly available upon publication.",
+      "abstract_zh": "",
+      "authors": [
+        "Mohammad Mehdi Hosseini",
+        "Nader Lobandi",
+        "Mohammad H. Mahoor"
+      ],
+      "date": "2026-12-04",
+      "id": "2612.04568",
+      "tags": [
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "SoftFER: Rethinking Facial Expression Recognition from a Human-Inspired Perspective",
+      "title_zh": "",
+      "url": "/daily/2026-12-04/#paper-2612-04568"
+    },
     {
       "abstract": "Individuals with depression may post social media content that reveals hints of their depressive states, offering opportunities for early detection and timely intervention. However, this faces several challenges. First, most social media posts are unlabeled or sparsely annotated, limiting supervised learning. Second, posts contain a complex temporal and conversational dynamics, making it difficult to capture transitions in depressive states. To address these issues, we propose CARE, a longitudinal Conversational Analysis with Relational and Evidence-guided graph learning for context-aware early depression risk detection. CARE models interactions between posts and responses as Conversational Graphs, employing localized attention to incorporate surrounding messages for context-aware understanding of a user's post. Context-enriched post embeddings are organized chronologically to form user-level temporal inter-graph connections, modeling the evolution of mental states across dialogues. These sequential representations are processed by a time-aware LSTM with adaptive forgetting, an enhanced variant of t-LSTM that dynamically adjusts memory states based on posting intervals. To handle sparse depressive annotations, CARE incorporates an evidence-guided semantic encoder enriching post representations with the Beck Depression Inventory-II (BDI-II) questionnaire and emotional features, then utilizes contextual graph pre-training to extract socially grounded depression signals. We evaluate CARE on Reddit posts from the CLEF eRisk 2025 and Moment of Change datasets. Results suggest that CARE achieves earlier and more reliable identification of at-risk users compared to state-of-the-art baselines. Beyond depression prediction, CARE unveils how unobserved mental states may underpin social media conversations, useful for studying social dynamics in mental health.",
       "abstract_zh": "抑郁症患者可能会发布揭示其抑郁状态的社交媒体内容，这为早期检测和及时干预提供了机会。然而，这面临着几个挑战。首先，大多数社交媒体帖子未标记或标注稀疏，限制了监督学习。其次，帖子包含复杂的时间和对话动态，使得捕捉抑郁状态的转变变得困难。为了解决这些问题，我们提出了CARE，一种基于关系和证据引导的纵向对话分析图学习方法，用于上下文感知的早期抑郁风险检测。CARE将帖子与回复之间的互动建模为对话图，采用局部注意力机制结合周围消息，以实现对用户帖子上下文的理解。上下文丰富的帖子嵌入按时间顺序组织，形成用户级时间间隔图连接，模拟对话中心理状态的演变。这些序列表示通过具有自适应遗忘的时间感知长短期记忆网络（LSTM）进行处理，这是一种增强型的t-LSTM，能够根据发布间隔动态调整记忆状态。为了解决稀疏的抑郁标注问题，CARE结合了一种证据引导的语义编码器，通过贝克抑郁量表-II（BDI-II）问卷和情感特征丰富帖子表示，然后利用上下文图预训练提取社会基础的抑郁信号。我们在来自CLEF eRisk 2025和Moment of Change数据集的Reddit帖子上评估了CARE。结果表明，CARE相比于最先进的基线方法能够更早且更可靠地识别出高风险用户。除了抑郁预测，CARE还揭示了未观察到的心理状态如何可能影响社交媒体对话，这对于研究心理健康中的社会动态具有重要意义。",

@@ -1,0 +1,55 @@
+{
+  "abstract": "Facial Expression Recognition (FER) is commonly formulated as a single-label classification problem, even though facial expressions often convey several plausible emotions simultaneously. This formulation discards information about competing emotions that may better reflect how people perceive facial expressions. We introduce SoftFER, a human-inspired FER framework that uses the multi-emotion soft-labels of AffectNet+ without replacing the conventional categorical objective. Our first component, Compatibility-Weighted Soft-Label Supervision (CWS), learns from an auxiliary soft-label head while reducing contradictory soft supervision according to its agreement with the hard label. Our second component, Soft-Label-Guided Local Facial Evidence (LFE), uses the predicted soft-label structure to estimate expression ambiguity, weight landmark-guided facial regions, and selectively refine the primary FER prediction through a protected residual correction. SoftFER reaches 64.25% accuracy on the full eight-class AffectNet+ evaluation with only a small parameter increase over POSTER++, and improves the retrained backbone across multiple AffectNet+ subsets and four external FER datasets. Detailed ambiguity analysis further shows that the local branch provides its strongest validation gain on highly ambiguous samples. These results suggest that modeling multi-emotion soft-labels that have been shown through human evaluation to better reflect facial-expression perception can complement one-hot FER supervision and provide a useful signal for when local facial evidence should influence recognition. The code will be made publicly available upon publication.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.04568",
+  "arxiv_url": "https://arxiv.org/abs/2612.04568v1",
+  "authors": [
+    "Mohammad Mehdi Hosseini",
+    "Nader Lobandi",
+    "Mohammad H. Mahoor"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-04",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-04T05:49:52.566322+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.04568v1",
+  "published_at": "2026-12-02T19:48:59Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "facial expression recognition",
+      "AffectNet",
+      "emotion",
+      "emotions",
+      "recognition",
+      "classification",
+      "prediction"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 69.0
+  },
+  "seen_dates": [
+    "2026-12-04"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.04568v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-04",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-04"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "面部表情",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "SoftFER: Rethinking Facial Expression Recognition from a Human-Inspired Perspective",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.04568"
+}
