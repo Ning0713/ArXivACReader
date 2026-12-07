@@ -1,6 +1,184 @@
 {
-  "generated_at": "2026-12-04T05:49:54.865103+00:00",
+  "generated_at": "2026-12-07T16:48:30.151117+00:00",
   "items": [
+    {
+      "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
+      "abstract_zh": "",
+      "authors": [
+        "Jamshed Kaikaus",
+        "Robert J. Brunner"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.07863",
+      "tags": [
+        "情感大模型",
+        "鲁棒性/偏差",
+        "数据集/评测"
+      ],
+      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-07863"
+    },
+    {
+      "abstract": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reveal that the LLM majority decision of all LLMs outperformed individual models with an accuracy of 0.831 and Cohen's Kappa of 0.662, compared to individual models, with Claude achieving the highest individual performance (accuracy 0.826, F1-score 0.823). Strong interrater agreement was observed among LLMs (Krippendorff's Alpha 0.739), though alignment with human ground truth was lower (Alpha 0.660), with discrepancies often due to sarcasm and multimedia misinterpretation. Overall, the study contributes to current applications of artificial intelligence in the analysis of textual and visual data, suggesting that large language models can serve as reliable tools for automated sentiment classification when benchmarked against human coding, especially when their combined inference power is computed, as the collective judgment of LLMs outperform those of individual models.",
+      "abstract_zh": "",
+      "authors": [
+        "José-María Gutiérrez-Martínez",
+        "Luis de-Marcos",
+        "Manuel Goyanes"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.07862",
+      "tags": [
+        "情感大模型",
+        "文本情感",
+        "多模态情感"
+      ],
+      "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-07862"
+    },
+    {
+      "abstract": "Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states. We propose Stable Factor Alignment (SFA), which discovers recurring response factors through exploratory factor analysis and screens them for cross-validated predictability from profiles and dialogue histories. The retained factors define a weighted space for ranking candidate responses against the observation and constructing preferences for iterative direct preference optimization. Blind same-history comparisons indicate that surface-divergent, factor-close responses can remain relatively plausible. On a Chinese counseling corpus, SFA improves stable-factor alignment relative to the untuned backbone. In multi-turn interactions, SFA achieves the highest mean LLM-judged responsiveness and non-repetition among the evaluated systems. Text-similarity and specificity-continuity rankings favor other systems, while SFA's general-capability benchmark scores remain close to the backbone. These results support history-predictable response structure as an alignment target for one-to-many mental-health user simulation.",
+      "abstract_zh": "",
+      "authors": [
+        "Jingkai Lin",
+        "Mingyu Chen",
+        "Xiaofen Xing",
+        "Liankai Huang",
+        "Lin Wang",
+        "Xiangmin Xu"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.07594",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-07594"
+    },
+    {
+      "abstract": "Dynamic Facial Expression Recognition (DFER) is inherently challenged by ambiguous facial expressions, for which conventional hard labels fail to capture the underlying emotional uncertainty. Soft labels provide a more expressive representation of such ambiguity, yet their manual annotation is costly, while fully automated annotation with Multi-modal Large Language Models (MLLMs) may compromise label reliability. To address these challenges, we propose RACR, a Risk-Aware Critique and Revision framework for generating reliable soft labels in DFER. RACR first employs an MLLM annotator to generate initial emotion distributions, followed by two independent MLLM critics that assess annotation risks from complementary perspectives of hard-label correctness and soft-label distribution quality. Based on the estimated risks, potentially unreliable samples are prioritized for human review and revision under a limited annotation budget. Extensive experiments on DFEW, FERV39K, and MAFW systematically compare single-critic and multiple-critic strategies, as well as the effectiveness of hard-label and soft-label risks in identifying annotation errors. The results reveal that hard-label risk generally provides a more effective signal for guiding soft-label revision. Our study provides a practical framework for improving the reliability of soft-label annotations in DFER with limited human effort, offering a potential approach to exploring the effectiveness of human-machine collaborative annotation in DFER. We will publicly release the resulting annotations to facilitate future research on soft-label-based DFER",
+      "abstract_zh": "",
+      "authors": [
+        "Bo Jiang",
+        "Quan Yuan",
+        "Wanru Song",
+        "Feng Liu"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.07072",
+      "tags": [
+        "情感大模型",
+        "多模态情感",
+        "面部表情"
+      ],
+      "title": "RACR: Risk-Aware Critique and Revision of Soft Labels for Dynamic Facial Expression Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-07072"
+    },
+    {
+      "abstract": "Anticipating physical harm is crucial for humanoid robots acting in unstructured environments. We propose an approach that estimates pain and damage risks for robot collisions with open-set objects directly from scene images. Beyond the damage risk to the robot itself, we perform counterfactual perspective-taking relevant to robot empathy, estimating the pain risk for living beings involved in the collision and for a human hypothetically placed in the robot's situation. A Vision-Language Model (VLM) rates each risk on a scale from 0 to 10 and provides a concise keyword-based rationale. A lightweight pain memory retrieves earlier estimates for previously encountered objects in less than 70 ms and, at a conservative similarity threshold, serves 18 of 48 subsequent object appearances without a wrong association. Comparing four recent VLMs on real and synthetic images, we find that the models separate harmless from potentially harmful objects, consistently assign non-zero pain risks only to sentient beings, and identify different harm mechanisms for robots and humans.",
+      "abstract_zh": "",
+      "authors": [
+        "Jonas Kiemel",
+        "Minoru Asada",
+        "Erhan Öztop",
+        "Tamim Asfour"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.06981",
+      "tags": [
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-06981"
+    },
+    {
+      "abstract": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language model through automatically constructed motion--video pairs, without paired motion--text annotations. Our Kinematic-to-Language Grounding (KLG) complements this transfer with supervision derived from skeletal kinematics. KLG aligns fundamental motion components with language-defined semantic axes and improves the grounding of body-related spatial attributes beyond video-mediated transfer alone. A unified skeletal representation enables joint training on heterogeneous 2D and 3D motion datasets. Without motion--text annotations, our method outperforms supervised models across three zero-shot retrieval and emotion classification benchmarks. Our method fine-tuned with only 5% of HumanML3D motion--text pairs further surpasses several fully supervised models on selected in-domain retrieval metrics. Our code and pretrained models will be made publicly available.",
+      "abstract_zh": "",
+      "authors": [
+        "Kaname Yokoyama",
+        "Norimichi Ukita"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.06960",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-06960"
+    },
+    {
+      "abstract": "People express emotions differently. Psychological studies highlight systematic individual differences in facial expression and affective dynamics, yet most existing emotion recognition models apply shared prediction rules across individuals. Inspired by these findings, we propose a personalization framework that learns subject-specific behavioral profiles conditioned on a small support set of unlabeled videos. A lightweight hypernetwork generates low-rank parameters that define subject-specific transformations of the query facial-behavior representations, producing personalized corrections to a frozen population-level predictor. We further tailor calibration to different prediction spaces: for continuous affect, we adjust the local affective level while preserving temporal variations; for categorical emotion, we recalibrate the relative evidence among emotion classes. Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.",
+      "abstract_zh": "",
+      "authors": [
+        "Shao-Yu Chang",
+        "Jingyi Xu",
+        "Hieu Le",
+        "Dimitris Samaras"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.06878",
+      "tags": [
+        "情绪识别",
+        "面部表情"
+      ],
+      "title": "Learning Subject-Specific Adaptation for Emotion Understanding",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-06878"
+    },
+    {
+      "abstract": "Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains difficult. Discrete hard-label rewards cannot capture the continuous and subjective nature of human affect, while unconstrained process rewards reinforce reasoning that is logically coherent but factually incorrect. We identify two interconnected failure modes: reasoning-answer inconsistency and coherent hallucination. To address them, we propose CARPO (Calibrated Affective Reasoning Policy Optimization), a GRPO-based reinforcement learning framework that anchors reasoning consistency in prediction correctness. Its core mechanism, correctness-anchored adaptive modulation, gates the consistency reward quadratically by classification evidence, so that coherence is credited in proportion to correctness rather than independently of it, and requires neither a learned reward model nor an external verifier. Two components supply the quantities this gate acts on. Hierarchical minimal-sufficient evidence distillation compresses free-text reasoning into quantifiable, causally grounded intermediate states, forming an information bottleneck. On these states, process self-consistency measures agreement among cue-level affect, candidate distributions, and the final prediction on the continuous valence-arousal (VA) manifold, while a peak penalty acts as an uncertainty calibrator that keeps plausible ambiguity instead of unwarranted certainty. Experiments on multiple benchmarks demonstrate that CARPO achieves state-of-the-art emotion recognition with competitive reasoning quality, with ablations showing that the correctness gate and the peak penalty each contribute to the imbalance-sensitive metrics.",
+      "abstract_zh": "",
+      "authors": [
+        "Haobo Liang",
+        "Changsheng Ma",
+        "Jiajie Jing",
+        "Baozhen An",
+        "Kai Li",
+        "Bin Hu",
+        "Minqiang Yang"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.06841",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "情感大模型"
+      ],
+      "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-06841"
+    },
+    {
+      "abstract": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimensions: target-emotion alignment and intensity control. We compare three prompt-based strategies (zero-shot, descriptive, and few-shot prompting) with activation-based vector injection for fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues. The comparison is conducted on Qwen2.5-7B-Instruct (Qwen), with prompting additionally evaluated on two other models. Across 927 held-out clinician turns, GPT-5 evaluation shows higher overall target-emotion alignment for vector injection than the best prompt-based strategy on Qwen (51.4% versus 34.8%). However, few-shot prompting achieves higher intensity distinguishability for fear (83.0% versus 43.8%) and anger (78.9% versus 64.3%), whereas vector injection performs better for sadness. Steering efficacy also varies with dialogue position and emotion compatibility. Supplementary evaluation reveals lower clinical faithfulness under vector injection than the uninstructed baseline. These findings show that emotion-steering efficacy varies across methods, emotions, and dialogue contexts, and that stronger emotion alignment does not necessarily translate into better intensity control or clinical faithfulness.",
+      "abstract_zh": "",
+      "authors": [
+        "Yining Wu",
+        "Reyhaneh Hosseinpour",
+        "Max Bareither",
+        "Tianshu Du",
+        "Caitlyn Pratt",
+        "Richard M. Golden",
+        "Ying Ding"
+      ],
+      "date": "2026-12-07",
+      "id": "2612.06575",
+      "tags": [
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "title_zh": "",
+      "url": "/daily/2026-12-07/#paper-2612-06575"
+    },
     {
       "abstract": "Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging from 0.98 to 1.06. We benchmarked PsyCogSim against Carl Rogers psychotherapy transcripts, PsyCo Diagnosis synthetic transcripts, and National Public Radio transcripts. PsyCogSim yielded mixed results against Carl Rogers' transcripts: higher ratings in 2 of 11 dimensions, lower in 4, and no significant difference in 5. PsyCogSim received higher ratings than PsyCo Diagnosis transcripts in all 11 dimensions and higher ratings than generalist NPR transcripts in 9 of 11 dimensions. Findings suggest that CBT-informed cognitive formulations can increase the psychological coherence and depth of multi-turn synthetic psychiatric interviews. Given the reliance on LLM judges and small comparator samples, independent validation by clinical raters is needed.",
       "abstract_zh": "",

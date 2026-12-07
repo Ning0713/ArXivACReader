@@ -1,0 +1,55 @@
+{
+  "abstract": "Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states. We propose Stable Factor Alignment (SFA), which discovers recurring response factors through exploratory factor analysis and screens them for cross-validated predictability from profiles and dialogue histories. The retained factors define a weighted space for ranking candidate responses against the observation and constructing preferences for iterative direct preference optimization. Blind same-history comparisons indicate that surface-divergent, factor-close responses can remain relatively plausible. On a Chinese counseling corpus, SFA improves stable-factor alignment relative to the untuned backbone. In multi-turn interactions, SFA achieves the highest mean LLM-judged responsiveness and non-repetition among the evaluated systems. Text-similarity and specificity-continuity rankings favor other systems, while SFA's general-capability benchmark scores remain close to the backbone. These results support history-predictable response structure as an alignment target for one-to-many mental-health user simulation.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.07594",
+  "arxiv_url": "https://arxiv.org/abs/2612.07594v1",
+  "authors": [
+    "Jingkai Lin",
+    "Mingyu Chen",
+    "Xiaofen Xing",
+    "Liankai Huang",
+    "Lin Wang",
+    "Xiangmin Xu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-07",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-07T16:48:28.160637+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.07594v1",
+  "published_at": "2026-12-04T14:53:33Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective",
+      "LLM",
+      "dialogue",
+      "benchmark"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-07"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.07594v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-07",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-07"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "心理状态/福祉",
+      "数据集/评测"
+    ]
+  },
+  "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.07594"
+}

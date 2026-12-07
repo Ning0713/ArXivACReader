@@ -1,0 +1,60 @@
+{
+  "abstract": "Dynamic Facial Expression Recognition (DFER) is inherently challenged by ambiguous facial expressions, for which conventional hard labels fail to capture the underlying emotional uncertainty. Soft labels provide a more expressive representation of such ambiguity, yet their manual annotation is costly, while fully automated annotation with Multi-modal Large Language Models (MLLMs) may compromise label reliability. To address these challenges, we propose RACR, a Risk-Aware Critique and Revision framework for generating reliable soft labels in DFER. RACR first employs an MLLM annotator to generate initial emotion distributions, followed by two independent MLLM critics that assess annotation risks from complementary perspectives of hard-label correctness and soft-label distribution quality. Based on the estimated risks, potentially unreliable samples are prioritized for human review and revision under a limited annotation budget. Extensive experiments on DFEW, FERV39K, and MAFW systematically compare single-critic and multiple-critic strategies, as well as the effectiveness of hard-label and soft-label risks in identifying annotation errors. The results reveal that hard-label risk generally provides a more effective signal for guiding soft-label revision. Our study provides a practical framework for improving the reliability of soft-label annotations in DFER with limited human effort, offering a potential approach to exploring the effectiveness of human-machine collaborative annotation in DFER. We will publicly release the resulting annotations to facilitate future research on soft-label-based DFER",
+  "abstract_zh": "",
+  "arxiv_id": "2612.07072",
+  "arxiv_url": "https://arxiv.org/abs/2612.07072v1",
+  "authors": [
+    "Bo Jiang",
+    "Quan Yuan",
+    "Wanru Song",
+    "Feng Liu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-07",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-07T16:48:28.148883+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.07072v1",
+  "published_at": "2026-12-04T08:35:19Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "facial expression recognition",
+      "MAFW",
+      "DFEW",
+      "emotion",
+      "emotional",
+      "multi modal",
+      "large language models",
+      "MLLM",
+      "MLLMs",
+      "recognition"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 95.0
+  },
+  "seen_dates": [
+    "2026-12-07"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.07072v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-07",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-07"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "多模态情感",
+      "面部表情"
+    ]
+  },
+  "title": "RACR: Risk-Aware Critique and Revision of Soft Labels for Dynamic Facial Expression Recognition",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.07072"
+}

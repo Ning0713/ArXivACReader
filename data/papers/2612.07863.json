@@ -1,0 +1,51 @@
+{
+  "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.07863",
+  "arxiv_url": "https://arxiv.org/abs/2612.07863v1",
+  "authors": [
+    "Jamshed Kaikaus",
+    "Robert J. Brunner"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-07",
+  "categories": [
+    "cs.CL",
+    "q-fin.GN"
+  ],
+  "fetched_at": "2026-12-07T16:48:28.161034+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.07863v1",
+  "published_at": "2026-12-04T17:40:23Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "large language models",
+      "LLM",
+      "LLMs"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-07"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.07863v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-07",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-07"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "鲁棒性/偏差",
+      "数据集/评测"
+    ]
+  },
+  "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.07863"
+}

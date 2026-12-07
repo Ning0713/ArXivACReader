@@ -1,0 +1,55 @@
+{
+  "abstract": "People express emotions differently. Psychological studies highlight systematic individual differences in facial expression and affective dynamics, yet most existing emotion recognition models apply shared prediction rules across individuals. Inspired by these findings, we propose a personalization framework that learns subject-specific behavioral profiles conditioned on a small support set of unlabeled videos. A lightweight hypernetwork generates low-rank parameters that define subject-specific transformations of the query facial-behavior representations, producing personalized corrections to a frozen population-level predictor. We further tailor calibration to different prediction spaces: for continuous affect, we adjust the local affective level while preserving temporal variations; for categorical emotion, we recalibrate the relative evidence among emotion classes. Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.06878",
+  "arxiv_url": "https://arxiv.org/abs/2612.06878v1",
+  "authors": [
+    "Shao-Yu Chang",
+    "Jingyi Xu",
+    "Hieu Le",
+    "Dimitris Samaras"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-07",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-07T16:48:28.147637+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.06878v1",
+  "published_at": "2026-12-04T05:05:08Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "emotion understanding",
+      "emotion",
+      "emotions",
+      "affective",
+      "recognition",
+      "prediction"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 80.0
+  },
+  "seen_dates": [
+    "2026-12-07"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.06878v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-07",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-07"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情绪识别",
+    "secondary": [
+      "面部表情"
+    ]
+  },
+  "title": "Learning Subject-Specific Adaptation for Emotion Understanding",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.06878"
+}

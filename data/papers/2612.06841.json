@@ -1,0 +1,63 @@
+{
+  "abstract": "Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains difficult. Discrete hard-label rewards cannot capture the continuous and subjective nature of human affect, while unconstrained process rewards reinforce reasoning that is logically coherent but factually incorrect. We identify two interconnected failure modes: reasoning-answer inconsistency and coherent hallucination. To address them, we propose CARPO (Calibrated Affective Reasoning Policy Optimization), a GRPO-based reinforcement learning framework that anchors reasoning consistency in prediction correctness. Its core mechanism, correctness-anchored adaptive modulation, gates the consistency reward quadratically by classification evidence, so that coherence is credited in proportion to correctness rather than independently of it, and requires neither a learned reward model nor an external verifier. Two components supply the quantities this gate acts on. Hierarchical minimal-sufficient evidence distillation compresses free-text reasoning into quantifiable, causally grounded intermediate states, forming an information bottleneck. On these states, process self-consistency measures agreement among cue-level affect, candidate distributions, and the final prediction on the continuous valence-arousal (VA) manifold, while a peak penalty acts as an uncertainty calibrator that keeps plausible ambiguity instead of unwarranted certainty. Experiments on multiple benchmarks demonstrate that CARPO achieves state-of-the-art emotion recognition with competitive reasoning quality, with ablations showing that the correctness gate and the peak penalty each contribute to the imbalance-sensitive metrics.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.06841",
+  "arxiv_url": "https://arxiv.org/abs/2612.06841v1",
+  "authors": [
+    "Haobo Liang",
+    "Changsheng Ma",
+    "Jiajie Jing",
+    "Baozhen An",
+    "Kai Li",
+    "Bin Hu",
+    "Minqiang Yang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-07",
+  "categories": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-07T16:48:28.147362+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.06841v1",
+  "published_at": "2026-12-04T04:21:21Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "emotion reasoning",
+      "emotion",
+      "affective",
+      "multimodal",
+      "large language models",
+      "recognition",
+      "classification",
+      "prediction",
+      "reasoning"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 86.0
+  },
+  "seen_dates": [
+    "2026-12-07"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.06841v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-07",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-07"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "情绪识别",
+      "情感大模型"
+    ]
+  },
+  "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.06841"
+}

@@ -3765,8 +3765,111 @@
         "数据集/评测"
       ],
       "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation"
+    },
+    "2612.06575": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients"
+    },
+    "2612.06841": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "情感大模型"
+      ],
+      "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition"
+    },
+    "2612.06878": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情绪识别",
+        "面部表情"
+      ],
+      "title": "Learning Subject-Specific Adaptation for Emotion Understanding"
+    },
+    "2612.06960": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Motion-Language Alignment Without Paired Motion-Text Supervision"
+    },
+    "2612.06981": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety"
+    },
+    "2612.07072": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情感大模型",
+        "多模态情感",
+        "面部表情"
+      ],
+      "title": "RACR: Risk-Aware Critique and Revision of Soft Labels for Dynamic Facial Expression Recognition"
+    },
+    "2612.07594": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation"
+    },
+    "2612.07862": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情感大模型",
+        "文本情感",
+        "多模态情感"
+      ],
+      "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X"
+    },
+    "2612.07863": {
+      "dates": [
+        "2026-12-07"
+      ],
+      "first_seen": "2026-12-07",
+      "tags": [
+        "情感大模型",
+        "鲁棒性/偏差",
+        "数据集/评测"
+      ],
+      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
     }
   },
-  "total": 328,
-  "updated_at": "2026-12-04T05:49:54.865103+00:00"
+  "total": 337,
+  "updated_at": "2026-12-07T16:48:30.151117+00:00"
 }
