@@ -1,0 +1,52 @@
+{
+  "abstract": "Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive problem. We propose Co-RAG for cases with identifiable cognitive distortions. Rather than adding labels to complete cases, Co-RAG redefines each retrievable entry as a fine-grained cognitive-distortion unit linked by source evidence to ordered support-strategy sequences from human responses. For a new post, it identifies such units, retrieves aligned entries, and uses their sequences as optional organizational guidance. On PsyQA, Co-RAG outperforms direct generation, Naive-RAG, and LightRAG in automatic evaluation and obtains the best overall-quality mean rank in blinded evaluation. Transfer experiments on English ESConv and Chinese SMILEChat show the most consistent gains when sufficient dialogue context is available, without task-specific fine-tuning of the response generator.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.11526",
+  "arxiv_url": "https://arxiv.org/abs/2612.11526v1",
+  "authors": [
+    "Qi Chen",
+    "Dexi Liu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.111413+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.11526v1",
+  "published_at": "2026-12-07T17:19:46Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional support",
+      "emotional",
+      "generation",
+      "dialogue"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 40.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.11526v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "共情交互",
+    "secondary": [
+      "情感生成",
+      "数据集/评测"
+    ]
+  },
+  "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.11526"
+}

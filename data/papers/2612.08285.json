@@ -1,0 +1,52 @@
+{
+  "abstract": "Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggregated measures that discard most of what participants actually did: what they attended to, how they reacted to their surroundings, and why. To recover that detail at scale, we present a three-stage multimodal LLM framework. In the first stage, the model is given an example analysis written by the researcher, a brief guidance text, and keyframes establishing the setting, and from these the model writes its own analysis prompt: an explicit, human-readable instrument the researcher can inspect and edit. In the second stage, this instrument is applied to every video in the dataset, producing timestamped behavioral analyses of the kind a researcher would write. In the third stage, the analyses are clustered into rich behavioral categories read out of the data rather than fixed in advance. We evaluated the approach on simulated emergency-response videos, treating the system as a third coder alongside two trained human coders. The system's codes agreed with the human coders at $\\kappa = 0.679$ and $\\kappa = 0.609$, against $\\kappa = 0.790$ between the two coders themselves. Additionally, the approach discovered meaningful behavior categories that were not part of the coding system.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.08285",
+  "arxiv_url": "https://arxiv.org/abs/2612.08285v1",
+  "authors": [
+    "Betul Dincer",
+    "Stacy Marsella"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.089838+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.08285v1",
+  "published_at": "2026-12-04T20:22:19Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "multimodal",
+      "multi modal",
+      "LLM",
+      "LLMs",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 21.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.08285v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "情感大模型",
+      "数据集/评测"
+    ]
+  },
+  "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.08285"
+}

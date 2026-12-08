@@ -1,0 +1,58 @@
+{
+  "abstract": "Multimodal Emotional Support Conversation (MESC) aims to alleviate emotional issues by generating supportive and context-aware responses tailored to the client. Cognitive schema theory suggests that emotional issues are usually shaped by influential past events, significant people, and their interactions, which are gradually revealed throughout long-term conversation histories. However, existing methods typically generate responses based on current or short-term contexts, neglecting the client's long-term historical information. Furthermore, existing dialogue memory frameworks are primarily designed for general open-domain conversations, failing to capture these emotionally influential factors essential for effective MESC. To address these issues, we propose MemMESC, a novel emotional schema memory framework for MESC. We maintain a dynamic emotional schema memory bank (ESM) that organizes the client profile, important relationships, influential events, and their interactions within a coherent network. An ESM manager is trained to select appropriate ESM management skills, acting as guides for LLMs to generate schema-editing actions to update memories. An ESM management optimization module is further introduced to optimize the ESM manager and continuously evolve those ESM management skills, enhancing the system's ESM management capabilities. By retrieving relevant memories from the ESM, the system can produce more context-aware, tailored, and emotionally supportive responses. Extensive experiments on the MESC dataset demonstrate that MemMESC outperforms various baselines, validating its effectiveness.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.10920",
+  "arxiv_url": "https://arxiv.org/abs/2612.10920v1",
+  "authors": [
+    "Bojun Jin",
+    "Geng Tu",
+    "Taiyu Niu",
+    "Yang Sun",
+    "Qianlong Wang",
+    "Ruifeng Xu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.110263+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.10920v1",
+  "published_at": "2026-12-07T12:12:18Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional support",
+      "emotional",
+      "multimodal",
+      "LLMs",
+      "dialogue",
+      "conversation",
+      "dataset"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 49.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.10920v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "情感大模型",
+      "共情交互"
+    ]
+  },
+  "title": "MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.10920"
+}

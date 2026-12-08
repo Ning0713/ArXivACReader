@@ -3868,8 +3868,162 @@
         "数据集/评测"
       ],
       "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
+    },
+    "2612.08285": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "多模态情感",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments"
+    },
+    "2612.08696": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "语音情感",
+        "多模态情感",
+        "面部表情"
+      ],
+      "title": "D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing"
+    },
+    "2612.08880": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "文本情感"
+      ],
+      "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis"
+    },
+    "2612.09193": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction"
+    },
+    "2612.09233": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "数据集/评测",
+        "鲁棒性/偏差"
+      ],
+      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse"
+    },
+    "2612.09697": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "共情交互",
+        "情感生成",
+        "语音情感"
+      ],
+      "title": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis"
+    },
+    "2612.09731": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "语音情感",
+        "多模态情感",
+        "文本情感"
+      ],
+      "title": "Interactive Evidence Resolution for Multimodal Sentiment Analysis"
+    },
+    "2612.09857": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "心理状态/福祉"
+      ],
+      "title": "Where Listening Matters Most: A Multi-Agent Framework for Adaptive Clinical Inquiry in Therapeutic Dialogue Systems"
+    },
+    "2612.10494": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "数据集/评测",
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition"
+    },
+    "2612.10629": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "A Comprehensive Dataset and Benchmark for Empathetic Responses in Online Communities"
+    },
+    "2612.10880": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "情感大模型",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News"
+    },
+    "2612.10920": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "多模态情感",
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation"
+    },
+    "2612.11526": {
+      "dates": [
+        "2026-12-08"
+      ],
+      "first_seen": "2026-12-08",
+      "tags": [
+        "共情交互",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support"
     }
   },
-  "total": 337,
-  "updated_at": "2026-12-07T16:48:30.151117+00:00"
+  "total": 350,
+  "updated_at": "2026-12-08T16:29:28.700520+00:00"
 }

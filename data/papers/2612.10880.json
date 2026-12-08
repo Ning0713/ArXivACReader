@@ -1,0 +1,55 @@
+{
+  "abstract": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event-matched news corpus and generation protocol, a two-track affective evaluation framework, and segment- and article-level narrative measures. We evaluate six frontier LLMs across nine news topics and two information conditions, comparing 1,080 generated articles with 90 human-written references. Results show that LLM-generated news positions its reader at a greater emotional distance from the reported event than human reporting, with GPT-5.4 the most distant and Qwen3-Max the closest. LLMs also shift arousal peaks earlier in the article and draw on fewer dominant-emotion categories, but these differences in emotion dynamics are model-specific, with GPT-5.4 showing the strongest categorical narrowing. A factual-enrichment ablation reduces reader emotional distance but leaves the structure of emotion dynamics largely unchanged. These findings argue for treating emotional narrative as a first-class dimension in the evaluation and design of LLM-mediated news systems, particularly in how such systems position readers toward reported events.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.10880",
+  "arxiv_url": "https://arxiv.org/abs/2612.10880v1",
+  "authors": [
+    "Yushan Wei",
+    "Yimeng Chen",
+    "Jen-tse Huang",
+    "Jürgen Schmidhuber"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.110082+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.10880v1",
+  "published_at": "2026-12-07T11:42:33Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotional",
+      "affective",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "generation"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 30.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.10880v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "情感生成",
+      "数据集/评测"
+    ]
+  },
+  "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.10880"
+}

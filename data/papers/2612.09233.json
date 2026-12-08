@@ -1,0 +1,50 @@
+{
+  "abstract": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval corpus. After cleaning, deduplication, and temporal alignment, 62,592 contemporary posts are integrated with the static corpus, yielding a 252,413-record extended corpus. The static-only model drops to 0.214 mean macro-F1 on contemporary 2026 data and exhibits majority-class prediction collapse, including negative Cohen's kappa on two tasks. Incorporating the contemporary multi-platform data raises mean macro-F1 on the 2026 evaluation subset to 0.724 while preserving performance on the original static benchmarks (0.779 vs. 0.783). These results show that robust extreme-event discourse analysis is not only a modeling problem but also a data-centric Big Data problem involving multi-source acquisition, heterogeneous schema integration, evolving distributions, and annotation veracity.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.09233",
+  "arxiv_url": "https://arxiv.org/abs/2612.09233v1",
+  "authors": [
+    "Pouya Shaeri",
+    "Yasaman Mohammadpour",
+    "Ariane Middel"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.105402+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.09233v1",
+  "published_at": "2026-12-05T23:12:39Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "prediction",
+      "benchmark"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.09233v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "鲁棒性/偏差"
+    ]
+  },
+  "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.09233"
+}

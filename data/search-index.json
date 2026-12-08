@@ -1,6 +1,275 @@
 {
-  "generated_at": "2026-12-07T16:48:30.151117+00:00",
+  "generated_at": "2026-12-08T16:29:28.700520+00:00",
   "items": [
+    {
+      "abstract": "Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive problem. We propose Co-RAG for cases with identifiable cognitive distortions. Rather than adding labels to complete cases, Co-RAG redefines each retrievable entry as a fine-grained cognitive-distortion unit linked by source evidence to ordered support-strategy sequences from human responses. For a new post, it identifies such units, retrieves aligned entries, and uses their sequences as optional organizational guidance. On PsyQA, Co-RAG outperforms direct generation, Naive-RAG, and LightRAG in automatic evaluation and obtains the best overall-quality mean rank in blinded evaluation. Transfer experiments on English ESConv and Chinese SMILEChat show the most consistent gains when sufficient dialogue context is available, without task-specific fine-tuning of the response generator.",
+      "abstract_zh": "",
+      "authors": [
+        "Qi Chen",
+        "Dexi Liu"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.11526",
+      "tags": [
+        "共情交互",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-11526"
+    },
+    {
+      "abstract": "Multimodal Emotional Support Conversation (MESC) aims to alleviate emotional issues by generating supportive and context-aware responses tailored to the client. Cognitive schema theory suggests that emotional issues are usually shaped by influential past events, significant people, and their interactions, which are gradually revealed throughout long-term conversation histories. However, existing methods typically generate responses based on current or short-term contexts, neglecting the client's long-term historical information. Furthermore, existing dialogue memory frameworks are primarily designed for general open-domain conversations, failing to capture these emotionally influential factors essential for effective MESC. To address these issues, we propose MemMESC, a novel emotional schema memory framework for MESC. We maintain a dynamic emotional schema memory bank (ESM) that organizes the client profile, important relationships, influential events, and their interactions within a coherent network. An ESM manager is trained to select appropriate ESM management skills, acting as guides for LLMs to generate schema-editing actions to update memories. An ESM management optimization module is further introduced to optimize the ESM manager and continuously evolve those ESM management skills, enhancing the system's ESM management capabilities. By retrieving relevant memories from the ESM, the system can produce more context-aware, tailored, and emotionally supportive responses. Extensive experiments on the MESC dataset demonstrate that MemMESC outperforms various baselines, validating its effectiveness.",
+      "abstract_zh": "",
+      "authors": [
+        "Bojun Jin",
+        "Geng Tu",
+        "Taiyu Niu",
+        "Yang Sun",
+        "Qianlong Wang",
+        "Ruifeng Xu"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.10920",
+      "tags": [
+        "多模态情感",
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-10920"
+    },
+    {
+      "abstract": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event-matched news corpus and generation protocol, a two-track affective evaluation framework, and segment- and article-level narrative measures. We evaluate six frontier LLMs across nine news topics and two information conditions, comparing 1,080 generated articles with 90 human-written references. Results show that LLM-generated news positions its reader at a greater emotional distance from the reported event than human reporting, with GPT-5.4 the most distant and Qwen3-Max the closest. LLMs also shift arousal peaks earlier in the article and draw on fewer dominant-emotion categories, but these differences in emotion dynamics are model-specific, with GPT-5.4 showing the strongest categorical narrowing. A factual-enrichment ablation reduces reader emotional distance but leaves the structure of emotion dynamics largely unchanged. These findings argue for treating emotional narrative as a first-class dimension in the evaluation and design of LLM-mediated news systems, particularly in how such systems position readers toward reported events.",
+      "abstract_zh": "",
+      "authors": [
+        "Yushan Wei",
+        "Yimeng Chen",
+        "Jen-tse Huang",
+        "Jürgen Schmidhuber"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.10880",
+      "tags": [
+        "情感大模型",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-10880"
+    },
+    {
+      "abstract": "While digital platforms facilitate a continuous influx of personal self-disclosure, the ephemeral nature of social media streams often precipitates a \"void of invisibility\", where emotional expressions are marginalized by information density. This research addresses the challenge of autonomous empathetic comment generation - a critical component for fostering prosocial digital ecosystems. Prevailing methodologies have historically relied on sanitized, dyadic, and manually curated datasets; however, these frameworks fail to encapsulate the organic, unstructured, and multi-layered nuances of real-world social interaction. To bridge this disconnect, we introduce a high-fidelity dataset comprising approximately 140,000 posts and 850,000 empathetic responses spanning five distinct thematic domains. By benchmarking state-of-the-art open-source Large Language Models (LLMs) across diverse experimental settings, we demonstrate that current architectures encounter a significant performance ceiling when confronted with authentic human affect. Experimental results show that our dataset is more challenging to comprehend by models. For example, LLaMA3.1, with all empathetic comments, only achieved a 12.42 average BLEU score in the dataset ``Workplace Roast Conference''. These observations emphasize the nature, causality, and complexity of our dataset. For further research, fine-tuned model weights and benchmark framework are publicly accessible on Github.",
+      "abstract_zh": "",
+      "authors": [
+        "Shihao Qi",
+        "Jiayi Lyu",
+        "Ming Liao",
+        "Rong Xiang",
+        "Jing Li"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.10629",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "A Comprehensive Dataset and Benchmark for Empathetic Responses in Online Communities",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-10629"
+    },
+    {
+      "abstract": "Speech emotion recognition (SER) systems lose much of their accuracy when they meet a corpus or language that was absent from training, yet the cause of this loss remains disputed. This study benchmarks eight emotional speech corpora in five languages (11,282 clips, four emotion classes) using handcrafted eGeMAPS descriptors, frozen WavLM-base+, XLS-R 300M, Whisper-small and emotion2vec-base representations, fine-tuned variants of two encoders, and a late-fusion ensemble under within-corpus, cross-corpus and leave-one-language-out (LOLO) protocols. Every result is reported under a strict protocol that uses no target information and after label-free per-corpus standardisation. Same-language source-target pairs are no easier than cross-language pairs (Holm-corrected p = 0.81-0.89), so corpus effects, not language mismatch, dominate the loss. Under an identical probe, Whisper-small reaches 70.05% unweighted average recall (UAR) in strict LOLO evaluation and outperforms WavLM-base+ (62.30%) on all eight corpora (Holm-corrected p = 0.023), whereas its lead over XLS-R (66.42%) is not statistically reliable. The emotion-specific encoder emotion2vec-base reaches only 59.38%. Fine-tuning needs 50 to 150 times more training time without improving on frozen probes, and a domain-adversarial head has no measurable effect. Label-free standardisation adds 4.8 to 10.3 points to every frozen backbone, and late fusion of Whisper and XLS-R reaches 77.3% UAR under it. SHAP cue rankings of handcrafted descriptors agree poorly across corpora (Spearman p = 0.03-0.13). Code, metadata and results are released for reproducibility.",
+      "abstract_zh": "",
+      "authors": [
+        "M Azeem ud din Babar",
+        "Syeda Qanitah Naqvi",
+        "Haider Javed",
+        "Hafiz Arslan Ramzan",
+        "Sadia Ramzan",
+        "Ilyos Kuldoshev"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.10494",
+      "tags": [
+        "数据集/评测",
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-10494"
+    },
+    {
+      "abstract": "Large language models are increasingly used for mental-health support, yet existing alignment methods optimize therapist responses in isolation rather than the therapeutic interaction as a whole. As a result, they often generate empathic responses while providing advice before sufficiently exploring a patient's concerns. We propose TAO (Therapeutic Alignment Optimization), a framework that studies response-level alignment and session-level reinforcement learning for therapeutic dialogue. Built upon CARE, a clinically grounded six-dimensional therapeutic evaluator, TAO uses an ordinal expected-value reward for single-turn alignment and separately optimizes complete therapist-patient interactions through reinforcement learning in a multi-agent environment. Experiments reveal that optimizing isolated responses through supervised fine-tuning or single-turn reinforcement learning improves response-level metrics but degrades therapeutic quality over extended conversations. In contrast, TAO improves symptom coverage by 21.7 percentage points while preserving therapeutic quality, with consistent gains validated by CARE-independent automatic metrics, grader-free behavioral analyses, and blind evaluations by two independent licensed clinical psychologists. We further re-release ResPAIR, a clinically refined psychotherapy benchmark comprising 313 therapy sessions (16,748 utterances) with newly curated ordinal annotations across six therapeutic dimensions.",
+      "abstract_zh": "",
+      "authors": [
+        "Abdullah Mazhar",
+        "Karan Gupta",
+        "Gunjan Arora",
+        "Md Shad Akhtar"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.09857",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "心理状态/福祉"
+      ],
+      "title": "Where Listening Matters Most: A Multi-Agent Framework for Adaptive Clinical Inquiry in Therapeutic Dialogue Systems",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-09857"
+    },
+    {
+      "abstract": "Multimodal sentiment analysis (MSA) predicts utterance-level sentiment from language, acoustic prosody, and visual behavior. Nonverbal cues are observable but context-dependent, as the same cue can signal agreement, sarcasm, or politeness depending on its temporal unfolding and co-occurring speech. We formulate MSA as an evidence resolution problem that requires deciding when a nonverbal cue becomes sentiment-relevant evidence and how to interpret it in linguistic context. We propose Interactive Evidence Resolution Architecture, namely, IERA, which organizes this resolution into three ordered stages. First, Adaptive Temporal Support Encoding learns acoustic and visual representations across multiple temporal scales. Second, Language-Conditioned Selective Evolution updates nonverbal representations via text-conditioned state evolution, yielding interpreted acoustic-language and visual-language evidence. Finally, Language-anchored routing keeps text as an always-active semantic anchor while routing only complementary nonverbal evidence. Experiments on three MSA benchmarks show IERA outperforms strong fusion, state-space, and expert-routing baselines. Across the three benchmarks, IERA improves Acc-2 and F1 by 0.59 and 0.75 percentage points on average over the strongest reported baselines and reducing MAE by 6.5% on CMU-MOSI and 4.4% on CMU-MOSEI. Ablations confirm each stage's contribution and the benefit of language anchoring with selective nonverbal routing, advancing context-sensitive affective computing by treating nonverbal cues as context-dependent evidence rather than static fusion features.",
+      "abstract_zh": "",
+      "authors": [
+        "Xiaohua Huang",
+        "Bingrui Lei",
+        "Xiuyan Shao",
+        "Xiaopeng Hong",
+        "Yuan Zong",
+        "Ling Zhou",
+        "Wenming Zheng"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.09731",
+      "tags": [
+        "语音情感",
+        "多模态情感",
+        "文本情感"
+      ],
+      "title": "Interactive Evidence Resolution for Multimodal Sentiment Analysis",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-09731"
+    },
+    {
+      "abstract": "Conversational Speech Synthesis (CSS) aims to generate natural and empathic speech in user-agent interactions. Existing empathic CSS methods usually directly predict the target emotion from dialogue context or further introduce explainable contextual reasoning, such as chain-of-thought and theory-of-mind, to improve empathic understanding. However, the neurobiological dual-route theory of empathy suggests that empathy involves complementary coordination between rapid affective empathy and deliberative cognitive empathy, rather than a single empathic judgment. Without such coordination, models struggle to reconcile surface affective cues with deeper psychological needs, leading to a mismatch between the empathy conveyed by the generated speech and the user's actual needs. To address these issues, we propose Janus-Talker, an empathic CSS framework with affective-cognitive empathy coordination. Specifically, Rapid Affective Empathy Perception understands affective change in the context to infer the immediate affective response required by the target utterance. Deliberative Cognitive Empathy Reasoning reasons step by step about the causes of the user's affective change and the underlying psychological needs, thereby determining the empathic response stance that the agent should take. Affective-Cognitive Empathy Coordination assesses the consistency between affective empathy and cognitive empathy, performs complementary discussion or conflict debate, and generates a reconciled empathic expression description. Finally, EmoGRPO-based Speech Generation optimizes candidate speech generation with speech-quality and affective rewards, improving emotional expression while ensuring speech quality. Extensive experiments demonstrate that Janus-Talker achieves strong performance in both speech quality and emotional expression compared with advanced baselines.",
+      "abstract_zh": "",
+      "authors": [
+        "Zhenqi Jia",
+        "Yuan Zhao",
+        "Yifan Hu",
+        "Shuwei He",
+        "Rui Liu",
+        "Haizhou Li"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.09697",
+      "tags": [
+        "共情交互",
+        "情感生成",
+        "语音情感"
+      ],
+      "title": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-09697"
+    },
+    {
+      "abstract": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval corpus. After cleaning, deduplication, and temporal alignment, 62,592 contemporary posts are integrated with the static corpus, yielding a 252,413-record extended corpus. The static-only model drops to 0.214 mean macro-F1 on contemporary 2026 data and exhibits majority-class prediction collapse, including negative Cohen's kappa on two tasks. Incorporating the contemporary multi-platform data raises mean macro-F1 on the 2026 evaluation subset to 0.724 while preserving performance on the original static benchmarks (0.779 vs. 0.783). These results show that robust extreme-event discourse analysis is not only a modeling problem but also a data-centric Big Data problem involving multi-source acquisition, heterogeneous schema integration, evolving distributions, and annotation veracity.",
+      "abstract_zh": "",
+      "authors": [
+        "Pouya Shaeri",
+        "Yasaman Mohammadpour",
+        "Ariane Middel"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.09233",
+      "tags": [
+        "数据集/评测",
+        "鲁棒性/偏差"
+      ],
+      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-09233"
+    },
+    {
+      "abstract": "Touch is a fundamental yet understudied channel of affective communication in human-robot interaction. This work investigates whether large language models (LLMs) can generate pressure-based tactile patterns that convey emotions and touch gestures when rendered through vibration, and how these patterns compare with human-produced touch. We developed a wearable sleeve with a 5 times 5 motor array and a two-stage prompting pipeline to generate 10-second tactile sequences. In Study 1, 32 participants decoded six of ten emotional expressions and all six touch gestures significantly above chance, demonstrating the potential of LLM-generated touch for affective and gestural communication. Study 2 examines the structural similarities and differences between LLM-generated and human-produced pressure patterns through feature-level comparisons. The results reveal distinct feature transformation patterns for emotions and gestures, suggesting that language-driven tactile generation selectively reshapes, rather than simply reproduces, human-produced touch. Building on these findings, we propose a semantic decomposition framework that separates affective intent, interaction generation, and actuator-specific rendering. This work moves beyond perceptual decodability to examine the representational characteristics of language-driven tactile generation and their implications for designing affective human-robot interaction.",
+      "abstract_zh": "",
+      "authors": [
+        "Qiaoqiao Ren",
+        "Yuanbo Hou",
+        "Chuang Yu",
+        "Nadia Bianchi-Berthouze",
+        "Madeline Balaam",
+        "Tony Belpaeme"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.09193",
+      "tags": [
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-09193"
+    },
+    {
+      "abstract": "Multimodal Sentiment Analysis (MSA) demands sensitive discernment of subtle emotional expressions across linguistic, acoustic, and visual cues. While dense Artificial Neural Networks (ANNs) dominate MSA benchmarks, their steep computational overhead impedes deployment on energy-constrained edge devices. Spiking Neural Networks (SNNs) offer an event-driven paradigm, yet their affective computing applications remain largely confined to coarse discrete emotion classification. Porting SNNs to sentence-level continuous MSA regression exposes a severe bottleneck: Quantization-Amplified Modality Collapse. Under conventional single-path spiking fusion, dominant lexical representations rapidly saturate shared membrane potentials, quenching subtle acoustic and visual affective cues beneath discontinuous firing thresholds. To address this, we propose SMCF, a brain-inspired Spiking Multi-Compartment Fusion architecture within a hybrid spiking-dense framework. Drawing inductive bias from neocortical pyramidal neurons, SMCF physically routes linguistic, acoustic, and visual streams into segregated apical, basal, and somatic compartments for independent sub-threshold dendritic integration prior to joint somatic spike generation. We pair compartmental fusion with Temporal-Aware Alignment (TA-Align) to synchronize heterogeneous sequences onto unified spike steps and a lightweight continuous GRU state to mitigate temporal attenuation. Experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS show that SMCF achieves state-of-the-art fine-grained classification accuracy (50.45% Acc-7 on CMU-MOSI and 49.55% Acc-5 on CH-SIMS, with 5-seed averages of 49.48% and 47.48%) alongside competitive continuous regression performance, while requiring only 0.39 mJ in prediction-backend theoretical compute energy (1.15 mJ including memory access).",
+      "abstract_zh": "",
+      "authors": [
+        "JinHe Lai",
+        "Huamin Wang",
+        "Hangchi Shen",
+        "Yong Wang"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.08880",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "文本情感"
+      ],
+      "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-08880"
+    },
+    {
+      "abstract": "Talking head emotion editing aims to modify facial expressions toward a desired emotion while preserving the speaker's identity and speech-driven articulation. Existing cross-modal approaches lack explicit geometric organization of emotion categories and intensity levels, limiting the distinctiveness and graded control of facial expressions. We propose D-CMEG, a framework that learns deformable cross-modal emotion graphs for talking head emotion editing. Coupled audio and visual graphs represent emotion categories and intensity levels as learnable nodes, with node differences encoding transitions between emotional states. Their geometry adapts through category-specific directions and nonuniform intensity intervals, while a cross-modal mapping translates audio feature transitions into facial expression transitions. The resulting graph-based transformations guide expression prediction, connecting the learned emotion geometry to video generation. This formulation organizes pairwise emotion transformations within a shared structure while accommodating modality-specific variations, supporting more discriminative emotion editing and finer control over expression intensity. Extensive experiments on the MEAD and CREMA-D datasets demonstrate that D-CMEG improves emotion accuracy by 15.22% and 44.93%, respectively, over state-of-the-art methods.",
+      "abstract_zh": "",
+      "authors": [
+        "Haijie Yang",
+        "indi Bao",
+        "Hongliang Zhang",
+        "Yu Zheng",
+        "Dongfang Wang",
+        "Jian Bi",
+        "Fuji Yang",
+        "Yixuan Dong"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.08696",
+      "tags": [
+        "语音情感",
+        "多模态情感",
+        "面部表情"
+      ],
+      "title": "D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-08696"
+    },
+    {
+      "abstract": "Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggregated measures that discard most of what participants actually did: what they attended to, how they reacted to their surroundings, and why. To recover that detail at scale, we present a three-stage multimodal LLM framework. In the first stage, the model is given an example analysis written by the researcher, a brief guidance text, and keyframes establishing the setting, and from these the model writes its own analysis prompt: an explicit, human-readable instrument the researcher can inspect and edit. In the second stage, this instrument is applied to every video in the dataset, producing timestamped behavioral analyses of the kind a researcher would write. In the third stage, the analyses are clustered into rich behavioral categories read out of the data rather than fixed in advance. We evaluated the approach on simulated emergency-response videos, treating the system as a third coder alongside two trained human coders. The system's codes agreed with the human coders at $\\kappa = 0.679$ and $\\kappa = 0.609$, against $\\kappa = 0.790$ between the two coders themselves. Additionally, the approach discovered meaningful behavior categories that were not part of the coding system.",
+      "abstract_zh": "",
+      "authors": [
+        "Betul Dincer",
+        "Stacy Marsella"
+      ],
+      "date": "2026-12-08",
+      "id": "2612.08285",
+      "tags": [
+        "多模态情感",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+      "title_zh": "",
+      "url": "/daily/2026-12-08/#paper-2612-08285"
+    },
     {
       "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
       "abstract_zh": "",

@@ -1,0 +1,61 @@
+{
+  "abstract": "Talking head emotion editing aims to modify facial expressions toward a desired emotion while preserving the speaker's identity and speech-driven articulation. Existing cross-modal approaches lack explicit geometric organization of emotion categories and intensity levels, limiting the distinctiveness and graded control of facial expressions. We propose D-CMEG, a framework that learns deformable cross-modal emotion graphs for talking head emotion editing. Coupled audio and visual graphs represent emotion categories and intensity levels as learnable nodes, with node differences encoding transitions between emotional states. Their geometry adapts through category-specific directions and nonuniform intensity intervals, while a cross-modal mapping translates audio feature transitions into facial expression transitions. The resulting graph-based transformations guide expression prediction, connecting the learned emotion geometry to video generation. This formulation organizes pairwise emotion transformations within a shared structure while accommodating modality-specific variations, supporting more discriminative emotion editing and finer control over expression intensity. Extensive experiments on the MEAD and CREMA-D datasets demonstrate that D-CMEG improves emotion accuracy by 15.22% and 44.93%, respectively, over state-of-the-art methods.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.08696",
+  "arxiv_url": "https://arxiv.org/abs/2612.08696v1",
+  "authors": [
+    "Haijie Yang",
+    "indi Bao",
+    "Hongliang Zhang",
+    "Yu Zheng",
+    "Dongfang Wang",
+    "Jian Bi",
+    "Fuji Yang",
+    "Yixuan Dong"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CV",
+    "cs.HC"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.066205+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.08696v1",
+  "published_at": "2026-12-05T08:44:53Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "CREMA D",
+      "emotion",
+      "emotional",
+      "prediction",
+      "generation",
+      "speech",
+      "audio"
+    ],
+    "reasons": [
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 44.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.08696v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "多模态情感",
+      "面部表情"
+    ]
+  },
+  "title": "D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.08696"
+}

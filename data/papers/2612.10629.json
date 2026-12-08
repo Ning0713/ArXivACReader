@@ -1,0 +1,56 @@
+{
+  "abstract": "While digital platforms facilitate a continuous influx of personal self-disclosure, the ephemeral nature of social media streams often precipitates a \"void of invisibility\", where emotional expressions are marginalized by information density. This research addresses the challenge of autonomous empathetic comment generation - a critical component for fostering prosocial digital ecosystems. Prevailing methodologies have historically relied on sanitized, dyadic, and manually curated datasets; however, these frameworks fail to encapsulate the organic, unstructured, and multi-layered nuances of real-world social interaction. To bridge this disconnect, we introduce a high-fidelity dataset comprising approximately 140,000 posts and 850,000 empathetic responses spanning five distinct thematic domains. By benchmarking state-of-the-art open-source Large Language Models (LLMs) across diverse experimental settings, we demonstrate that current architectures encounter a significant performance ceiling when confronted with authentic human affect. Experimental results show that our dataset is more challenging to comprehend by models. For example, LLaMA3.1, with all empathetic comments, only achieved a 12.42 average BLEU score in the dataset ``Workplace Roast Conference''. These observations emphasize the nature, causality, and complexity of our dataset. For further research, fine-tuned model weights and benchmark framework are publicly accessible on Github.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.10629",
+  "arxiv_url": "https://arxiv.org/abs/2612.10629v1",
+  "authors": [
+    "Shihao Qi",
+    "Jiayi Lyu",
+    "Ming Liao",
+    "Rong Xiang",
+    "Jing Li"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.109498+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.10629v1",
+  "published_at": "2026-12-07T08:53:36Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "empathetic",
+      "large language models",
+      "LLMs",
+      "generation",
+      "benchmark",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 27.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.10629v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "数据集/评测",
+      "共情交互"
+    ]
+  },
+  "title": "A Comprehensive Dataset and Benchmark for Empathetic Responses in Online Communities",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.10629"
+}

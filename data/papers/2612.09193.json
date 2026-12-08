@@ -1,0 +1,56 @@
+{
+  "abstract": "Touch is a fundamental yet understudied channel of affective communication in human-robot interaction. This work investigates whether large language models (LLMs) can generate pressure-based tactile patterns that convey emotions and touch gestures when rendered through vibration, and how these patterns compare with human-produced touch. We developed a wearable sleeve with a 5 times 5 motor array and a two-stage prompting pipeline to generate 10-second tactile sequences. In Study 1, 32 participants decoded six of ten emotional expressions and all six touch gestures significantly above chance, demonstrating the potential of LLM-generated touch for affective and gestural communication. Study 2 examines the structural similarities and differences between LLM-generated and human-produced pressure patterns through feature-level comparisons. The results reveal distinct feature transformation patterns for emotions and gestures, suggesting that language-driven tactile generation selectively reshapes, rather than simply reproduces, human-produced touch. Building on these findings, we propose a semantic decomposition framework that separates affective intent, interaction generation, and actuator-specific rendering. This work moves beyond perceptual decodability to examine the representational characteristics of language-driven tactile generation and their implications for designing affective human-robot interaction.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.09193",
+  "arxiv_url": "https://arxiv.org/abs/2612.09193v1",
+  "authors": [
+    "Qiaoqiao Ren",
+    "Yuanbo Hou",
+    "Chuang Yu",
+    "Nadia Bianchi-Berthouze",
+    "Madeline Balaam",
+    "Tony Belpaeme"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.RO"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.047470+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.09193v1",
+  "published_at": "2026-12-05T21:40:03Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotions",
+      "emotional",
+      "affective",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "generation"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 30.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.09193v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "情感生成"
+    ]
+  },
+  "title": "Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.09193"
+}

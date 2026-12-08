@@ -1,0 +1,60 @@
+{
+  "abstract": "Multimodal sentiment analysis (MSA) predicts utterance-level sentiment from language, acoustic prosody, and visual behavior. Nonverbal cues are observable but context-dependent, as the same cue can signal agreement, sarcasm, or politeness depending on its temporal unfolding and co-occurring speech. We formulate MSA as an evidence resolution problem that requires deciding when a nonverbal cue becomes sentiment-relevant evidence and how to interpret it in linguistic context. We propose Interactive Evidence Resolution Architecture, namely, IERA, which organizes this resolution into three ordered stages. First, Adaptive Temporal Support Encoding learns acoustic and visual representations across multiple temporal scales. Second, Language-Conditioned Selective Evolution updates nonverbal representations via text-conditioned state evolution, yielding interpreted acoustic-language and visual-language evidence. Finally, Language-anchored routing keeps text as an always-active semantic anchor while routing only complementary nonverbal evidence. Experiments on three MSA benchmarks show IERA outperforms strong fusion, state-space, and expert-routing baselines. Across the three benchmarks, IERA improves Acc-2 and F1 by 0.59 and 0.75 percentage points on average over the strongest reported baselines and reducing MAE by 6.5% on CMU-MOSI and 4.4% on CMU-MOSEI. Ablations confirm each stage's contribution and the benefit of language anchoring with selective nonverbal routing, advancing context-sensitive affective computing by treating nonverbal cues as context-dependent evidence rather than static fusion features.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.09731",
+  "arxiv_url": "https://arxiv.org/abs/2612.09731v1",
+  "authors": [
+    "Xiaohua Huang",
+    "Bingrui Lei",
+    "Xiuyan Shao",
+    "Xiaopeng Hong",
+    "Yuan Zong",
+    "Ling Zhou",
+    "Wenming Zheng"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-08",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-08T16:29:23.073683+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.09731v1",
+  "published_at": "2026-12-06T13:53:23Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective computing",
+      "sentiment analysis",
+      "CMU MOSI",
+      "CMU MOSEI",
+      "affective",
+      "multimodal",
+      "speech"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 100.0
+  },
+  "seen_dates": [
+    "2026-12-08"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.09731v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-08",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-08"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "多模态情感",
+      "文本情感"
+    ]
+  },
+  "title": "Interactive Evidence Resolution for Multimodal Sentiment Analysis",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.09731"
+}
