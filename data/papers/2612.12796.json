@@ -1,0 +1,50 @@
+{
+  "abstract": "A conventional trilinear extension of the attention score matrix couples one token from each of three modalities (e.g. vision, language, audio) but scales $\\mathcal{O}(N^3)$ in memory and compute with sequence length $N$. From the kernelizable multilinear SVD we derive a trimodal attention block that scales linearly in $N$ in compute and memory: on 24 GiB it handles $24\\times$ longer sequences than the explicit score tensor, and it needs $\\approx 7\\times$ fewer FLOPs than pairwise attention when $N{=}500$ and $\\approx48\\times$ fewer when $N{=}4000$. Our block represents trilinear interactions in all three streams: it learns a synthetic trilinear target in one layer with 93.5% accuracy, where a single cross-attention layer scores 50.2%. On CMU-MOSEI sentiment analysis the block matches MulT, but so does MulT without its fusion stage, which leaves open which real-world tasks actually require higher-order fusion.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.12796",
+  "arxiv_url": "https://arxiv.org/abs/2612.12796v1",
+  "authors": [
+    "Tom Lijding",
+    "Kim Batselier"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-09",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-09T18:46:10.410098+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.12796v1",
+  "published_at": "2026-12-08T09:19:57Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "sentiment analysis",
+      "CMU MOSEI",
+      "audio"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据"
+    ],
+    "score": 51.0
+  },
+  "seen_dates": [
+    "2026-12-09"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.12796v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-09",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-09"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "文本情感"
+    ]
+  },
+  "title": "Three at a Time, in Linear Time: Trimodal Attention from the Kernelizable MLSVD",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.12796"
+}

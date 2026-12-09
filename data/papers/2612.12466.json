@@ -1,0 +1,56 @@
+{
+  "abstract": "Conversations are intrinsically dynamic: emotions, topics, task needs, and interpersonal relationships continuously change as an interaction unfolds. These changes create shifting communication demands, requiring people to continually adjust how they exchange information. Humans are known to be inherently good at managing conversation. To better understand how people adapt to changing conversational dynamics, we analyze two corpora of collaborative dialogue and characterize conversational pace along three measurable dimensions: speech rate, utterance length, and lexical density. We find that conversational pace varies substantially within conversations and that conversational partners adjust their paces to match each other over the course of the conversation. Inspired by this, we developed an adaptive conversational pace matching policy for an LLM-powered social robot, enabling it to continuously adjust its conversational pace to its partner. We then evaluate the robot in a human-robot teaming task. Our results show that pace matching made the robot's pace better suited to the moment, reduced how often participants interrupted it, and led them to perceive it as a better teammate. We discuss our findings and their implications for designing socially aware adaptive conversational robots.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.12466",
+  "arxiv_url": "https://arxiv.org/abs/2612.12466v1",
+  "authors": [
+    "Yifan Yin",
+    "Binze Li",
+    "Shiye Cao",
+    "Katherine Guerrerio",
+    "Seokhyun Baek",
+    "Tianmin Shu",
+    "Chien-Ming Huang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-09",
+  "categories": [
+    "cs.RO",
+    "cs.HC"
+  ],
+  "fetched_at": "2026-12-09T18:46:10.386645+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.12466v1",
+  "published_at": "2026-12-08T04:46:27Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotions",
+      "LLM",
+      "dialogue",
+      "conversation",
+      "speech"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-09"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.12466v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-09",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-09"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情感大模型"
+    ]
+  },
+  "title": "Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.12466"
+}

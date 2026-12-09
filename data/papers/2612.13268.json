@@ -1,0 +1,57 @@
+{
+  "abstract": "Facial Emotion Recognition (FER) is fundamental in computer vision, with applications in human-computer interaction, healthcare, and assistive technologies. Despite significant progress, FER remains challenging due to pose, illumination, occlusions, and subtle expression dynamics. In this paper, we propose MSAF-NeXt, a unified framework that integrates spatial alignment, hierarchical feature fusion, and lightweight attention within a ConvNeXt backbone to improve robustness in facial emotion recognition. Specifically, it combines a Spatial Transformer Network (STN) for facial alignment, an Efficient Channel Attention (ECA) module for feature refinement, and a Multi-Scale Attention Fusion (MSAF) strategy to fuse complementary semantic representations from multiple feature scales. Evaluated on FER2013 and through transfer learning on FERAC, a challenging autism-related FER dataset with limited, noisy, and highly imbalanced data, MSAF-NeXt achieves competitive benchmark performance and consistently improves after transfer learning, demonstrating robustness and adaptability across both standard and domain-specific scenarios.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.13268",
+  "arxiv_url": "https://arxiv.org/abs/2612.13268v1",
+  "authors": [
+    "Zineb Bougriche",
+    "Amine Bohi",
+    "Michał Tomaszewski"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-09",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-09T18:46:10.403286+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.13268v1",
+  "published_at": "2026-12-08T14:27:09Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "FER2013",
+      "emotion",
+      "recognition",
+      "benchmark",
+      "dataset"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 63.0
+  },
+  "seen_dates": [
+    "2026-12-09"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.13268v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-09",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-09"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "情绪识别",
+      "鲁棒性/偏差"
+    ]
+  },
+  "title": "MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.13268"
+}

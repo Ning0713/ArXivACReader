@@ -4022,8 +4022,86 @@
         "数据集/评测"
       ],
       "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support"
+    },
+    "2612.11759": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "数据集/评测",
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy"
+    },
+    "2612.12365": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "多模态情感",
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "Multimodal Visual Interaction for an Assistive Pan-Tilt Shower Control"
+    },
+    "2612.12466": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration"
+    },
+    "2612.12758": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "共情交互"
+      ],
+      "title": "Do Empathy Rewards Reflect Real Users?"
+    },
+    "2612.12796": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "语音情感",
+        "文本情感"
+      ],
+      "title": "Three at a Time, in Linear Time: Trimodal Attention from the Kernelizable MLSVD"
+    },
+    "2612.13268": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "数据集/评测",
+        "情绪识别",
+        "鲁棒性/偏差"
+      ],
+      "title": "MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets"
+    },
+    "2612.13295": {
+      "dates": [
+        "2026-12-09"
+      ],
+      "first_seen": "2026-12-09",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Characterizing the Geometric and Temporal Organization of Emotion in Neural Representation Spaces"
     }
   },
-  "total": 350,
-  "updated_at": "2026-12-08T16:29:28.700520+00:00"
+  "total": 357,
+  "updated_at": "2026-12-09T18:46:13.317309+00:00"
 }

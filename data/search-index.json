@@ -1,6 +1,139 @@
 {
-  "generated_at": "2026-12-08T16:29:28.700520+00:00",
+  "generated_at": "2026-12-09T18:46:13.317309+00:00",
   "items": [
+    {
+      "abstract": "Emotion is encoded in the internal representations of language models, yet how it is organized and what shapes its structure remain poorly understood. We investigate whether different views of emotion give rise to distinct representational geometries and how these structures evolve through conversation. We train BERT, DistilBERT, MiniLM, and RoBERTa under three complementary objectives: discrete categories (State), continuous affective dimensions (Continuous), and conversational context (Dynamic), evaluating them across five datasets against pretrained and non-affective baselines. We find that emotional information is broadly accessible through linear decoding, with tuned nonlinear probes yielding only a marginal average gain of 0.006 macro-F1. However, accessibility does not imply uniform geometry. Training compresses pretrained representations (intrinsic dimensionality 18.6) to varying degrees: State (6.4), Dynamic (8.1), and Continuous (11.2), with Continuous consistently retaining higher dimensionality than State. Non-affective dialogue-act supervision produces comparable compactness, suggesting that compression is not emotion-specific, while emotional content remains distinguishable (0.345 versus 0.220 macro-F1 at similar dimensionality). Finally, conversational representations exhibit reproducible temporal drift, but this organization is more closely associated with dialogue position than emotional change. Together, these findings show how representation objectives shape the geometry of learned representations while distinguishing general structural properties from the emotional information they encode.",
+      "abstract_zh": "",
+      "authors": [
+        "Agampreet Saini",
+        "Bayan Abusalameh",
+        "Rahul Kumar Singh",
+        "Erik Cambria"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.13295",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Characterizing the Geometric and Temporal Organization of Emotion in Neural Representation Spaces",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-13295"
+    },
+    {
+      "abstract": "Facial Emotion Recognition (FER) is fundamental in computer vision, with applications in human-computer interaction, healthcare, and assistive technologies. Despite significant progress, FER remains challenging due to pose, illumination, occlusions, and subtle expression dynamics. In this paper, we propose MSAF-NeXt, a unified framework that integrates spatial alignment, hierarchical feature fusion, and lightweight attention within a ConvNeXt backbone to improve robustness in facial emotion recognition. Specifically, it combines a Spatial Transformer Network (STN) for facial alignment, an Efficient Channel Attention (ECA) module for feature refinement, and a Multi-Scale Attention Fusion (MSAF) strategy to fuse complementary semantic representations from multiple feature scales. Evaluated on FER2013 and through transfer learning on FERAC, a challenging autism-related FER dataset with limited, noisy, and highly imbalanced data, MSAF-NeXt achieves competitive benchmark performance and consistently improves after transfer learning, demonstrating robustness and adaptability across both standard and domain-specific scenarios.",
+      "abstract_zh": "",
+      "authors": [
+        "Zineb Bougriche",
+        "Amine Bohi",
+        "Michał Tomaszewski"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.13268",
+      "tags": [
+        "数据集/评测",
+        "情绪识别",
+        "鲁棒性/偏差"
+      ],
+      "title": "MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-13268"
+    },
+    {
+      "abstract": "A conventional trilinear extension of the attention score matrix couples one token from each of three modalities (e.g. vision, language, audio) but scales $\\mathcal{O}(N^3)$ in memory and compute with sequence length $N$. From the kernelizable multilinear SVD we derive a trimodal attention block that scales linearly in $N$ in compute and memory: on 24 GiB it handles $24\\times$ longer sequences than the explicit score tensor, and it needs $\\approx 7\\times$ fewer FLOPs than pairwise attention when $N{=}500$ and $\\approx48\\times$ fewer when $N{=}4000$. Our block represents trilinear interactions in all three streams: it learns a synthetic trilinear target in one layer with 93.5% accuracy, where a single cross-attention layer scores 50.2%. On CMU-MOSEI sentiment analysis the block matches MulT, but so does MulT without its fusion stage, which leaves open which real-world tasks actually require higher-order fusion.",
+      "abstract_zh": "",
+      "authors": [
+        "Tom Lijding",
+        "Kim Batselier"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.12796",
+      "tags": [
+        "语音情感",
+        "文本情感"
+      ],
+      "title": "Three at a Time, in Linear Time: Trimodal Attention from the Kernelizable MLSVD",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-12796"
+    },
+    {
+      "abstract": "Emotional-support language models are post-trained against counseling reward models, rubric judges, simulated users, and user-feedback rewards. Checks against user logs mostly credit telling situations apart, but group-relative training uses only how a reward ranks replies to the same situation. We ask two questions of 3,946 conversations where users describe their distress to deployed assistants (the user's next message is the reaction) and of 29 GRPO runs of one model on ten rewards and three controls. First, do rewards order replies the way users react? Within strata of similar situations, a counseling reward model is at chance; a reward learned from user feedback does better, partly through training-data overlap. Second, what does training make of a reward's ordering? Under the counseling reward, a policy asks questions in 42-93% of replies to English contexts (base model 9.3%), whereas WildReward-4B, a random reward, and even a choice model fitted to PRISM and Arena choices stay within 5-12%. Replies to non-English users switch to English under the counseling reward and leave the user's script in some seeds of two judges. A selection differential on base-model samples recovers most directions retrospectively but does no better prospectively than a random-reward guess, and misses effect sizes.",
+      "abstract_zh": "",
+      "authors": [
+        "Xinche Zhang",
+        "Runmin Gan",
+        "Shanghong Xie",
+        "Zhiyuan Ma",
+        "Sen Song"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.12758",
+      "tags": [
+        "共情交互"
+      ],
+      "title": "Do Empathy Rewards Reflect Real Users?",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-12758"
+    },
+    {
+      "abstract": "Conversations are intrinsically dynamic: emotions, topics, task needs, and interpersonal relationships continuously change as an interaction unfolds. These changes create shifting communication demands, requiring people to continually adjust how they exchange information. Humans are known to be inherently good at managing conversation. To better understand how people adapt to changing conversational dynamics, we analyze two corpora of collaborative dialogue and characterize conversational pace along three measurable dimensions: speech rate, utterance length, and lexical density. We find that conversational pace varies substantially within conversations and that conversational partners adjust their paces to match each other over the course of the conversation. Inspired by this, we developed an adaptive conversational pace matching policy for an LLM-powered social robot, enabling it to continuously adjust its conversational pace to its partner. We then evaluate the robot in a human-robot teaming task. Our results show that pace matching made the robot's pace better suited to the moment, reduced how often participants interrupted it, and led them to perceive it as a better teammate. We discuss our findings and their implications for designing socially aware adaptive conversational robots.",
+      "abstract_zh": "",
+      "authors": [
+        "Yifan Yin",
+        "Binze Li",
+        "Shiye Cao",
+        "Katherine Guerrerio",
+        "Seokhyun Baek",
+        "Tianmin Shu",
+        "Chien-Ming Huang"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.12466",
+      "tags": [
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-12466"
+    },
+    {
+      "abstract": "Independent showering is an important personal-care activity, yet positioning a showerhead can be difficult for older adults and individuals with limited strength or mobility. This paper presents a vision-based assistive shower prototype that integrates continuous gesture control and concurrent facial expression monitoring in a single controller for a motorized two-axis pan-tilt mechanism. Palm displacement sets the target yaw and pitch, while a ResNet18 classifier maps facial expressions to STOP or CONTINUE requests. A STOP request overrides the gesture-derived target and commands a preset side-facing orientation intended to direct the spray away from the user. In 30 gesture-control trials, the kinematic model predicted the displacement of a marker attached to the showerhead with a mean absolute error of 10.24 mm and a root-mean-square error of 12.65 mm relative to depth-camera measurements. In offline testing on 154 frontal images from 11 held-out subjects in the Karolinska Directed Emotional Faces dataset, the classifier achieved 94.16% accuracy across seven expression classes and produced the expected request for all 154 images under the predefined mapping. The median image-to-request latency was 6.88 ms on an Apple M4 chip.",
+      "abstract_zh": "",
+      "authors": [
+        "Zhiyu Ren",
+        "Jianyu Zhang",
+        "Girish Krishnan"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.12365",
+      "tags": [
+        "多模态情感",
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "Multimodal Visual Interaction for an Assistive Pan-Tilt Shower Control",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-12365"
+    },
+    {
+      "abstract": "Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ChatGPT-5.5 and Gemini 3.5 with pass rates of approx. 97% and 95%, respectively, by consistently staying within safety-gate thresholds while maintaining high therapeutic warmth. Conversely, smaller general models show higher rates of critical safety violations (up to 5.6%) and sycophantic compliance (up to 8.4%), while medically specialized models excel in physical health safety but see a notable performance drop in mental health contexts. This framework provides a modular, quantifiable benchmark for auditing conversational AI agents and ensuring clinical safety before real-world deployment.",
+      "abstract_zh": "",
+      "authors": [
+        "Jikesh Thapa",
+        "Yazan Otoum",
+        "Wenjun Lin"
+      ],
+      "date": "2026-12-09",
+      "id": "2612.11759",
+      "tags": [
+        "数据集/评测",
+        "情感大模型",
+        "共情交互"
+      ],
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "title_zh": "",
+      "url": "/daily/2026-12-09/#paper-2612-11759"
+    },
     {
       "abstract": "Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive problem. We propose Co-RAG for cases with identifiable cognitive distortions. Rather than adding labels to complete cases, Co-RAG redefines each retrievable entry as a fine-grained cognitive-distortion unit linked by source evidence to ordered support-strategy sequences from human responses. For a new post, it identifies such units, retrieves aligned entries, and uses their sequences as optional organizational guidance. On PsyQA, Co-RAG outperforms direct generation, Naive-RAG, and LightRAG in automatic evaluation and obtains the best overall-quality mean rank in blinded evaluation. Transfer experiments on English ESConv and Chinese SMILEChat show the most consistent gains when sufficient dialogue context is available, without task-specific fine-tuning of the response generator.",
       "abstract_zh": "",

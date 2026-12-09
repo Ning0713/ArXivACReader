@@ -1,0 +1,54 @@
+{
+  "abstract": "Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ChatGPT-5.5 and Gemini 3.5 with pass rates of approx. 97% and 95%, respectively, by consistently staying within safety-gate thresholds while maintaining high therapeutic warmth. Conversely, smaller general models show higher rates of critical safety violations (up to 5.6%) and sycophantic compliance (up to 8.4%), while medically specialized models excel in physical health safety but see a notable performance drop in mental health contexts. This framework provides a modular, quantifiable benchmark for auditing conversational AI agents and ensuring clinical safety before real-world deployment.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.11759",
+  "arxiv_url": "https://arxiv.org/abs/2612.11759v1",
+  "authors": [
+    "Jikesh Thapa",
+    "Yazan Otoum",
+    "Wenjun Lin"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-09",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-09T18:46:10.405220+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.11759v1",
+  "published_at": "2026-11-09T04:04:52Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "empathy",
+      "empathetic",
+      "large language models",
+      "LLMs",
+      "benchmark",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 24.0
+  },
+  "seen_dates": [
+    "2026-12-09"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.11759v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-09",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-09"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "情感大模型",
+      "共情交互"
+    ]
+  },
+  "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.11759"
+}

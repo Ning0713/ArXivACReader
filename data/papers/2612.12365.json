@@ -1,0 +1,50 @@
+{
+  "abstract": "Independent showering is an important personal-care activity, yet positioning a showerhead can be difficult for older adults and individuals with limited strength or mobility. This paper presents a vision-based assistive shower prototype that integrates continuous gesture control and concurrent facial expression monitoring in a single controller for a motorized two-axis pan-tilt mechanism. Palm displacement sets the target yaw and pitch, while a ResNet18 classifier maps facial expressions to STOP or CONTINUE requests. A STOP request overrides the gesture-derived target and commands a preset side-facing orientation intended to direct the spray away from the user. In 30 gesture-control trials, the kinematic model predicted the displacement of a marker attached to the showerhead with a mean absolute error of 10.24 mm and a root-mean-square error of 12.65 mm relative to depth-camera measurements. In offline testing on 154 frontal images from 11 held-out subjects in the Karolinska Directed Emotional Faces dataset, the classifier achieved 94.16% accuracy across seven expression classes and produced the expected request for all 154 images under the predefined mapping. The median image-to-request latency was 6.88 ms on an Apple M4 chip.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.12365",
+  "arxiv_url": "https://arxiv.org/abs/2612.12365v1",
+  "authors": [
+    "Zhiyu Ren",
+    "Jianyu Zhang",
+    "Girish Krishnan"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-09",
+  "categories": [
+    "cs.RO"
+  ],
+  "fetched_at": "2026-12-09T18:46:10.386225+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.12365v1",
+  "published_at": "2026-12-08T02:55:36Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "multimodal",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-09"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.12365v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-09",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-09"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "面部表情",
+      "数据集/评测"
+    ]
+  },
+  "title": "Multimodal Visual Interaction for an Assistive Pan-Tilt Shower Control",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.12365"
+}
