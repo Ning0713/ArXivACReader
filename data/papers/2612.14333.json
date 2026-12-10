@@ -1,0 +1,56 @@
+{
+  "abstract": "Large language models represent emotions as linear directions that identify emotions in text and steer generation. Steering activations along these directions controls the emotional tone of model responses, but has been tested mainly in English. Emotion representations are shared across languages, yet whether this shared structure enables cross-lingual steering remains untested, particularly for low-resource languages. We investigate this question across five open-weight models, extracting vectors for 20 emotions from stories written natively in English, Spanish, Chinese, Hindi, Bangla and Swahili. Emotion steering transfers across all tested language pairs without changing the output language: non-native vectors achieve 61-131% of the native steering effect, with English vectors matching or outperforming native vectors on Bangla, Hindi and Swahili text. This transfer accompanies a shared emotion geometry that tracks steering behaviour beyond general semantic alignment. The low-resource languages Bangla and Swahili nevertheless exhibit weaker directional coherence, and Bangla text responds less to steering, a limitation that cross-lingual transfer alone does not overcome. Fine-tuning a model on Bangla emotional stories strengthens both coherence and steering, whereas matched fine-tuning without emotional content does not. At the steering strengths used, emotion vectors preserve knowledge, answer quality and sycophancy, cost little beyond a random push of the same size, and keep refusal intact when combined with a small refusal component. Emotion steering thus transfers across languages, and its strength depends on how well each language is represented.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.14333",
+  "arxiv_url": "https://arxiv.org/abs/2612.14333v1",
+  "authors": [
+    "Md Mubtasim Ahasan",
+    "Akm Moshiur Rahman Mazumder",
+    "Sami Rashid",
+    "Syed Mohaiminul Hoque",
+    "A K M Mahbubur Rahman",
+    "Amin Ahsan Ali"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-10",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-10T20:43:17.287019+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.14333v1",
+  "published_at": "2026-12-09T04:53:51Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotions",
+      "emotional",
+      "large language models",
+      "generation"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 24.0
+  },
+  "seen_dates": [
+    "2026-12-10"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.14333v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-10",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-10"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "情感生成"
+    ]
+  },
+  "title": "Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.14333"
+}

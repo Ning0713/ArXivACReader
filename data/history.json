@@ -4100,8 +4100,41 @@
         "情绪识别"
       ],
       "title": "Characterizing the Geometric and Temporal Organization of Emotion in Neural Representation Spaces"
+    },
+    "2612.13820": {
+      "dates": [
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10",
+      "tags": [
+        "情感大模型",
+        "生理信号",
+        "数据集/评测"
+      ],
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?"
+    },
+    "2612.14333": {
+      "dates": [
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10",
+      "tags": [
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects"
+    },
+    "2612.14688": {
+      "dates": [
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition"
     }
   },
-  "total": 357,
-  "updated_at": "2026-12-09T18:46:13.317309+00:00"
+  "total": 360,
+  "updated_at": "2026-12-10T20:43:20.431110+00:00"
 }

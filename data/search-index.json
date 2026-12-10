@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-12-09T18:46:13.317309+00:00",
+  "generated_at": "2026-12-10T20:43:20.431110+00:00",
   "items": [
+    {
+      "abstract": "Cross-Domain Visual Emotion Recognition (CDVER) is a critical yet challenging task. Existing CDVER methods typically rely on abundant labeled source-domain data or access to target-domain data for model training, limiting their applicability in new real-world scenarios. To address this limitation, we introduce Low-Shot Single-Source Domain Generalization for Visual Emotion Recognition (LSSDG-VER) task, where only a few labeled samples per class from a single source domain are available, and the model is required to generalize to multiple stylistically heterogeneous target domains without access to target-domain data. To improve the generalization performance under this setting, we propose MAARE, a Multi-Aspect Affective Representation Enhancement method for LSSDG-VER.The proposed method consists of an Affective Multi-Aspect Discriminative Representation Encoder (AMDRE) and an Emotion Semantic Synthesizer (ESS). AMDRE first initializes semantic queries using fixed semantic anchors derived from CLIP, and uses them to guide the extraction of emotion-related visual cues from six predefined aspects: human actions, objects, scenes, facial expressions, brightness, and color. This design alleviates the excessive compression of certain local affective cues in global visual representations. ESS employs a mixture-of-experts (MoE) mechanism to adaptively weight all aspect experts according to the input image and models dependencies between global visual semantics and aspect-specific affective semantics to enhance emotion-discriminative representations. Experiments across multiple target domains demonstrate that the proposed method effectively improves overall generalization under the low-shot single-source setting and achieves state-of-the-art results on SER30K and Abstract, two target domains exhibiting substantial style gaps relative to the source domain.",
+      "abstract_zh": "",
+      "authors": [
+        "Tingxun Liu",
+        "Wei Song",
+        "Yanling Du"
+      ],
+      "date": "2026-12-10",
+      "id": "2612.14688",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-10/#paper-2612-14688"
+    },
+    {
+      "abstract": "Large language models represent emotions as linear directions that identify emotions in text and steer generation. Steering activations along these directions controls the emotional tone of model responses, but has been tested mainly in English. Emotion representations are shared across languages, yet whether this shared structure enables cross-lingual steering remains untested, particularly for low-resource languages. We investigate this question across five open-weight models, extracting vectors for 20 emotions from stories written natively in English, Spanish, Chinese, Hindi, Bangla and Swahili. Emotion steering transfers across all tested language pairs without changing the output language: non-native vectors achieve 61-131% of the native steering effect, with English vectors matching or outperforming native vectors on Bangla, Hindi and Swahili text. This transfer accompanies a shared emotion geometry that tracks steering behaviour beyond general semantic alignment. The low-resource languages Bangla and Swahili nevertheless exhibit weaker directional coherence, and Bangla text responds less to steering, a limitation that cross-lingual transfer alone does not overcome. Fine-tuning a model on Bangla emotional stories strengthens both coherence and steering, whereas matched fine-tuning without emotional content does not. At the steering strengths used, emotion vectors preserve knowledge, answer quality and sycophancy, cost little beyond a random push of the same size, and keep refusal intact when combined with a small refusal component. Emotion steering thus transfers across languages, and its strength depends on how well each language is represented.",
+      "abstract_zh": "",
+      "authors": [
+        "Md Mubtasim Ahasan",
+        "Akm Moshiur Rahman Mazumder",
+        "Sami Rashid",
+        "Syed Mohaiminul Hoque",
+        "A K M Mahbubur Rahman",
+        "Amin Ahsan Ali"
+      ],
+      "date": "2026-12-10",
+      "id": "2612.14333",
+      "tags": [
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects",
+      "title_zh": "",
+      "url": "/daily/2026-12-10/#paper-2612-14333"
+    },
+    {
+      "abstract": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors ($r \\leq 0.17$), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.",
+      "abstract_zh": "",
+      "authors": [
+        "Yifei Li",
+        "Juncheng Yan",
+        "Naichuan Zheng",
+        "Jack Tang",
+        "Peiyu Wang",
+        "Mingyu Zhang",
+        "Yiru Zhang",
+        "Wenrui Liang",
+        "Sicheng Dai",
+        "Yuntao Wang",
+        "Yuanchun Shi"
+      ],
+      "date": "2026-12-10",
+      "id": "2612.13820",
+      "tags": [
+        "情感大模型",
+        "生理信号",
+        "数据集/评测"
+      ],
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "title_zh": "",
+      "url": "/daily/2026-12-10/#paper-2612-13820"
+    },
     {
       "abstract": "Emotion is encoded in the internal representations of language models, yet how it is organized and what shapes its structure remain poorly understood. We investigate whether different views of emotion give rise to distinct representational geometries and how these structures evolve through conversation. We train BERT, DistilBERT, MiniLM, and RoBERTa under three complementary objectives: discrete categories (State), continuous affective dimensions (Continuous), and conversational context (Dynamic), evaluating them across five datasets against pretrained and non-affective baselines. We find that emotional information is broadly accessible through linear decoding, with tuned nonlinear probes yielding only a marginal average gain of 0.006 macro-F1. However, accessibility does not imply uniform geometry. Training compresses pretrained representations (intrinsic dimensionality 18.6) to varying degrees: State (6.4), Dynamic (8.1), and Continuous (11.2), with Continuous consistently retaining higher dimensionality than State. Non-affective dialogue-act supervision produces comparable compactness, suggesting that compression is not emotion-specific, while emotional content remains distinguishable (0.345 versus 0.220 macro-F1 at similar dimensionality). Finally, conversational representations exhibit reproducible temporal drift, but this organization is more closely associated with dialogue position than emotional change. Together, these findings show how representation objectives shape the geometry of learned representations while distinguishing general structural properties from the emotional information they encode.",
       "abstract_zh": "",
