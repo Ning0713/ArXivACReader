@@ -1,0 +1,47 @@
+{
+  "abstract": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ``Inaction'', we introduce a cost-sensitive learning approach via a dynamically weighted Cross-Entropy loss function. Furthermore, we concatenate post titles with body texts to maximize contextual signals within our sequence windows. Our proposed methodology achieved highly competitive results, securing a 3rd place overall finish on the English track with a Regret Macro F1 of 0.8335, alongside a 7th place overall finish on the Tulu track (Regret Macro F1: 0.5591). Finally, we provide a token-level error analysis to highlight the linguistic boundaries where the model struggles to differentiate between high-arousal negative emotion and actual regret. Code is available on \\href{ https://github.com/Ajwad07/mReddit2026_Axiom }{GitHub}.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.17253",
+  "arxiv_url": "https://arxiv.org/abs/2612.17253v1",
+  "authors": [
+    "Md. Ajwad Hossain"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-11",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-11T21:51:02.376825+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.17253v1",
+  "published_at": "2026-12-10T18:30:52Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "classification",
+      "detection",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-11"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.17253v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-11",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-11"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": []
+  },
+  "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.17253"
+}

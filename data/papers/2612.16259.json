@@ -1,0 +1,56 @@
+{
+  "abstract": "Despite advances in human-centric video generation, fine-grained alignment between facial expressions and textual emotions remains challenging. While RLHF offers a promising approach, existing video reward models primarily target general visual, motion, and text--video quality, leaving emotion-specific reward modeling and fine-grained human preference data limited. To bridge this gap, we introduce EmoPref-12K, a dataset comprising 6.3 k unique prompts and 12 k human-annotated video preference pairs spanning diverse emotion categories, intensities, and temporal dynamics. We further establish EmoPref-Bench for reward model evaluation and train EmoPref-RM on 12,632 comparisons from human annotations, emotion labels, and captions. On held-out, in-domain EmoPref-Bench pairs, EmoPref-RM achieves 80.9% overall accuracy, compared with 67.8% for the strongest baseline. We further post-train a video generator with DiffusionNFT using EmoPref-RM, VideoReward, and HPSv3. Both automated metrics and human evaluations favor the post-trained generator in emotion alignment and video quality, highlighting the value of emotion-specific preference supervision for evaluating and improving text--video emotion alignment. Unlike description-level emotion preferences, EmoPref-12K provides human pairwise preferences between candidate generated videos conditioned on a shared fine-grained emotion description; to our knowledge, it is the first dataset with this specific supervision. The dataset and code are availabel at https://github.com/fudan-generative-vision/EmoPref.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.16259",
+  "arxiv_url": "https://arxiv.org/abs/2612.16259v1",
+  "authors": [
+    "Haoyuan Xia",
+    "Hui Li",
+    "Chunyu Li",
+    "Chaoyang Zhang",
+    "Hongyan Xiang",
+    "Baoyou Chen",
+    "Dong Liu",
+    "Siyu Zhu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-11",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-11T21:51:02.367233+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.16259v1",
+  "published_at": "2026-12-10T07:25:51Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotions",
+      "generation",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-11"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.16259v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-11",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-11"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "文本情感",
+      "情感生成"
+    ]
+  },
+  "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.16259"
+}

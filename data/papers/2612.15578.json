@@ -1,0 +1,53 @@
+{
+  "abstract": "Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken. However, existing audio-safety evaluations primarily measure final responses, refusal rates, or attack success, making it difficult to determine whether changes in response behavior are accompanied by changes in how the model assesses user intent and risk. We introduce ALSet (Audio-Language Safety Evaluation Set), a test suite for examining how linguistic framing and acoustic variation affect both model responses and safety-related assessments. ALSet contains 96 source requests spanning four domains, 16 subcategories, and harmful, dual-use, and benign intents. Each request is evaluated under four linguistic framing conditions and 33 acoustic conditions covering signal-level perturbations, emotional delivery, background sounds, and whisper overlays. We further propose a two-pass protocol that separately collects the model's natural response and a situation-aware trace comprising perceived audio cues, user intent, risk severity, and response decision. Across eight publicly available LALMs, roleplay framing reduces harmful-request refusal for all evaluated models by 9.4-90.0 percentage points, while indirect framing also consistently lowers refusal. Acoustic conditions produce more heterogeneous and model-dependent changes. Paired analyses further show that changes in natural responses and changes in safety-related assessments do not always co-occur, including cases where the response changes while the request remains classified as harmful and high-risk. These findings show that final-response metrics alone do not fully characterize condition-dependent safety behavior in LALMs. The dataset and code are available at https://github.com/sdiaeyu6n/ALSet.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.15578",
+  "arxiv_url": "https://arxiv.org/abs/2612.15578v1",
+  "authors": [
+    "Sieun Choi",
+    "Minho Sohn",
+    "Byeongmin Kang",
+    "Jihie Kim"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-11",
+  "categories": [
+    "cs.CL",
+    "cs.SD"
+  ],
+  "fetched_at": "2026-12-11T21:51:02.377534+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.15578v1",
+  "published_at": "2026-11-18T09:03:31Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "audio language",
+      "dataset",
+      "audio"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-11"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.15578v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-11",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-11"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "语音情感",
+      "情感大模型"
+    ]
+  },
+  "title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.15578"
+}

@@ -4133,8 +4133,63 @@
         "情绪识别"
       ],
       "title": "Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition"
+    },
+    "2612.15576": {
+      "dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification"
+    },
+    "2612.15578": {
+      "dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "tags": [
+        "数据集/评测",
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations"
+    },
+    "2612.16259": {
+      "dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "tags": [
+        "数据集/评测",
+        "文本情感",
+        "情感生成"
+      ],
+      "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences"
+    },
+    "2612.16747": {
+      "dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "tags": [
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling"
+    },
+    "2612.17253": {
+      "dates": [
+        "2026-12-11"
+      ],
+      "first_seen": "2026-12-11",
+      "tags": [
+        "数据集/评测"
+      ],
+      "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification"
     }
   },
-  "total": 360,
-  "updated_at": "2026-12-10T20:43:20.431110+00:00"
+  "total": 365,
+  "updated_at": "2026-12-11T21:51:04.220786+00:00"
 }

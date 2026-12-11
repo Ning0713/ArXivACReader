@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-10T20:43:20.431110+00:00",
+  "generated_at": "2026-12-11T21:51:04.220786+00:00",
   "items": [
+    {
+      "abstract": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ``Inaction'', we introduce a cost-sensitive learning approach via a dynamically weighted Cross-Entropy loss function. Furthermore, we concatenate post titles with body texts to maximize contextual signals within our sequence windows. Our proposed methodology achieved highly competitive results, securing a 3rd place overall finish on the English track with a Regret Macro F1 of 0.8335, alongside a 7th place overall finish on the Tulu track (Regret Macro F1: 0.5591). Finally, we provide a token-level error analysis to highlight the linguistic boundaries where the model struggles to differentiate between high-arousal negative emotion and actual regret. Code is available on \\href{ https://github.com/Ajwad07/mReddit2026_Axiom }{GitHub}.",
+      "abstract_zh": "",
+      "authors": [
+        "Md. Ajwad Hossain"
+      ],
+      "date": "2026-12-11",
+      "id": "2612.17253",
+      "tags": [
+        "数据集/评测"
+      ],
+      "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+      "title_zh": "",
+      "url": "/daily/2026-12-11/#paper-2612-17253"
+    },
+    {
+      "abstract": "Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations and dynamic reality undermines the credibility of downstream aggregate simulations such as opinion diffusion and information cascades. We propose a reflective digital twin framework that treats the user profile as an editable natural-language structure and updates it through a reflective optimization loop driven by large language models (LLMs). At each prediction step, the framework compares predicted behavior with observed behavior, analyzes discrepancies, and generates targeted profile edits, enabling continuous data-driven evolution of the digital twin. We construct SocialTwin, a six-month longitudinal corpus from 256 real social media users containing 520,807 collected posts, and evaluate the framework on 25,600 chronologically selected repost records. Experiments show that the proposed framework outperforms four representative external baselines on all nine metrics and achieves statistically significant improvements over all four mechanism ablations: all 36 paired comparisons yield positive effect sizes, with 30/36 Bonferroni significant and 36/36 BH FDR significant under Wilcoxon signed-rank tests. The framework generalizes across seven LLMs from three model families (7B--300B) with consistent performance ordering in 21/21 model-metric combinations. Human evaluation validates LLM metric reliability (Pearson $r = 0.623$--$0.787$, $p < 0.001$). These results demonstrate that adaptive digital twins provide more reliable individual building blocks for computational social systems.",
+      "abstract_zh": "",
+      "authors": [
+        "Wenyao Sun",
+        "Kai Qiao",
+        "Zhengyan Wang",
+        "Yongmao Zhang",
+        "Dekui Ma",
+        "Jian Chen",
+        "Bin Yan"
+      ],
+      "date": "2026-12-11",
+      "id": "2612.16747",
+      "tags": [
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+      "title_zh": "",
+      "url": "/daily/2026-12-11/#paper-2612-16747"
+    },
+    {
+      "abstract": "Despite advances in human-centric video generation, fine-grained alignment between facial expressions and textual emotions remains challenging. While RLHF offers a promising approach, existing video reward models primarily target general visual, motion, and text--video quality, leaving emotion-specific reward modeling and fine-grained human preference data limited. To bridge this gap, we introduce EmoPref-12K, a dataset comprising 6.3 k unique prompts and 12 k human-annotated video preference pairs spanning diverse emotion categories, intensities, and temporal dynamics. We further establish EmoPref-Bench for reward model evaluation and train EmoPref-RM on 12,632 comparisons from human annotations, emotion labels, and captions. On held-out, in-domain EmoPref-Bench pairs, EmoPref-RM achieves 80.9% overall accuracy, compared with 67.8% for the strongest baseline. We further post-train a video generator with DiffusionNFT using EmoPref-RM, VideoReward, and HPSv3. Both automated metrics and human evaluations favor the post-trained generator in emotion alignment and video quality, highlighting the value of emotion-specific preference supervision for evaluating and improving text--video emotion alignment. Unlike description-level emotion preferences, EmoPref-12K provides human pairwise preferences between candidate generated videos conditioned on a shared fine-grained emotion description; to our knowledge, it is the first dataset with this specific supervision. The dataset and code are availabel at https://github.com/fudan-generative-vision/EmoPref.",
+      "abstract_zh": "",
+      "authors": [
+        "Haoyuan Xia",
+        "Hui Li",
+        "Chunyu Li",
+        "Chaoyang Zhang",
+        "Hongyan Xiang",
+        "Baoyou Chen",
+        "Dong Liu",
+        "Siyu Zhu"
+      ],
+      "date": "2026-12-11",
+      "id": "2612.16259",
+      "tags": [
+        "数据集/评测",
+        "文本情感",
+        "情感生成"
+      ],
+      "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
+      "title_zh": "",
+      "url": "/daily/2026-12-11/#paper-2612-16259"
+    },
+    {
+      "abstract": "Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken. However, existing audio-safety evaluations primarily measure final responses, refusal rates, or attack success, making it difficult to determine whether changes in response behavior are accompanied by changes in how the model assesses user intent and risk. We introduce ALSet (Audio-Language Safety Evaluation Set), a test suite for examining how linguistic framing and acoustic variation affect both model responses and safety-related assessments. ALSet contains 96 source requests spanning four domains, 16 subcategories, and harmful, dual-use, and benign intents. Each request is evaluated under four linguistic framing conditions and 33 acoustic conditions covering signal-level perturbations, emotional delivery, background sounds, and whisper overlays. We further propose a two-pass protocol that separately collects the model's natural response and a situation-aware trace comprising perceived audio cues, user intent, risk severity, and response decision. Across eight publicly available LALMs, roleplay framing reduces harmful-request refusal for all evaluated models by 9.4-90.0 percentage points, while indirect framing also consistently lowers refusal. Acoustic conditions produce more heterogeneous and model-dependent changes. Paired analyses further show that changes in natural responses and changes in safety-related assessments do not always co-occur, including cases where the response changes while the request remains classified as harmful and high-risk. These findings show that final-response metrics alone do not fully characterize condition-dependent safety behavior in LALMs. The dataset and code are available at https://github.com/sdiaeyu6n/ALSet.",
+      "abstract_zh": "",
+      "authors": [
+        "Sieun Choi",
+        "Minho Sohn",
+        "Byeongmin Kang",
+        "Jihie Kim"
+      ],
+      "date": "2026-12-11",
+      "id": "2612.15578",
+      "tags": [
+        "数据集/评测",
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+      "title_zh": "",
+      "url": "/daily/2026-12-11/#paper-2612-15578"
+    },
+    {
+      "abstract": "Algerian Darija is a low-resource language for NLP: it has no standardized orthography and is written with a constant mix of Arabic script, French, and arabizi (Latin-script Arabic with digits standing in for letters), often within a single message. We implement a Transformer encoder entirely from scratch in PyTorch and train it, without any pretraining, for binary sentiment classification of Algerian social-media comments, then place it between two controlled reference points evaluated on the identical split: a TF-IDF linear SVM and a fine-tuned DziriBERT. Before training, we audit candidate corpora quantitatively and reject two commonly used \"Algerian dialect\" datasets, one of which contains no Latin-script text at all. On the retained corpus (11,658 comments), the 4.65M-parameter from-scratch model reaches 79.4% test accuracy (macro-F1 0.794). This is well above the neural baselines published with the corpus, but below a character n-gram TF-IDF SVM trained on the same split (84.5%) and below DziriBERT (87.4%, 124M parameters); all pairwise differences are statistically significant. With roughly 9,000 labelled examples, self-attention trained from scratch therefore does not match sparse lexical features, and pretraining is what moves beyond them. Finally, a manual re-annotation of a stratified sample of test errors indicates that about a quarter of all apparent errors, and a majority of the errors shared by both neural models, are corpus labelling mistakes rather than model mistakes.",
+      "abstract_zh": "",
+      "authors": [
+        "Lotfi Djebbar"
+      ],
+      "date": "2026-12-11",
+      "id": "2612.15576",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification",
+      "title_zh": "",
+      "url": "/daily/2026-12-11/#paper-2612-15576"
+    },
     {
       "abstract": "Cross-Domain Visual Emotion Recognition (CDVER) is a critical yet challenging task. Existing CDVER methods typically rely on abundant labeled source-domain data or access to target-domain data for model training, limiting their applicability in new real-world scenarios. To address this limitation, we introduce Low-Shot Single-Source Domain Generalization for Visual Emotion Recognition (LSSDG-VER) task, where only a few labeled samples per class from a single source domain are available, and the model is required to generalize to multiple stylistically heterogeneous target domains without access to target-domain data. To improve the generalization performance under this setting, we propose MAARE, a Multi-Aspect Affective Representation Enhancement method for LSSDG-VER.The proposed method consists of an Affective Multi-Aspect Discriminative Representation Encoder (AMDRE) and an Emotion Semantic Synthesizer (ESS). AMDRE first initializes semantic queries using fixed semantic anchors derived from CLIP, and uses them to guide the extraction of emotion-related visual cues from six predefined aspects: human actions, objects, scenes, facial expressions, brightness, and color. This design alleviates the excessive compression of certain local affective cues in global visual representations. ESS employs a mixture-of-experts (MoE) mechanism to adaptively weight all aspect experts according to the input image and models dependencies between global visual semantics and aspect-specific affective semantics to enhance emotion-discriminative representations. Experiments across multiple target domains demonstrate that the proposed method effectively improves overall generalization under the low-shot single-source setting and achieves state-of-the-art results on SER30K and Abstract, two target domains exhibiting substantial style gaps relative to the source domain.",
       "abstract_zh": "",

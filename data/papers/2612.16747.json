@@ -1,0 +1,55 @@
+{
+  "abstract": "Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations and dynamic reality undermines the credibility of downstream aggregate simulations such as opinion diffusion and information cascades. We propose a reflective digital twin framework that treats the user profile as an editable natural-language structure and updates it through a reflective optimization loop driven by large language models (LLMs). At each prediction step, the framework compares predicted behavior with observed behavior, analyzes discrepancies, and generates targeted profile edits, enabling continuous data-driven evolution of the digital twin. We construct SocialTwin, a six-month longitudinal corpus from 256 real social media users containing 520,807 collected posts, and evaluate the framework on 25,600 chronologically selected repost records. Experiments show that the proposed framework outperforms four representative external baselines on all nine metrics and achieves statistically significant improvements over all four mechanism ablations: all 36 paired comparisons yield positive effect sizes, with 30/36 Bonferroni significant and 36/36 BH FDR significant under Wilcoxon signed-rank tests. The framework generalizes across seven LLMs from three model families (7B--300B) with consistent performance ordering in 21/21 model-metric combinations. Human evaluation validates LLM metric reliability (Pearson $r = 0.623$--$0.787$, $p < 0.001$). These results demonstrate that adaptive digital twins provide more reliable individual building blocks for computational social systems.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.16747",
+  "arxiv_url": "https://arxiv.org/abs/2612.16747v1",
+  "authors": [
+    "Wenyao Sun",
+    "Kai Qiao",
+    "Zhengyan Wang",
+    "Yongmao Zhang",
+    "Dekui Ma",
+    "Jian Chen",
+    "Bin Yan"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-11",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-11T21:51:02.375140+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.16747v1",
+  "published_at": "2026-12-10T13:22:59Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotions",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "prediction"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-11"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.16747v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-11",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-11"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.16747"
+}
