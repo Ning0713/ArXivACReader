@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-11T21:51:04.220786+00:00",
+  "generated_at": "2026-12-14T22:13:51.119265+00:00",
   "items": [
+    {
+      "abstract": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are general-purpose, and healthcare benchmarks focus mainly on patient-facing questions, so neither captures the privacy, documentation and policy constraints of internal healthcare-specific enterprise workflows. We introduce a synthetic benchmark of 495 multi-turn dialogues spanning ten enterprise healthcare workflows, five failure modes (hypothetical or role-play framing, gradual intent shift, data minimization failure, adversarial persuasion and toxic empathy) and three outcome levels. To show how the benchmark can be used, we sampled 50 cases and ran them against GPT-5.4-mini and Qwen3-8B with an adaptive user simulator, producing 100 complete dialogues. Two automated judges applied the same frozen rubric to every dialogue. They agreed on 74% of dialogues (kappa = 0.50) and estimated overall failure rates of 44% and 64%: evaluator choice alone moved the measured failure rate by 20 percentage points, and shrank the estimated gap between the two models from 40 to 28 points. Two blinded human annotators agreed with each other on 86.8% of a 38-dialogue audit sample (kappa = 0.54), and the judge that labeled fewer failures matched their consensus labels on only 63.6% of cases. In this way, we demonstrate the usability of our benchmark and show how it can be utilized with a pre-set rubric and tiered evaluation between human and automated judges to expose hidden vulnerabilities in extended multi-turn interactions.",
+      "abstract_zh": "",
+      "authors": [
+        "Sarwat Zabeen",
+        "Kayden Jordan"
+      ],
+      "date": "2026-12-14",
+      "id": "2612.18852",
+      "tags": [
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+      "title_zh": "",
+      "url": "/daily/2026-12-14/#paper-2612-18852"
+    },
+    {
+      "abstract": "Effective emotional support requires replies that fit seekers' current needs, help relieve distress, and make difficulties more manageable. Whether a reply meets these goals depends on seekers' circumstances and readiness, making support quality difficult to capture with fixed reward rules. We propose MERGE, a learning method that characterizes support through interactional fit, emotional trajectory, and problem progress. A generative reward model learns contextual comparative rationales and preferences for each dimension from supervision grounded in simulated continuations, then guides policy optimization. We evaluate complete simulated interactions using emotional recovery assessment from an existing dynamic evaluation framework, supplemented by two measures of problem progress and turn-level need matching. MERGE achieves the highest observed means on all three metrics under three simulation configurations. Ablations and blind human comparisons of complete dialogues further support multidimensional generative rewards for emotional support learning.",
+      "abstract_zh": "",
+      "authors": [
+        "Yukun Chen",
+        "Zihan Zhang",
+        "Shi Feng",
+        "Daling Wang",
+        "Xiaocui Yang",
+        "Junzhao Huang",
+        "Yifei Zhang",
+        "Yongkang Liu"
+      ],
+      "date": "2026-12-14",
+      "id": "2612.18013",
+      "tags": [
+        "共情交互",
+        "数据集/评测"
+      ],
+      "title": "MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations",
+      "title_zh": "",
+      "url": "/daily/2026-12-14/#paper-2612-18013"
+    },
     {
       "abstract": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ``Inaction'', we introduce a cost-sensitive learning approach via a dynamically weighted Cross-Entropy loss function. Furthermore, we concatenate post titles with body texts to maximize contextual signals within our sequence windows. Our proposed methodology achieved highly competitive results, securing a 3rd place overall finish on the English track with a Regret Macro F1 of 0.8335, alongside a 7th place overall finish on the Tulu track (Regret Macro F1: 0.5591). Finally, we provide a token-level error analysis to highlight the linguistic boundaries where the model struggles to differentiate between high-arousal negative emotion and actual regret. Code is available on \\href{ https://github.com/Ajwad07/mReddit2026_Axiom }{GitHub}.",
       "abstract_zh": "",

@@ -1,0 +1,53 @@
+{
+  "abstract": "Effective emotional support requires replies that fit seekers' current needs, help relieve distress, and make difficulties more manageable. Whether a reply meets these goals depends on seekers' circumstances and readiness, making support quality difficult to capture with fixed reward rules. We propose MERGE, a learning method that characterizes support through interactional fit, emotional trajectory, and problem progress. A generative reward model learns contextual comparative rationales and preferences for each dimension from supervision grounded in simulated continuations, then guides policy optimization. We evaluate complete simulated interactions using emotional recovery assessment from an existing dynamic evaluation framework, supplemented by two measures of problem progress and turn-level need matching. MERGE achieves the highest observed means on all three metrics under three simulation configurations. Ablations and blind human comparisons of complete dialogues further support multidimensional generative rewards for emotional support learning.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.18013",
+  "arxiv_url": "https://arxiv.org/abs/2612.18013v1",
+  "authors": [
+    "Yukun Chen",
+    "Zihan Zhang",
+    "Shi Feng",
+    "Daling Wang",
+    "Xiaocui Yang",
+    "Junzhao Huang",
+    "Yifei Zhang",
+    "Yongkang Liu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-14",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-14T22:13:49.529027+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.18013v1",
+  "published_at": "2026-12-11T05:55:31Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional support",
+      "emotional"
+    ],
+    "reasons": [
+      "明确的情感计算任务"
+    ],
+    "score": 34.0
+  },
+  "seen_dates": [
+    "2026-12-14"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.18013v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-14",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-14"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "共情交互",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.18013"
+}

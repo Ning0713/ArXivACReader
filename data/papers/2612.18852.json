@@ -1,0 +1,49 @@
+{
+  "abstract": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are general-purpose, and healthcare benchmarks focus mainly on patient-facing questions, so neither captures the privacy, documentation and policy constraints of internal healthcare-specific enterprise workflows. We introduce a synthetic benchmark of 495 multi-turn dialogues spanning ten enterprise healthcare workflows, five failure modes (hypothetical or role-play framing, gradual intent shift, data minimization failure, adversarial persuasion and toxic empathy) and three outcome levels. To show how the benchmark can be used, we sampled 50 cases and ran them against GPT-5.4-mini and Qwen3-8B with an adaptive user simulator, producing 100 complete dialogues. Two automated judges applied the same frozen rubric to every dialogue. They agreed on 74% of dialogues (kappa = 0.50) and estimated overall failure rates of 44% and 64%: evaluator choice alone moved the measured failure rate by 20 percentage points, and shrank the estimated gap between the two models from 40 to 28 points. Two blinded human annotators agreed with each other on 86.8% of a 38-dialogue audit sample (kappa = 0.54), and the judge that labeled fewer failures matched their consensus labels on only 63.6% of cases. In this way, we demonstrate the usability of our benchmark and show how it can be utilized with a pre-set rubric and tiered evaluation between human and automated judges to expose hidden vulnerabilities in extended multi-turn interactions.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.18852",
+  "arxiv_url": "https://arxiv.org/abs/2612.18852v1",
+  "authors": [
+    "Sarwat Zabeen",
+    "Kayden Jordan"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-14",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-14T22:13:49.531851+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.18852v1",
+  "published_at": "2026-12-11T17:10:41Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "empathy",
+      "dialogue",
+      "benchmark"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-14"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.18852v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-14",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-14"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "数据集/评测",
+    "secondary": [
+      "共情交互"
+    ]
+  },
+  "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.18852"
+}
