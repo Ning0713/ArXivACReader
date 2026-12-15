@@ -1,0 +1,58 @@
+{
+  "abstract": "Many affective-computing benchmarks provide fixed text, acoustic, and visual feature vectors produced upstream, then compare downstream readers of those released coordinates. This changes the question in experiments with large multimodal models (LMMs): without the native perception stack, is a pretrained token backbone doing multimodal understanding, or is it reading a non-native dense evidence code? We formulate this regime as an external dense evidence interface problem and use coordinate-native feature-space readers to mark supervised reading without token translation. On IEMOCAP and CMU-MOSEI, we use direct feature-to-token projection as a baseline and test how performance varies with token-statistic compatibility, evidence-slot bandwidth, missing-evidence semantics, reader routing, and dataset evidence structure. We instantiate this view with TEAL (Tokenized Evidence Alignment), a family of typed evidence-token interfaces with native-statistic calibration, learned missing tokens, slot expansion, semantic heads, and optional low-rank adaptation (LoRA) of the reader. Boundary controls show that no-backbone and random-init readers can match or exceed pretrained-frozen readers, so pretraining alone is not a stable source of performance in this short fixed-feature protocol. IEMOCAP shows an interface-sensitive gap reduction: widened evidence slots and reader adaptation reduce the token-translation gap. CMU-MOSEI gives the boundary case: gains are weaker and less monotonic, consistent with released features that are more text concentrated. These results position fixed-feature affective recognition as a diagnostic testbed for reading non-native dense evidence with token backbones.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.20841",
+  "arxiv_url": "https://arxiv.org/abs/2612.20841v1",
+  "authors": [
+    "Yidan Huang",
+    "Fei Wang",
+    "Yuwen Bu",
+    "Ge Yang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.818077+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.20841v1",
+  "published_at": "2026-12-13T14:56:58Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective computing",
+      "IEMOCAP",
+      "CMU MOSEI",
+      "affective",
+      "multimodal",
+      "recognition",
+      "dataset"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 83.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.20841v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "语音情感",
+      "数据集/评测"
+    ]
+  },
+  "title": "Can Token Backbones Read Fixed Affective Features?",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.20841"
+}

@@ -1,0 +1,49 @@
+{
+  "abstract": "Mind attribution--ascribing capacities such as consciousness, emotion, and agency to an entity--shapes human moral judgment. As LLMs increasingly mediate consequential decisions, their \"folk psychology\" of mind matters if, as in humans, it informs their moral judgments. Across four experiments with 34 instruction-tuned LLMs, we investigate the structure of mind attribution, its representational basis, and its causal relationship to moral-status judgment. In Experiment 1, adapting Gray, Gray, and Wegner's (2007) mind-perception survey, we show that LLMs inherit the relational map of human mind perception, with a bias toward Agency over Experience. In Experiment 2, representational similarity analysis of hidden states elicited by the non-evaluative prompt \"Think about {entity}\" shows that this map is spontaneously evoked when an entity appears in a prompt. In Experiment 3, using Gray et al.'s moral judgment survey, we find that the degree of mind a model attributes to an entity predicts its moral judgments, with Gray's human dissociation appearing as a directional tendency. Experiment 4 establishes a causal link by ablating the subspace encoding mind perception and measuring disruption to mind and moral judgments of novel entities relative to unrelated judgments. At each model's best-fitting subspace, 10 of 34 models show high mind selectivity (mind judgments disrupted more than control judgments in at least 6 of 8 comparisons), and across models, the mind selectivity of the intervention predicts its disruption of moral judgment (r = 0.40 among the most mind-selective models; r = 0.51 for a single subspace fit on an expanded set of 120 entities). Taken together, LLMs inherit the relational geometry of human mind perception, deploy it spontaneously when thinking about an entity, and use it when deciding who deserves protection or blame.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.19509",
+  "arxiv_url": "https://arxiv.org/abs/2612.19509v1",
+  "authors": [
+    "Rachel C. Metzgar",
+    "Geoff Keeling",
+    "Winnie Street"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.815507+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.19509v1",
+  "published_at": "2026-12-12T00:18:08Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "large language models",
+      "LLMs"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.19509v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "鲁棒性/偏差"
+    ]
+  },
+  "title": "Mind and Moral Status Attribution in Large Language Models",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.19509"
+}

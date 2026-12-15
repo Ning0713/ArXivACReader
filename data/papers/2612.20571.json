@@ -1,0 +1,51 @@
+{
+  "abstract": "Dynamic facial expression recognition (DFER) in the wild faces two problems. Most models learn class representations from labels alone and ignore how facial muscles produce expressions. In addition, minority classes such as Disgust and Fear are rare in training data and are often missed. In this paper, we propose AU-MambaFER, a DFER framework that anchors emotion prototypes in the Action Units (AUs) of the Facial Action Coding System (FACS) and models temporal dynamics with Mamba state space models. Specifically, we build class prototypes from a FACS AU knowledge matrix. A geometry-preservation loss keeps the cosine similarity of these prototypes close to the AU Jaccard similarity of their classes. We then model the frame sequence with stacked Mamba blocks and sum the logits of a linear head and the AU anchor head. In a three-seed ablation on one DFEW fold, Mamba raises the Weighted Average Recall (WAR) in every seed but not the Unweighted Average Recall (UAR). Additionally, we reduce class imbalance at three levels: weighted sampling of the data, prototype diversity in the features, and per-class temperatures at the decision boundary. On DFEW, AU-MambaFER reaches a 5-fold mean UAR of 68.43%, the highest among the compared visual-only methods. On FERV39K, a variant with learnable anchors instead of the AU prior reaches 46.39%. On MAFW, the 5-fold mean UAR is 44.32%. On DFEW, Fear recall reaches 51.66%. The code is available at https://github.com/theophiluspandin/AU-MambaFER.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.20571",
+  "arxiv_url": "https://arxiv.org/abs/2612.20571v1",
+  "authors": [
+    "Theophilus Ezra Nugroho Pandin",
+    "Yi-Zeng Hsieh"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.797380+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.20571v1",
+  "published_at": "2026-12-13T09:18:00Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "facial expression recognition",
+      "MAFW",
+      "DFEW",
+      "SEED",
+      "emotion",
+      "recognition"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 97.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.20571v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "面部表情",
+    "secondary": []
+  },
+  "title": "AU-MambaFER: Anatomically Grounded Prototypes with Mamba Temporal Modeling for Imbalanced Dynamic Facial Expression Recognition",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.20571"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": "Despite the remarkable progress in arbitrary image style transfer (AST), transferring high-level style attributes, such as compositional layout, decorative motifs, and overall mood and atmosphere, in artistic settings remains challenging. Inspired by the human painting process, we introduce AgenticST, a novel agentic framework targeting complex, professional-grade scenarios that recasts style transfer as a multi-stage, LLM-orchestrated workflow that analyzes, plans, executes, and critiques. Leveraging multi-modal large language models and dynamic multi-agent collaboration, AgenticST comprises: (1) a task-aware agent with extensible rule injection to accommodate user-specific constraints and a broader spectrum of stylistic objectives; (2) an orchestrator that tailors a Dynamic Multi-Agent Graph (DyMAG) to perform comprehensive case analysis, such as compositional analysis, ornament extraction, and semantic matching, constructing case-specific transfer plans; and (3) a closed-loop multi-agent mechanism for iterative execution and reflection. AgenticST achieves state-of-the-art performance on challenging cases, particularly in transferring high-level style attributes and enabling content-aware stylization.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.19124",
+  "arxiv_url": "https://arxiv.org/abs/2612.19124v1",
+  "authors": [
+    "Shiwen Wang",
+    "Xinzhe Wei",
+    "Yuxin Zhang",
+    "Xincan Wang",
+    "Fuzhang Wu",
+    "Tong-Yee Lee",
+    "Weiming Dong"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CV",
+    "cs.MA"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.789295+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.19124v1",
+  "published_at": "2026-12-05T03:48:29Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "mood",
+      "multi modal",
+      "large language models",
+      "LLM"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.19124v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "多模态情感"
+    ]
+  },
+  "title": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.19124"
+}

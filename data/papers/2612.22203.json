@@ -1,0 +1,55 @@
+{
+  "abstract": "Multimodal early depression detection (MEDD) from social media streams aims to identify depressed users as early as possible by chronologically observing their posted videos. Unlike static video-level depression detection, MEDD requires models to handle noisy longitudinal multimodal signals and dynamically decide whether to issue an alert or wait for further evidence. Existing methods usually rely on simple feature concatenation and timestep-wise supervised classification, leading to weak temporal user representations and myopic stopping decisions. In this paper, we propose STREAM, a Sentiment-enhanced Temporal Reinforcement learning framework for EArly Multimodal depression detection. STREAM first constructs a robust user-level representation via Emotion-Guided Cross-Attention, User-level Contrastive Learning, and a Causal and Early Bias Mask, which jointly enhance depression-related affective cues while reducing daily fluctuations. It then formulates MEDD as a sequential decision-making problem and employs Group Relative Policy Optimization to learn an explicit stopping policy that balances accuracy and earliness. Extensive experiments demonstrate that STREAM achieves the best accuracy-earliness trade-off among the compared methods. Attribution and psychiatrist analyses provide exploratory evidence that STREAM attends to meaningful early-stage depression behavioral cues.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.22203",
+  "arxiv_url": "https://arxiv.org/abs/2612.22203v1",
+  "authors": [
+    "Yixin Sun",
+    "Bichen Wang",
+    "Yufei Hou",
+    "Weixiang Zhao",
+    "Yu Zhang",
+    "Yanyan Zhao"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.814088+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.22203v1",
+  "published_at": "2026-12-14T13:10:32Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "affective",
+      "multimodal",
+      "classification",
+      "detection"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 21.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.22203v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "鲁棒性/偏差",
+    "secondary": [
+      "多模态情感",
+      "心理状态/福祉"
+    ]
+  },
+  "title": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.22203"
+}

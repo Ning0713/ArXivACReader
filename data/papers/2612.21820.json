@@ -1,0 +1,56 @@
+{
+  "abstract": "Large Audio Language Models (LALMs) are increasingly used for speech understanding, yet it remains unclear whether they meaningfully utilize subtle speech-conditioned emotional cues beyond coarse acted emotions. In this work, we investigate whether the evaluated LALMs exhibit measurable sensitivity to fine-grained emotional variation in speech through controlled perturbation experiments, fine-grained emotion elicitation tasks, and representation geometry analysis. Our results show that vocal delivery variations systematically influence both model behavior and hidden representations, indicating that the evaluated LALMs encode non-trivial speech-conditioned affective information. However, the evaluated models struggle under emotionally ambiguous settings, particularly for semantically related fine-grained emotions. Representation analysis further suggests that subtle emotional structure is partially preserved in their hidden states despite weak downstream utilization. Overall, our findings suggest that the evaluated LALMs do not completely ignore subtle speech emotion cues, but instead utilize them inconsistently under ambiguous affective conditions.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.21820",
+  "arxiv_url": "https://arxiv.org/abs/2612.21820v1",
+  "authors": [
+    "Jingxi Liang",
+    "Pengze Guo",
+    "Zhiwen Xie",
+    "Qifeng Wang",
+    "Yujia Huo",
+    "Derek F. Wong"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.819589+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.21820v1",
+  "published_at": "2026-12-14T09:18:18Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotions",
+      "emotional",
+      "affective",
+      "audio language",
+      "speech",
+      "audio"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 33.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.21820v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情感大模型"
+    ]
+  },
+  "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.21820"
+}

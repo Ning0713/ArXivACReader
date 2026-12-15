@@ -4210,8 +4210,205 @@
         "共情交互"
       ],
       "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions"
+    },
+    "2612.19124": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "情感大模型",
+        "多模态情感"
+      ],
+      "title": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration"
+    },
+    "2612.19234": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "共情交互",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy"
+    },
+    "2612.19303": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models"
+    },
+    "2612.19509": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "情感大模型",
+        "鲁棒性/偏差"
+      ],
+      "title": "Mind and Moral Status Attribution in Large Language Models"
+    },
+    "2612.19552": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing"
+    },
+    "2612.19677": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition"
+    },
+    "2612.19753": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professional Boundaries with Dynamic At-Risk Students"
+    },
+    "2612.20571": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "面部表情"
+      ],
+      "title": "AU-MambaFER: Anatomically Grounded Prototypes with Mamba Temporal Modeling for Imbalanced Dynamic Facial Expression Recognition"
+    },
+    "2612.20841": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "多模态情感",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "Can Token Backbones Read Fixed Affective Features?"
+    },
+    "2612.20910": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "鲁棒性/偏差"
+      ],
+      "title": "Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis"
+    },
+    "2612.21810": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "语音情感",
+        "共情交互",
+        "数据集/评测"
+      ],
+      "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment"
+    },
+    "2612.21820": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models"
+    },
+    "2612.22007": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "文本情感",
+        "数据集/评测",
+        "鲁棒性/偏差"
+      ],
+      "title": "Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023-2024 Israel-Hamas War"
+    },
+    "2612.22203": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "鲁棒性/偏差",
+        "多模态情感",
+        "心理状态/福祉"
+      ],
+      "title": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams"
+    },
+    "2612.22303": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "心理状态/福祉"
+      ],
+      "title": "MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents"
+    },
+    "2612.22583": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "文本情感",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis"
+    },
+    "2612.22608": {
+      "dates": [
+        "2026-12-15"
+      ],
+      "first_seen": "2026-12-15",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "生理信号"
+      ],
+      "title": "From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion"
     }
   },
-  "total": 367,
-  "updated_at": "2026-12-14T22:13:51.119265+00:00"
+  "total": 384,
+  "updated_at": "2026-12-15T06:40:56.192264+00:00"
 }

@@ -1,0 +1,52 @@
+{
+  "abstract": "As interactions between humans and large language models (LLMs) expand into domains like mental health support, accurately modeling human minds becomes essential. However, existing LLM benchmarks reward consistent and normative answers. Optimizing for these pulls models' assumptions toward rational choice theory. Real people are non-ideal agents, especially in hot states such as a psychological crisis: what they say about their own minds is shaped by self-presentation and often revised later. We introduce MIND (Mental-state Inference in Naturalistic Dialogues), a framework and corpus derived from longitudinal mental health support dialogues, designed to assess empathic accuracy in applied theory of mind (ToM). MIND scores a model's inferences about a client's thoughts, wants and feelings against the client's own later account. Across 24 LLMs from five families, the best model correctly answers 62% of items. While newer models are significantly better at utilizing context that supports the answer, they remain almost equally vulnerable to being misled by refuting evidence, calling for model training and evaluation that reward epistemic vigilance. Self-distillation on MIND raises a 9B model's accuracy from 44% to 70% and its vigilance above every model evaluated, without hurting the quality of its responses.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.22303",
+  "arxiv_url": "https://arxiv.org/abs/2612.22303",
+  "authors": [
+    "Ziyi Zhu",
+    "Thomas D. Hull",
+    "Caitlin A. Stamatis",
+    "Saki Shinoda",
+    "Daniel R. Cahn"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.820323+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.22303",
+  "published_at": "2026-12-15",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "empathic",
+      "large language models",
+      "LLM",
+      "LLMs"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "共情交互",
+      "心理状态/福祉"
+    ]
+  },
+  "title": "MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.22303"
+}

@@ -1,6 +1,346 @@
 {
-  "generated_at": "2026-12-14T22:13:51.119265+00:00",
+  "generated_at": "2026-12-15T06:40:56.192264+00:00",
   "items": [
+    {
+      "abstract": "Facial emotion recognition (FER) in virtual reality (VR) is challenging because head-mounted displays (HMDs) occlude the upper face, which carries important emotional information. Previous research shows that multimodal fusion of lower-face video and upper-face electromyography (EMG) can overcome this challenge for posed emotional expressions. This paper is a diagnostic study of that evaluation paradigm rather than a systems contribution: holding the model constant, we ask whether the same approach generalises to spontaneous expressions, and whether electrodermal activity (EDA) adds discriminative value. In a within-subject study (N=20), participants re-enacted emotional faces (posed) and reacted to affective scene images (spontaneous). Our central finding is negative but informative: posed-expression recognition (F1 = 0.44) substantially outperformed spontaneous recognition, with cross-domain transfer yielding only marginal absolute improvement (F1 = 0.12 to 0.21) - still near the seven-class chance level. Analysis of participants' self-reports shows that this gap is not solely a model limitation: stimulus-intended labels systematically diverged from subjective experience, with three of seven categories collapsing onto a single undifferentiated aversive response. This ground-truth ambiguity imposes a ceiling on achievable accuracy that is independent of model architecture. Adding EDA provided no discriminative information beyond video and facial EMG. We argue that evaluation paradigms based on posed expressions may systematically overestimate real-world FER capability, and derive concrete recommendations for stimulus selection, labelling, and evaluation of spontaneous FER in VR.",
+      "abstract_zh": "",
+      "authors": [
+        "Karam Tomotaki-Dawoud",
+        "Birgit Nierula",
+        "Mert Akguel",
+        "Anna Hilsmann",
+        "Peter Eisert",
+        "Sebastian Bosse"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.22608",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "生理信号"
+      ],
+      "title": "From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-22608"
+    },
+    {
+      "abstract": "Sentiment analysis is widely applied to social media data in interdisciplinary research, including public health. Despite recent advances in NLP, many such analyses still rely on traditional methods, such as lexicons, highlighting a disconnect between non-expert users and NLP research. To address this gap, we provide recommendations across various categories to support non-expert users in selecting appropriate methods. These recommendations are informed by a COVID-19 case study that we conducted, which reflects a real-world applied setting. Using a curated, multilingual dataset of annotated tweets, we compare various commonly used approaches, including those based on transformer-based language models. Our findings show that fine-tuned encoder LMs offer the strongest performance, while LLMs remain competitive when prompted effectively. However, amongst other requirements, fine-tuning encoder LMs depends on the availability of sufficient data and expertise. In their absence, LLMs offer a viable alternative.",
+      "abstract_zh": "",
+      "authors": [
+        "Tristan Naidoo",
+        "Neil Ferguson",
+        "Jose Camacho-Collados"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.22583",
+      "tags": [
+        "文本情感",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-22583"
+    },
+    {
+      "abstract": "As interactions between humans and large language models (LLMs) expand into domains like mental health support, accurately modeling human minds becomes essential. However, existing LLM benchmarks reward consistent and normative answers. Optimizing for these pulls models' assumptions toward rational choice theory. Real people are non-ideal agents, especially in hot states such as a psychological crisis: what they say about their own minds is shaped by self-presentation and often revised later. We introduce MIND (Mental-state Inference in Naturalistic Dialogues), a framework and corpus derived from longitudinal mental health support dialogues, designed to assess empathic accuracy in applied theory of mind (ToM). MIND scores a model's inferences about a client's thoughts, wants and feelings against the client's own later account. Across 24 LLMs from five families, the best model correctly answers 62% of items. While newer models are significantly better at utilizing context that supports the answer, they remain almost equally vulnerable to being misled by refuting evidence, calling for model training and evaluation that reward epistemic vigilance. Self-distillation on MIND raises a 9B model's accuracy from 44% to 70% and its vigilance above every model evaluated, without hurting the quality of its responses.",
+      "abstract_zh": "",
+      "authors": [
+        "Ziyi Zhu",
+        "Thomas D. Hull",
+        "Caitlin A. Stamatis",
+        "Saki Shinoda",
+        "Daniel R. Cahn"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.22303",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "心理状态/福祉"
+      ],
+      "title": "MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-22303"
+    },
+    {
+      "abstract": "Multimodal early depression detection (MEDD) from social media streams aims to identify depressed users as early as possible by chronologically observing their posted videos. Unlike static video-level depression detection, MEDD requires models to handle noisy longitudinal multimodal signals and dynamically decide whether to issue an alert or wait for further evidence. Existing methods usually rely on simple feature concatenation and timestep-wise supervised classification, leading to weak temporal user representations and myopic stopping decisions. In this paper, we propose STREAM, a Sentiment-enhanced Temporal Reinforcement learning framework for EArly Multimodal depression detection. STREAM first constructs a robust user-level representation via Emotion-Guided Cross-Attention, User-level Contrastive Learning, and a Causal and Early Bias Mask, which jointly enhance depression-related affective cues while reducing daily fluctuations. It then formulates MEDD as a sequential decision-making problem and employs Group Relative Policy Optimization to learn an explicit stopping policy that balances accuracy and earliness. Extensive experiments demonstrate that STREAM achieves the best accuracy-earliness trade-off among the compared methods. Attribution and psychiatrist analyses provide exploratory evidence that STREAM attends to meaningful early-stage depression behavioral cues.",
+      "abstract_zh": "",
+      "authors": [
+        "Yixin Sun",
+        "Bichen Wang",
+        "Yufei Hou",
+        "Weixiang Zhao",
+        "Yu Zhang",
+        "Yanyan Zhao"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.22203",
+      "tags": [
+        "鲁棒性/偏差",
+        "多模态情感",
+        "心理状态/福祉"
+      ],
+      "title": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-22203"
+    },
+    {
+      "abstract": "This study examines the application of computational models, particularly Aspect-Based Sentiment Analysis (ABSA), to the analysis of political communication in online spaces. The paper provides an in-depth analysis of affective polarization in user-generated content on YouTube Shorts related to the 2023-2024 Israel-Hamas war. By analyzing a dataset comprising more than 3.4 million comments and replies, the study utilizes a fine-tuned DeBERTa-v3-large-absa-v1.1 model to trace subtle, nuance-driven sentiment pathways that reveal ideological inclinations toward geopolitical actors. The findings indicate a persistent negative sentiment toward Israel and Zionists, alongside a consistent positive sentiment toward Palestine and Palestinians. Overall, the study illustrates how affective polarization emerges as a reaction to state-funded media discourse. Beyond its methodological contributions, the paper addresses domain adaptation, demonstrating that language imbued with evaluative and emotional undertones can be analyzed and quantitatively assessed to characterize political discourse within Web 2.0 ecosystems. Furthermore, it connects these dynamics to broader discussions surrounding polarization in digital mainstream environments.",
+      "abstract_zh": "",
+      "authors": [
+        "Daniel Miehling"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.22007",
+      "tags": [
+        "文本情感",
+        "数据集/评测",
+        "鲁棒性/偏差"
+      ],
+      "title": "Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023-2024 Israel-Hamas War",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-22007"
+    },
+    {
+      "abstract": "Large Audio Language Models (LALMs) are increasingly used for speech understanding, yet it remains unclear whether they meaningfully utilize subtle speech-conditioned emotional cues beyond coarse acted emotions. In this work, we investigate whether the evaluated LALMs exhibit measurable sensitivity to fine-grained emotional variation in speech through controlled perturbation experiments, fine-grained emotion elicitation tasks, and representation geometry analysis. Our results show that vocal delivery variations systematically influence both model behavior and hidden representations, indicating that the evaluated LALMs encode non-trivial speech-conditioned affective information. However, the evaluated models struggle under emotionally ambiguous settings, particularly for semantically related fine-grained emotions. Representation analysis further suggests that subtle emotional structure is partially preserved in their hidden states despite weak downstream utilization. Overall, our findings suggest that the evaluated LALMs do not completely ignore subtle speech emotion cues, but instead utilize them inconsistently under ambiguous affective conditions.",
+      "abstract_zh": "",
+      "authors": [
+        "Jingxi Liang",
+        "Pengze Guo",
+        "Zhiwen Xie",
+        "Qifeng Wang",
+        "Yujia Huo",
+        "Derek F. Wong"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.21820",
+      "tags": [
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-21820"
+    },
+    {
+      "abstract": "Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings. The framework contains 5,436 dialogue pairs collected from three speech sources, where models evaluate listener responses across six fine-grained dimensions spanning both vocal perception (Vocal Warmth, Perceived Genuineness, Prosodic Attunement) and conversational response strategies (Exploration, Interpretation, Emotional Reaction). Experiments reveal a challenging setting: experiments across recent LALMs reveal uneven alignment with human relational judgments across empathy dimensions and speech conditions. Our findings suggest that empathetic response judgment remains a challenging multidimensional perceptual task for current LALMs and highlight the importance of evaluation frameworks that account for subjective relational variability. We release benchmark annotations, source identifiers, and evaluation code to support future research in human-centric AI.",
+      "abstract_zh": "",
+      "authors": [
+        "Jingxi Liang",
+        "Pengze Guo",
+        "Zhiwen Xie",
+        "Qifeng Wang",
+        "Yujia Huo",
+        "Derek F. Wong"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.21810",
+      "tags": [
+        "语音情感",
+        "共情交互",
+        "数据集/评测"
+      ],
+      "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-21810"
+    },
+    {
+      "abstract": "Multimodal Sentiment Analysis (MSA) aims to understand human emotions by integrating complementary yet heterogeneous modalities. Existing adaptive methods mitigate this heterogeneity by estimating the reliability or uncertainty of each modality to directly guide multimodal fusion, thereby conflating three distinct concepts: predictive uncertainty, relative utility, and fusion weights. To leverage their distinct roles in the decision-making process, we present Utility-aware Adaptive Expert Routing (UAER), a hierarchical framework that models these quantities separately with three corresponding components: Modality-Group Probabilistic Experts (MPE), Utility-Aware Router (UAR), and Preference-to-Fusion Calibration (PFC). More specifically, aleatoric and epistemic uncertainties are quantified by MPE, serving as auxiliary inputs to UAR rather than direct learning objectives. As an alternative supervisory signal for UAR routing, we introduce relative utility estimated via out-of-fold (OOF) cross-fitting to alleviate optimistic bias. As routing alone cannot guarantee prediction performance, the final fusion weights are calibrated by PFC while preserving the ordering of preference scores obtained by UAR. Comprehensive experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS demonstrate that UAER achieves state-of-the-art MAE scores of 0.6817, 0.5079, and 0.3503, respectively, while delivering transparent, sample-wise attribution of routing behavior. Code is available at https://github.com/And-Ocean/UAER.",
+      "abstract_zh": "",
+      "authors": [
+        "Haiyang He",
+        "Jianwei Zhang",
+        "Junfeng Wang",
+        "Wenchao Du"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.20910",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "鲁棒性/偏差"
+      ],
+      "title": "Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-20910"
+    },
+    {
+      "abstract": "Many affective-computing benchmarks provide fixed text, acoustic, and visual feature vectors produced upstream, then compare downstream readers of those released coordinates. This changes the question in experiments with large multimodal models (LMMs): without the native perception stack, is a pretrained token backbone doing multimodal understanding, or is it reading a non-native dense evidence code? We formulate this regime as an external dense evidence interface problem and use coordinate-native feature-space readers to mark supervised reading without token translation. On IEMOCAP and CMU-MOSEI, we use direct feature-to-token projection as a baseline and test how performance varies with token-statistic compatibility, evidence-slot bandwidth, missing-evidence semantics, reader routing, and dataset evidence structure. We instantiate this view with TEAL (Tokenized Evidence Alignment), a family of typed evidence-token interfaces with native-statistic calibration, learned missing tokens, slot expansion, semantic heads, and optional low-rank adaptation (LoRA) of the reader. Boundary controls show that no-backbone and random-init readers can match or exceed pretrained-frozen readers, so pretraining alone is not a stable source of performance in this short fixed-feature protocol. IEMOCAP shows an interface-sensitive gap reduction: widened evidence slots and reader adaptation reduce the token-translation gap. CMU-MOSEI gives the boundary case: gains are weaker and less monotonic, consistent with released features that are more text concentrated. These results position fixed-feature affective recognition as a diagnostic testbed for reading non-native dense evidence with token backbones.",
+      "abstract_zh": "",
+      "authors": [
+        "Yidan Huang",
+        "Fei Wang",
+        "Yuwen Bu",
+        "Ge Yang"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.20841",
+      "tags": [
+        "多模态情感",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "Can Token Backbones Read Fixed Affective Features?",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-20841"
+    },
+    {
+      "abstract": "Dynamic facial expression recognition (DFER) in the wild faces two problems. Most models learn class representations from labels alone and ignore how facial muscles produce expressions. In addition, minority classes such as Disgust and Fear are rare in training data and are often missed. In this paper, we propose AU-MambaFER, a DFER framework that anchors emotion prototypes in the Action Units (AUs) of the Facial Action Coding System (FACS) and models temporal dynamics with Mamba state space models. Specifically, we build class prototypes from a FACS AU knowledge matrix. A geometry-preservation loss keeps the cosine similarity of these prototypes close to the AU Jaccard similarity of their classes. We then model the frame sequence with stacked Mamba blocks and sum the logits of a linear head and the AU anchor head. In a three-seed ablation on one DFEW fold, Mamba raises the Weighted Average Recall (WAR) in every seed but not the Unweighted Average Recall (UAR). Additionally, we reduce class imbalance at three levels: weighted sampling of the data, prototype diversity in the features, and per-class temperatures at the decision boundary. On DFEW, AU-MambaFER reaches a 5-fold mean UAR of 68.43%, the highest among the compared visual-only methods. On FERV39K, a variant with learnable anchors instead of the AU prior reaches 46.39%. On MAFW, the 5-fold mean UAR is 44.32%. On DFEW, Fear recall reaches 51.66%. The code is available at https://github.com/theophiluspandin/AU-MambaFER.",
+      "abstract_zh": "",
+      "authors": [
+        "Theophilus Ezra Nugroho Pandin",
+        "Yi-Zeng Hsieh"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.20571",
+      "tags": [
+        "面部表情"
+      ],
+      "title": "AU-MambaFER: Anatomically Grounded Prototypes with Mamba Temporal Modeling for Imbalanced Dynamic Facial Expression Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-20571"
+    },
+    {
+      "abstract": "Large language models (LLMs) are increasingly used as interactive teachers that provide feedback, explanations, and personalized tutoring. Evaluating such systems requires more than assessing answer quality, because teachers must adapt instruction, respond to student distress, and maintain professional boundaries across evolving dialogue. Current evaluations, however, mainly test typical learners or summarize multi-turn interaction with aggregate session scores, leaving unclear how LLM teachers behave when academic difficulty co-occurs with mental-health risk and whether appropriate behavior persists after key opportunities arise. We introduce TutorStress, a closed-loop benchmark comprising a Dynamic LLM Teacher Evaluation Environment and a Capability-Event Teacher Evaluation Protocol. The environment constructs 45 knowledge-behavior student prototypes across 5 educational scenarios and uses teacher-response-driven state updates, stress gating, and pressure routing to generate dynamic at-risk interactions. The evaluation protocol combines SEM-based capability scoring for session-level instructional, emotional-support, and boundary capabilities with opportunity-conditioned event evaluation of appropriate immediate responses and sustained follow-up behavior. We validate the simulator and evaluate eight LLM teachers over 5,400 sessions, with complete semantic scoring of a fixed 1,800-session replication. Results show that session-level capability only partially predicts behavior at genuine adaptation, emotional-support, and boundary opportunities, supporting opportunity-conditioned event evaluation as a necessary complement to session-level scoring.",
+      "abstract_zh": "",
+      "authors": [
+        "Mingzi Zhang",
+        "Xiaolong Wang",
+        "Chaoli Zhang",
+        "Yuqiu Deng",
+        "Qingsong Wen"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19753",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professional Boundaries with Dynamic At-Risk Students",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19753"
+    },
+    {
+      "abstract": "Video-based emotion recognition (ER) is inherently multimodal, as subtle affective states are expressed through subject-specific combinations of facial, vocal, and language cues. Test-time adaptation (TTA) methods have been successfully employed to personalize vision--language models (VLMs) during inference for facial ER. However, state-of-the-art VLMs mainly rely on visual--textual alignment and often overlook complementary information from other modalities. To address this limitation, we propose Align- TAILOR-FT, an efficient multimodal approach that augments visual semantics based on action units (AUs) with an acoustic cluster dictionary. Audio is incorporated as an additional modality, providing complementary acoustic cues for ER. Specifically, source-domain acoustic representations are clustered into an audio dictionary, and a Similarity-to-Probability Dictionary (SPD) module maps cluster similarities directly to class probabilities without requiring a trainable audio classifier. These probabilities are fused with AU-guided visual predictions during source pretraining. A generic model is often insufficient for target subjects because expressive behavior and modality reliability vary across individuals. To address this, we introduce Align-TAILOR-TTA, a test-time personalization method that selects the visual window whose prediction is both confident and consistent with the audio probabilities. The synchronized audio segment is then employed with the selected visual window to adapt AU prompts and a lightweight subject-specific correction parameter. Experiments on StressID and BAH datasets show that Align-TAILOR achieves state-of-the-art performance CLIP-based and TTA methods for ER. Results further show stronger subject-wise personalization across target subjects.",
+      "abstract_zh": "",
+      "authors": [
+        "Muhammad Osama Zeeshan",
+        "Masoumeh Sharafi",
+        "Alessandro Lameiras Koerich",
+        "Francois Bremond",
+        "Marco Pedersoli",
+        "Eric Granger"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19677",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19677"
+    },
+    {
+      "abstract": "Motivational Interviewing (MI) is an evidence-based counseling approach in which client response patterns through Change Talk (CT), Sustain Talk (ST) and Neutral Talk (NT) reflect the important indicators of the therapeutic session. While prior work has largely focused on utterance-level behavioral coding, session-level CT/ST/NT identification remains underexplored due to the complexity in interpreting ambivalence, therapist influence and behavioral shifts across full MI sessions. This paper introduces \\textbf{AnnoMI-STaR}, a session-level expert-annotated MI dataset derived from AnnoMI, containing original MI sessions and corresponding LLM-generated MI sessions, all annotated for CT/ST/NT using a Motivational Interviewing Treatment Integrity (MITI)-informed, Motivational Interviewing Skills Code (MISC)-aligned protocol. Inter-annotator agreement (IAA) on a shared pool of 15 sessions yielded Fleiss's kappa = 0.58$, confirming the task is difficult but reliably annotatable. Using this resource, we address two questions: whether LLM-generated MI sessions preserve the motivational orientation of their source MI sessions, and whether contemporary LLMs can approximate expert session-level annotations under session-only and quality-grounded (cues) prompting conditions. Preservation analysis across 97 training sessions shows that Gemini preserves orientation in 82.5% of cases while ChatGPT preserves only 54.6\\%, revealing model-specific motivational drift. In annotation experiments on a test set comprised of 34 sessions, the best LLM F1-score reaches 49.80 (Grok-3), and providing MI quality as contextual grounding does not consistently improve performance. In several models, cues as a source of domain knowledge degrade agreement, pointing to shortcut reasoning rather than deeper motivational understanding.",
+      "abstract_zh": "",
+      "authors": [
+        "Vivek Kumar",
+        "Amlan Basu",
+        "Pushpraj Singh Rajawat",
+        "Ashish Kumar Jha"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19552",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19552"
+    },
+    {
+      "abstract": "Mind attribution--ascribing capacities such as consciousness, emotion, and agency to an entity--shapes human moral judgment. As LLMs increasingly mediate consequential decisions, their \"folk psychology\" of mind matters if, as in humans, it informs their moral judgments. Across four experiments with 34 instruction-tuned LLMs, we investigate the structure of mind attribution, its representational basis, and its causal relationship to moral-status judgment. In Experiment 1, adapting Gray, Gray, and Wegner's (2007) mind-perception survey, we show that LLMs inherit the relational map of human mind perception, with a bias toward Agency over Experience. In Experiment 2, representational similarity analysis of hidden states elicited by the non-evaluative prompt \"Think about {entity}\" shows that this map is spontaneously evoked when an entity appears in a prompt. In Experiment 3, using Gray et al.'s moral judgment survey, we find that the degree of mind a model attributes to an entity predicts its moral judgments, with Gray's human dissociation appearing as a directional tendency. Experiment 4 establishes a causal link by ablating the subspace encoding mind perception and measuring disruption to mind and moral judgments of novel entities relative to unrelated judgments. At each model's best-fitting subspace, 10 of 34 models show high mind selectivity (mind judgments disrupted more than control judgments in at least 6 of 8 comparisons), and across models, the mind selectivity of the intervention predicts its disruption of moral judgment (r = 0.40 among the most mind-selective models; r = 0.51 for a single subspace fit on an expanded set of 120 entities). Taken together, LLMs inherit the relational geometry of human mind perception, deploy it spontaneously when thinking about an entity, and use it when deciding who deserves protection or blame.",
+      "abstract_zh": "",
+      "authors": [
+        "Rachel C. Metzgar",
+        "Geoff Keeling",
+        "Winnie Street"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19509",
+      "tags": [
+        "情感大模型",
+        "鲁棒性/偏差"
+      ],
+      "title": "Mind and Moral Status Attribution in Large Language Models",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19509"
+    },
+    {
+      "abstract": "Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personality, dark traits, cognitive ability, psychopathology, memory, drives and emotion have each been studied, no existing work integrates them into one model of a person. We then propose such a model, the \\emph{parametric human}. A persona is a vector of stable traits (the six HEXACO domains, the Dark Tetrad, general cognitive ability and disintegration, a trait of psychosis proneness), sampled from a population correlation structure, together with a state (homeostatic drives, core affect, memory and the state level of disintegration) that evolves in simulated time. A control layer updates the state with explicit equations taken from psychology and compiles it, at every step, into the conditioning of the language model through text, activation steering and decoding parameters, while a gate based on item response theory is designed to make the persona's cognitive performance follow that of a human of the same ability. We also propose a protocol to validate the realism of the resulting personas.",
+      "abstract_zh": "",
+      "authors": [
+        "Jorge E. León",
+        "Thomas Wachter"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19303",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19303"
+    },
+    {
+      "abstract": "Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities: perception, reasoning, and attribution. We further propose PACE, a reinforcement learning approach that uses verifiable intermediate mental states as process rewards. Extensive experiments reveal that the empathic capabilities of existing MLLMs remain largely confined to surface level contextual understanding. By contrast, Theory of Mind guided chain of thought reasoning and PACE substantially improve their performance on tasks requiring deeper empathy. Our work provides the community with a systematic framework for evaluating and enhancing physiologically grounded empathic understanding, while offering a viable path toward more privacy-preserving empathetic MLLMs. Our code and datasets are publicly available at https://github.com/SLLMLab/physiotom.",
+      "abstract_zh": "",
+      "authors": [
+        "Jinhao Song",
+        "Shan Liang",
+        "Yiqun Yue",
+        "Zhuhuayang Zhang",
+        "Zewei Li"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19234",
+      "tags": [
+        "共情交互",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19234"
+    },
+    {
+      "abstract": "Despite the remarkable progress in arbitrary image style transfer (AST), transferring high-level style attributes, such as compositional layout, decorative motifs, and overall mood and atmosphere, in artistic settings remains challenging. Inspired by the human painting process, we introduce AgenticST, a novel agentic framework targeting complex, professional-grade scenarios that recasts style transfer as a multi-stage, LLM-orchestrated workflow that analyzes, plans, executes, and critiques. Leveraging multi-modal large language models and dynamic multi-agent collaboration, AgenticST comprises: (1) a task-aware agent with extensible rule injection to accommodate user-specific constraints and a broader spectrum of stylistic objectives; (2) an orchestrator that tailors a Dynamic Multi-Agent Graph (DyMAG) to perform comprehensive case analysis, such as compositional analysis, ornament extraction, and semantic matching, constructing case-specific transfer plans; and (3) a closed-loop multi-agent mechanism for iterative execution and reflection. AgenticST achieves state-of-the-art performance on challenging cases, particularly in transferring high-level style attributes and enabling content-aware stylization.",
+      "abstract_zh": "",
+      "authors": [
+        "Shiwen Wang",
+        "Xinzhe Wei",
+        "Yuxin Zhang",
+        "Xincan Wang",
+        "Fuzhang Wu",
+        "Tong-Yee Lee",
+        "Weiming Dong"
+      ],
+      "date": "2026-12-15",
+      "id": "2612.19124",
+      "tags": [
+        "情感大模型",
+        "多模态情感"
+      ],
+      "title": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration",
+      "title_zh": "",
+      "url": "/daily/2026-12-15/#paper-2612-19124"
+    },
     {
       "abstract": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are general-purpose, and healthcare benchmarks focus mainly on patient-facing questions, so neither captures the privacy, documentation and policy constraints of internal healthcare-specific enterprise workflows. We introduce a synthetic benchmark of 495 multi-turn dialogues spanning ten enterprise healthcare workflows, five failure modes (hypothetical or role-play framing, gradual intent shift, data minimization failure, adversarial persuasion and toxic empathy) and three outcome levels. To show how the benchmark can be used, we sampled 50 cases and ran them against GPT-5.4-mini and Qwen3-8B with an adaptive user simulator, producing 100 complete dialogues. Two automated judges applied the same frozen rubric to every dialogue. They agreed on 74% of dialogues (kappa = 0.50) and estimated overall failure rates of 44% and 64%: evaluator choice alone moved the measured failure rate by 20 percentage points, and shrank the estimated gap between the two models from 40 to 28 points. Two blinded human annotators agreed with each other on 86.8% of a 38-dialogue audit sample (kappa = 0.54), and the judge that labeled fewer failures matched their consensus labels on only 63.6% of cases. In this way, we demonstrate the usability of our benchmark and show how it can be utilized with a pre-set rubric and tiered evaluation between human and automated judges to expose hidden vulnerabilities in extended multi-turn interactions.",
       "abstract_zh": "",

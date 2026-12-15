@@ -1,0 +1,57 @@
+{
+  "abstract": "Multimodal Sentiment Analysis (MSA) aims to understand human emotions by integrating complementary yet heterogeneous modalities. Existing adaptive methods mitigate this heterogeneity by estimating the reliability or uncertainty of each modality to directly guide multimodal fusion, thereby conflating three distinct concepts: predictive uncertainty, relative utility, and fusion weights. To leverage their distinct roles in the decision-making process, we present Utility-aware Adaptive Expert Routing (UAER), a hierarchical framework that models these quantities separately with three corresponding components: Modality-Group Probabilistic Experts (MPE), Utility-Aware Router (UAR), and Preference-to-Fusion Calibration (PFC). More specifically, aleatoric and epistemic uncertainties are quantified by MPE, serving as auxiliary inputs to UAR rather than direct learning objectives. As an alternative supervisory signal for UAR routing, we introduce relative utility estimated via out-of-fold (OOF) cross-fitting to alleviate optimistic bias. As routing alone cannot guarantee prediction performance, the final fusion weights are calibrated by PFC while preserving the ordering of preference scores obtained by UAR. Comprehensive experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS demonstrate that UAER achieves state-of-the-art MAE scores of 0.6817, 0.5079, and 0.3503, respectively, while delivering transparent, sample-wise attribution of routing behavior. Code is available at https://github.com/And-Ocean/UAER.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.20910",
+  "arxiv_url": "https://arxiv.org/abs/2612.20910v1",
+  "authors": [
+    "Haiyang He",
+    "Jianwei Zhang",
+    "Junfeng Wang",
+    "Wenchao Du"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.799171+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.20910v1",
+  "published_at": "2026-12-13T15:59:16Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "sentiment analysis",
+      "CMU MOSI",
+      "CMU MOSEI",
+      "emotions",
+      "multimodal",
+      "prediction"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 80.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.20910v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "文本情感",
+      "鲁棒性/偏差"
+    ]
+  },
+  "title": "Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.20910"
+}

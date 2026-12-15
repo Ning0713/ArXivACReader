@@ -1,0 +1,59 @@
+{
+  "abstract": "Video-based emotion recognition (ER) is inherently multimodal, as subtle affective states are expressed through subject-specific combinations of facial, vocal, and language cues. Test-time adaptation (TTA) methods have been successfully employed to personalize vision--language models (VLMs) during inference for facial ER. However, state-of-the-art VLMs mainly rely on visual--textual alignment and often overlook complementary information from other modalities. To address this limitation, we propose Align- TAILOR-FT, an efficient multimodal approach that augments visual semantics based on action units (AUs) with an acoustic cluster dictionary. Audio is incorporated as an additional modality, providing complementary acoustic cues for ER. Specifically, source-domain acoustic representations are clustered into an audio dictionary, and a Similarity-to-Probability Dictionary (SPD) module maps cluster similarities directly to class probabilities without requiring a trainable audio classifier. These probabilities are fused with AU-guided visual predictions during source pretraining. A generic model is often insufficient for target subjects because expressive behavior and modality reliability vary across individuals. To address this, we introduce Align-TAILOR-TTA, a test-time personalization method that selects the visual window whose prediction is both confident and consistent with the audio probabilities. The synchronized audio segment is then employed with the selected visual window to adapt AU prompts and a lightweight subject-specific correction parameter. Experiments on StressID and BAH datasets show that Align-TAILOR achieves state-of-the-art performance CLIP-based and TTA methods for ER. Results further show stronger subject-wise personalization across target subjects.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.19677",
+  "arxiv_url": "https://arxiv.org/abs/2612.19677v1",
+  "authors": [
+    "Muhammad Osama Zeeshan",
+    "Masoumeh Sharafi",
+    "Alessandro Lameiras Koerich",
+    "Francois Bremond",
+    "Marco Pedersoli",
+    "Eric Granger"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-15",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-15T06:40:52.793120+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.19677v1",
+  "published_at": "2026-12-12T05:56:25Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "emotion",
+      "affective",
+      "multimodal",
+      "vision language",
+      "recognition",
+      "prediction",
+      "audio"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 55.0
+  },
+  "seen_dates": [
+    "2026-12-15"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.19677v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-15",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-15"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "情绪识别",
+      "语音情感"
+    ]
+  },
+  "title": "Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.19677"
+}
