@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-15T06:40:56.192264+00:00",
+  "generated_at": "2026-12-16T15:53:28.667430+00:00",
   "items": [
+    {
+      "abstract": "Visual similarity alone cannot establish whether brain-conditioned video reconstruction preserves who attends to, communicates with, or interacts with whom. We introduce \\seciEmph{Social, Emotional, and Cognitive Interactions (SECI)}, a benchmark linking machine-generated event graphs for 8,100 CineBrain clips to 32,400 participant--clip observations. The graphs encode speech, affect, and directed interactions across five temporal bins. Independent annotations of 156 representative clips yielded attention F1 scores of 0.322 for same-bin agreement and 0.179 when actor identity and direction also had to match. A blinded audit of 202 jointly annotated clips confirmed gaze in 13 of 14 jointly marked cases and shared direction in three of six. We develop NeuroSECI and benchmark five decoders using electroencephalography (EEG), functional magnetic resonance imaging (fMRI), or both. All five joint decoders surpassed the training prior in actor-presence timing, but none in directed-relation macro F1. Recording exchanges changed 0.1\\% to 13.8\\% of direction decisions without a clear accuracy advantage for matched recordings. Human review of 200 held-out clips raised the original NeuroSECI's matched F1 from \\seciEmph{0.1724~to~0.5235} on 37 attention queries, whereas recording exchange changed human-scored F1 by only \\seciEmph{0.0011}. Further review of 99 clips found agreement with human direction on 16 of 27 eligible queries under either recording assignment. Two blinded readers confirmed original actors and gaze direction in \\seciResult{9~of~21} reconstructions using visually selected inputs, but \\seciResult{none} using brain-selected inputs. SECI establishes a framework for evaluating stimulus-specific social event fidelity beyond visual similarity. We release the \\mbox{\\href{\\DataURL}{\\seciHFmark SECI annotations}} and \\mbox{\\href{\\CodeURL}{\\seciGHmark SECI benchmark code}}.",
+      "abstract_zh": "",
+      "authors": [
+        "Shuai Huang",
+        "Haodong Jing",
+        "Jiaqi Zhang",
+        "Zhehao Xiao",
+        "Yongwei Zheng",
+        "Wenbo Li",
+        "Shuhui Zheng",
+        "Chendong Qin",
+        "Hengyu Zhang",
+        "Yongqiang Ma",
+        "Hongming Shan",
+        "Junping Zhang",
+        "Yifan Yuan",
+        "Badong Chen"
+      ],
+      "date": "2026-12-16",
+      "id": "2612.23690",
+      "tags": [
+        "语音情感",
+        "生理信号",
+        "数据集/评测"
+      ],
+      "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
+      "title_zh": "",
+      "url": "/daily/2026-12-16/#paper-2612-23690"
+    },
+    {
+      "abstract": "Audio-visual emotion benchmarks are mostly in English or Chinese. To cover Vietnamese, we present the Vietnamese Dynamic Facial Expression Recognition dataset (VI-DFER): 13,532 in-the-wild speech clips (11.0 hours) from 881 YouTube channels. Each clip has a main face track, scene audio, and a transcript. For every clip, two multimodal large language models and three face, voice, and action-unit models score seven emotion classes. Native speakers label 500 gold clips, divided into development and test sets. On development clips, we weight the models by class-specific reliability and calibrate their combined scores to human vote shares, giving the soft label. The hard label is the human majority for 327 clips and otherwise the machine label, the top soft-label class. We select and evaluate this combination on the same gold test set. On 254 test clips with a human majority, 74.0% of machine labels match the majority. Of the 130 sampled at random, 62 of 66 machine labels that meet a confidence threshold match. The 64 clips below the threshold, flagged for review, contain 26 of 30 errors, against 14.8 expected by chance. We benchmark six audio, visual, and audio-visual baselines on five channel-disjoint folds. Unweighted average recall (UAR) against hard labels ranges from 22.92% for AudioMAE to 60.13% for ABVnet. Against human majorities, training without audio lowers both audio-visual baselines' UAR by 4.7 to 7.4 points, and soft-label training gives no consistent UAR gain despite lower cross-entropy against human votes. VI-DFER supports benchmarking recognizers and evaluating rules that flag clips for review.",
+      "abstract_zh": "",
+      "authors": [
+        "Cong Khanh Nguyen",
+        "Vu Nhat Minh Pham",
+        "Minh Tuan Le",
+        "Van Thong Huynh"
+      ],
+      "date": "2026-12-16",
+      "id": "2612.23063",
+      "tags": [
+        "多模态情感",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels",
+      "title_zh": "",
+      "url": "/daily/2026-12-16/#paper-2612-23063"
+    },
     {
       "abstract": "Facial emotion recognition (FER) in virtual reality (VR) is challenging because head-mounted displays (HMDs) occlude the upper face, which carries important emotional information. Previous research shows that multimodal fusion of lower-face video and upper-face electromyography (EMG) can overcome this challenge for posed emotional expressions. This paper is a diagnostic study of that evaluation paradigm rather than a systems contribution: holding the model constant, we ask whether the same approach generalises to spontaneous expressions, and whether electrodermal activity (EDA) adds discriminative value. In a within-subject study (N=20), participants re-enacted emotional faces (posed) and reacted to affective scene images (spontaneous). Our central finding is negative but informative: posed-expression recognition (F1 = 0.44) substantially outperformed spontaneous recognition, with cross-domain transfer yielding only marginal absolute improvement (F1 = 0.12 to 0.21) - still near the seven-class chance level. Analysis of participants' self-reports shows that this gap is not solely a model limitation: stimulus-intended labels systematically diverged from subjective experience, with three of seven categories collapsing onto a single undifferentiated aversive response. This ground-truth ambiguity imposes a ceiling on achievable accuracy that is independent of model architecture. Adding EDA provided no discriminative information beyond video and facial EMG. We argue that evaluation paradigms based on posed expressions may systematically overestimate real-world FER capability, and derive concrete recommendations for stimulus selection, labelling, and evaluation of spontaneous FER in VR.",
       "abstract_zh": "",

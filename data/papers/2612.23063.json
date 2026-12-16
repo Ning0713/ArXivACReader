@@ -1,0 +1,58 @@
+{
+  "abstract": "Audio-visual emotion benchmarks are mostly in English or Chinese. To cover Vietnamese, we present the Vietnamese Dynamic Facial Expression Recognition dataset (VI-DFER): 13,532 in-the-wild speech clips (11.0 hours) from 881 YouTube channels. Each clip has a main face track, scene audio, and a transcript. For every clip, two multimodal large language models and three face, voice, and action-unit models score seven emotion classes. Native speakers label 500 gold clips, divided into development and test sets. On development clips, we weight the models by class-specific reliability and calibrate their combined scores to human vote shares, giving the soft label. The hard label is the human majority for 327 clips and otherwise the machine label, the top soft-label class. We select and evaluate this combination on the same gold test set. On 254 test clips with a human majority, 74.0% of machine labels match the majority. Of the 130 sampled at random, 62 of 66 machine labels that meet a confidence threshold match. The 64 clips below the threshold, flagged for review, contain 26 of 30 errors, against 14.8 expected by chance. We benchmark six audio, visual, and audio-visual baselines on five channel-disjoint folds. Unweighted average recall (UAR) against hard labels ranges from 22.92% for AudioMAE to 60.13% for ABVnet. Against human majorities, training without audio lowers both audio-visual baselines' UAR by 4.7 to 7.4 points, and soft-label training gives no consistent UAR gain despite lower cross-entropy against human votes. VI-DFER supports benchmarking recognizers and evaluating rules that flag clips for review.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.23063",
+  "arxiv_url": "https://arxiv.org/abs/2612.23063v1",
+  "authors": [
+    "Cong Khanh Nguyen",
+    "Vu Nhat Minh Pham",
+    "Minh Tuan Le",
+    "Van Thong Huynh"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-16",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-16T15:53:26.913968+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.23063v1",
+  "published_at": "2026-12-11T06:57:55Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "facial expression recognition",
+      "emotion",
+      "multimodal",
+      "large language models",
+      "recognition",
+      "benchmark",
+      "dataset",
+      "speech",
+      "audio"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 55.0
+  },
+  "seen_dates": [
+    "2026-12-16"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.23063v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-16",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-16"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "语音情感",
+      "数据集/评测"
+    ]
+  },
+  "title": "VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.23063"
+}

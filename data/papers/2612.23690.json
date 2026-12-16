@@ -1,0 +1,63 @@
+{
+  "abstract": "Visual similarity alone cannot establish whether brain-conditioned video reconstruction preserves who attends to, communicates with, or interacts with whom. We introduce \\seciEmph{Social, Emotional, and Cognitive Interactions (SECI)}, a benchmark linking machine-generated event graphs for 8,100 CineBrain clips to 32,400 participant--clip observations. The graphs encode speech, affect, and directed interactions across five temporal bins. Independent annotations of 156 representative clips yielded attention F1 scores of 0.322 for same-bin agreement and 0.179 when actor identity and direction also had to match. A blinded audit of 202 jointly annotated clips confirmed gaze in 13 of 14 jointly marked cases and shared direction in three of six. We develop NeuroSECI and benchmark five decoders using electroencephalography (EEG), functional magnetic resonance imaging (fMRI), or both. All five joint decoders surpassed the training prior in actor-presence timing, but none in directed-relation macro F1. Recording exchanges changed 0.1\\% to 13.8\\% of direction decisions without a clear accuracy advantage for matched recordings. Human review of 200 held-out clips raised the original NeuroSECI's matched F1 from \\seciEmph{0.1724~to~0.5235} on 37 attention queries, whereas recording exchange changed human-scored F1 by only \\seciEmph{0.0011}. Further review of 99 clips found agreement with human direction on 16 of 27 eligible queries under either recording assignment. Two blinded readers confirmed original actors and gaze direction in \\seciResult{9~of~21} reconstructions using visually selected inputs, but \\seciResult{none} using brain-selected inputs. SECI establishes a framework for evaluating stimulus-specific social event fidelity beyond visual similarity. We release the \\mbox{\\href{\\DataURL}{\\seciHFmark SECI annotations}} and \\mbox{\\href{\\CodeURL}{\\seciGHmark SECI benchmark code}}.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.23690",
+  "arxiv_url": "https://arxiv.org/abs/2612.23690v1",
+  "authors": [
+    "Shuai Huang",
+    "Haodong Jing",
+    "Jiaqi Zhang",
+    "Zhehao Xiao",
+    "Yongwei Zheng",
+    "Wenbo Li",
+    "Shuhui Zheng",
+    "Chendong Qin",
+    "Hengyu Zhang",
+    "Yongqiang Ma",
+    "Hongming Shan",
+    "Junping Zhang",
+    "Yifan Yuan",
+    "Badong Chen"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-16",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-16T15:53:26.924946+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.23690v1",
+  "published_at": "2026-12-15T04:07:59Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional",
+      "benchmark",
+      "speech",
+      "EEG"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 15.0
+  },
+  "seen_dates": [
+    "2026-12-16"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.23690v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-16",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-16"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "生理信号",
+      "数据集/评测"
+    ]
+  },
+  "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.23690"
+}

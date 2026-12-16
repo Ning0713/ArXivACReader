@@ -4407,8 +4407,32 @@
         "生理信号"
       ],
       "title": "From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion"
+    },
+    "2612.23063": {
+      "dates": [
+        "2026-12-16"
+      ],
+      "first_seen": "2026-12-16",
+      "tags": [
+        "多模态情感",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels"
+    },
+    "2612.23690": {
+      "dates": [
+        "2026-12-16"
+      ],
+      "first_seen": "2026-12-16",
+      "tags": [
+        "语音情感",
+        "生理信号",
+        "数据集/评测"
+      ],
+      "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction"
     }
   },
-  "total": 384,
-  "updated_at": "2026-12-15T06:40:56.192264+00:00"
+  "total": 386,
+  "updated_at": "2026-12-16T15:53:28.667430+00:00"
 }
