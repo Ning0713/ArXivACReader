@@ -1,0 +1,56 @@
+{
+  "abstract": "In a long spoken conversation, the right reply often depends on a state the user never restates. Their emotion drifts, a calm voice turns pressed, or a preference set dozens of turns earlier still holds. Speech language models usually reread the whole dialogue at every turn, yet the cue fades as the history grows, most of all when it lives in the voice. We propose SOFT (Self-distillation Of Fast-weights at Test-time), which keeps this state in a small set of session weights. At each turn, the frozen model reads the full history as a teacher, and a short-window student with 0.08M to 0.13M fast weights learns to match it without labels. The student writes its replies back into the dialogue, so later teachers read a better history, and this loop lets SOFT surpass full-context decoding on the same backbone. On two backbones, SOFT improves control of emotion, prosody, and long-range preference over short- and full-context decoding under both LLM judges and human raters, and it keeps its lead when a simulated user reacts to its replies. Verbatim recall is the exception, but adding the state to full-history decoding raises exact-memory hits from 0.41 to 0.60. Our code is available at https://github.com/JensenYX/SOFT.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.25816",
+  "arxiv_url": "https://arxiv.org/abs/2612.25816v1",
+  "authors": [
+    "Yuxiang Wang",
+    "Kunyu Feng",
+    "Haoning Xu",
+    "Shengbo Cai",
+    "Yingda Shen",
+    "Liqiang Zhang",
+    "Zhizheng Wu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-17",
+  "categories": [
+    "cs.CL",
+    "cs.SD"
+  ],
+  "fetched_at": "2026-12-17T11:32:41.740552+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.25816v1",
+  "published_at": "2026-12-16T03:18:13Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "LLM",
+      "dialogue",
+      "conversation",
+      "speech"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-17"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.25816v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-17",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-17"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情感大模型"
+    ]
+  },
+  "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.25816"
+}

@@ -1,0 +1,55 @@
+{
+  "abstract": "Large language models (LLMs) now write poetry in many forms, but it is unclear how close their poems come to human-written poetry and which evaluations can tell. Classical Persian poetry makes this testable: every form follows a quantitative meter (aruz) that can be recognized automatically, whereas qualities such as freshness can only be judged by readers. We build a controlled evaluation of 2,560 poems from four LLMs across eight forms and five prompting strategies. We compare them with 1,024 classical poems on form, lexical diversity, corpus novelty, semantic similarity, and predictability, and collect ratings from human readers and an LLM judge. The gap to human poetry grows as measures move from surface-level rules to deeper qualities such as compositional surprise, and standard automated metrics may miss that gap. Generated poems introduce wording absent from the classical corpus almost as often as human poems do, yet they are far more predictable in every form, and readers rate freshness as their weakest quality. The LLM judge agrees with readers on freshness, cohesion, and naturalness, but not on overall quality, emotion, or music. We release the poems, ratings, and code at https://github.com/MelikaNobakhtian/persian-poetry-llm",
+  "abstract_zh": "",
+  "arxiv_id": "2612.26638",
+  "arxiv_url": "https://arxiv.org/abs/2612.26638v1",
+  "authors": [
+    "Melika Nobakhtian",
+    "Erfan Ahmadi",
+    "Golboo Rashidi",
+    "Mohammad Taher Pilehvar",
+    "Yadollah Yaghoobzadeh"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-17",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-17T11:32:41.741690+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.26638v1",
+  "published_at": "2026-12-16T14:22:53Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "generation"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-17"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.26638v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-17",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-17"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "情感生成",
+      "数据集/评测"
+    ]
+  },
+  "title": "Beyond Meter: Benchmarking Formal Compliance, Lexical Diversity, and Aesthetic Quality in Persian Poetry Generation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.26638"
+}

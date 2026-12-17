@@ -1,0 +1,52 @@
+{
+  "abstract": "Dance generation is a challenging yet important task, as generating dance sequences that align with music and lyrics can alleviate the complexity and difficulty of choreography. However, existing methods only consider music as a control condition, neglecting the content of the lyrics---an essential element in real-world choreography, as \\textit{motif} in dance movements often reflect the semantical and emotional resonance of the lyrics. In this work, we collect the first tri-modal dataset with music, lyrics, and dance motions, along with emotional and semantic annotations. We also propose the first dance generation framework that simultaneously considers the emotional and semantic resonance in music, lyrics, and dance, addressing two core challenges: (1) the abstract nature of lyrics, which lack direct correspondence to specific dance poses; and (2) the temporally sparse alignment between lyrics and dance, where lyrics primarily shape \\textit{motif} frames rather than the entire sequence. To tackle these challenges, we first identify motif keyframes by detecting peaks of resonance between lyrics, music, and dance, where the emotional/semantic dimensions achieve maximum alignment. These motif keyframes that reflect the highlights of the lyrics are generated first. They then guide a music-based diffusion model to synthesize a complete sequence synchronized with rhythm and beat. Both qualitative and quantitative experiments demonstrate that our method can synthesize dance sequences that conform to both lyric and music conditions.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.26953",
+  "arxiv_url": "https://arxiv.org/abs/2612.26953v1",
+  "authors": [
+    "Xinhao Cai",
+    "Minghang Zheng",
+    "Xin Jin",
+    "Song-Chun Zhu",
+    "Yang Liu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-17",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-17T11:32:41.734458+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.26953v1",
+  "published_at": "2026-12-16T16:55:07Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion",
+      "emotional",
+      "generation",
+      "dataset"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 18.0
+  },
+  "seen_dates": [
+    "2026-12-17"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.26953v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-17",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-17"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感生成",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.26953"
+}

@@ -4431,8 +4431,54 @@
         "数据集/评测"
       ],
       "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction"
+    },
+    "2612.25816": {
+      "dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "tags": [
+        "语音情感",
+        "情感大模型"
+      ],
+      "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models"
+    },
+    "2612.25920": {
+      "dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "tags": [
+        "语音情感",
+        "情感大模型",
+        "多模态情感"
+      ],
+      "title": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues"
+    },
+    "2612.26638": {
+      "dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "tags": [
+        "情感大模型",
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Beyond Meter: Benchmarking Formal Compliance, Lexical Diversity, and Aesthetic Quality in Persian Poetry Generation"
+    },
+    "2612.26953": {
+      "dates": [
+        "2026-12-17"
+      ],
+      "first_seen": "2026-12-17",
+      "tags": [
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation"
     }
   },
-  "total": 386,
-  "updated_at": "2026-12-16T15:53:28.667430+00:00"
+  "total": 390,
+  "updated_at": "2026-12-17T11:32:43.613657+00:00"
 }
