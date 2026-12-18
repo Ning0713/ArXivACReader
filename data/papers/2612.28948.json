@@ -1,0 +1,65 @@
+{
+  "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+  "abstract_zh": "",
+  "arxiv_id": "2612.28948",
+  "arxiv_url": "https://arxiv.org/abs/2612.28948v1",
+  "authors": [
+    "Shihao Xu",
+    "Mingcong Zuo",
+    "Xinying Zhang",
+    "Zhenlin Zhang",
+    "Jiani Cheng",
+    "Wenbo Wang",
+    "Weiling Chen",
+    "Yuqi Zhang",
+    "Yuting Yan",
+    "Jingwen Jin",
+    "Haiyang Geng",
+    "Dongjie Tao",
+    "Minghao Wang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-18",
+  "categories": [
+    "cs.AI",
+    "cs.HC"
+  ],
+  "fetched_at": "2026-12-18T11:05:09.654637+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.28948v1",
+  "published_at": "2026-12-17T15:38:24Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective",
+      "empathy",
+      "multimodal",
+      "large language models",
+      "LLMs",
+      "benchmark",
+      "speech"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 27.0
+  },
+  "seen_dates": [
+    "2026-12-18"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.28948v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-18",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-18"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "数据集/评测",
+      "多模态情感"
+    ]
+  },
+  "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.28948"
+}

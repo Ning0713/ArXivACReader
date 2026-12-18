@@ -4477,8 +4477,63 @@
         "数据集/评测"
       ],
       "title": "Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation"
+    },
+    "2612.27802": {
+      "dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "tags": [
+        "文本情感",
+        "情感大模型"
+      ],
+      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity"
+    },
+    "2612.28798": {
+      "dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "tags": [
+        "多模态情感",
+        "数据集/评测"
+      ],
+      "title": "AffectEdit: What Should an Affective Image Editing Metric Measure?"
+    },
+    "2612.28948": {
+      "dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "多模态情感"
+      ],
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling"
+    },
+    "2612.29034": {
+      "dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Usersonas: How Language Models Hold and Use Information About the User"
+    },
+    "2612.29280": {
+      "dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18",
+      "tags": [
+        "多模态情感",
+        "文本情感"
+      ],
+      "title": "HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis"
     }
   },
-  "total": 390,
-  "updated_at": "2026-12-17T11:32:43.613657+00:00"
+  "total": 395,
+  "updated_at": "2026-12-18T11:05:11.858139+00:00"
 }

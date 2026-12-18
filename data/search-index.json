@@ -1,6 +1,119 @@
 {
-  "generated_at": "2026-12-17T11:32:43.613657+00:00",
+  "generated_at": "2026-12-18T11:05:11.858139+00:00",
   "items": [
+    {
+      "abstract": "Multimodal sentiment analysis requires modeling not only individual language, acoustic, and visual cues, but also their interactions. Existing fusion models often compress these cues into a single representation, making it difficult to inspect whether a prediction is supported by unimodal evidence, pairwise relations, or tri-modal context. We propose HCG-MoE, a Harsanyi coalition-guided mixture-of-experts framework that treats modalities as players in a learned coalition game. HCG-MoE estimates coalition values using order-aware experts and derives an exact coalition-wise decomposition through Möbius inversion. Sign-aware dividend calibration uses coalition features and the full multimodal context to adjust each dividend's magnitude while preserving its sign. Experiments on three benchmarks demonstrate strong fine-grained sentiment classification performance while maintaining competitive results on regression and binary classification. Ablation studies validate the effectiveness of the proposed components.",
+      "abstract_zh": "",
+      "authors": [
+        "Zhe Li",
+        "Wei Liu",
+        "Yongyi Wan",
+        "Hao Yan",
+        "Yanpeng Sun",
+        "Wei Tang"
+      ],
+      "date": "2026-12-18",
+      "id": "2612.29280",
+      "tags": [
+        "多模态情感",
+        "文本情感"
+      ],
+      "title": "HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis",
+      "title_zh": "",
+      "url": "/daily/2026-12-18/#paper-2612-29280"
+    },
+    {
+      "abstract": "Post-trained language models are designed to play an assistant, but pre-trained models can play both assistant and user. After post-training, the assistant still infers who the user is, a character we call the usersona, and shapes its messages to them, so how the model takes in and uses information about the user determines how a user is treated. We trace this information from the user's words and the system prompt into the assistant's reply in open-weight models. We find that the model can describe a user one way and treat them another. For emotions, what the model is told about the user and what it infers from the user's writing lie along partly separate directions. When what the model is told conflicts with what it infers, its statements can follow one while its replies follow the other: told that a user is a child while the user writes like an adult, the model says the user is an adult when asked directly, yet often replies as if to a child. The model reads user information mostly from the user's words and the template tokens between turns. Replacing the activations at the user's words with those of a neutral conversation removes 45% to 73% of its reading of the user's warmth across models, replacing those at the template tokens removes 27% to 46%, and replacing those of the scripted assistant replies removes at most 14%. For sixteen emotions, the user's and the assistant's directions are separate but overlap when read at the same token (mean cosine 0.18 to 0.38 across models), and the emotions are arranged alike in the two roles (r = 0.59 to 0.89). Reading or steering one role's emotion can also pick up on or shift the other's emotion. Asking a model about its user is not a reliable guide to how it will treat them, and any change to how a model adapts must be checked on the behavior it is meant to change.",
+      "abstract_zh": "",
+      "authors": [
+        "Anna B. Stephenson",
+        "Ondřej Havlíček",
+        "Ivar Frisch",
+        "Raymond Douglas",
+        "Jan Kulveit"
+      ],
+      "date": "2026-12-18",
+      "id": "2612.29034",
+      "tags": [
+        "情绪识别"
+      ],
+      "title": "Usersonas: How Language Models Hold and Use Information About the User",
+      "title_zh": "",
+      "url": "/daily/2026-12-18/#paper-2612-29034"
+    },
+    {
+      "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "abstract_zh": "",
+      "authors": [
+        "Shihao Xu",
+        "Mingcong Zuo",
+        "Xinying Zhang",
+        "Zhenlin Zhang",
+        "Jiani Cheng",
+        "Wenbo Wang",
+        "Weiling Chen",
+        "Yuqi Zhang",
+        "Yuting Yan",
+        "Jingwen Jin",
+        "Haiyang Geng",
+        "Dongjie Tao",
+        "Minghao Wang"
+      ],
+      "date": "2026-12-18",
+      "id": "2612.28948",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "多模态情感"
+      ],
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "title_zh": "",
+      "url": "/daily/2026-12-18/#paper-2612-28948"
+    },
+    {
+      "abstract": "Image editors can now change the emotion an image conveys, yet it is unclear whether the metrics that score such affective edits agree with human judgments. We collect AffectEdit, 1,406 edits from five editing models, each rated by about five human raters for how well it conveys the target emotion while keeping the scene. Measured on these ratings and on two control sets, every metric we examine from the affective-editing literature favours one of two failing edits, a content swap that replaces the scene or an identity edit that changes nothing, and even a published composite that adds a scene term to its emotion term ranks replaced scenes among its best edits. We trace these errors to how the scene is measured and how the two terms are combined. A controlled comparison shows that a scene measure that compares what the two images depict must gate the emotion score rather than be added to it, and the rule holds with each of the three emotion classifiers we tried. Our training-free instance of the rule, Perceived Affective Edit Fidelity (PAEF), rejects both kinds of failing edit and agrees with human judgments better than every metric we examine from the affective-editing literature, also on a held-out wave of edits that played no part in its design. Multimodal judges agree more closely still, but at many times the cost, and most of those we probed separate content swaps less well, so PAEF suits screening edits in bulk. We will release the benchmark, the ratings and our code upon acceptance.",
+      "abstract_zh": "",
+      "authors": [
+        "Kilichbek Haydarov",
+        "Digbalay Bose",
+        "Sanjoy Chowdhury",
+        "Sayan Nag",
+        "Mohamed Elhoseiny"
+      ],
+      "date": "2026-12-18",
+      "id": "2612.28798",
+      "tags": [
+        "多模态情感",
+        "数据集/评测"
+      ],
+      "title": "AffectEdit: What Should an Affective Image Editing Metric Measure?",
+      "title_zh": "",
+      "url": "/daily/2026-12-18/#paper-2612-28798"
+    },
+    {
+      "abstract": "Using the most common emotion expression label to describe a body movement can obscure disagreement among observers. Can large language models capture this disagreement by modeling how often observers choose each emotion label? To address this question, we collected 32,399 emotion judgment labels from 180 Japanese adults across 180 acted emotion expressions and five presentation conditions. One group read scenarios alone; the other groups read movement descriptions or viewed animations, with or without a scenario providing situational context. Among human observers, situational context increased recognition of the performer's intended emotion by 4.73%, while motion animations improved recognition by 10.74% compared with textual descriptions of the motions used to express an emotion. Then, we asked 12 models to model the judgment distributions of human ratings from text, with five of them also receiving animation videos. All 12 captured variation across performances, but none matched the agreement between judgment distributions from two random halves of each observer group. Despite this gap, combining model outputs with human judgments from only three observers improved estimates of other observers' responses. These findings suggest that language models can supplement limited human data, but human validation remains essential for each target population and presentation condition.",
+      "abstract_zh": "",
+      "authors": [
+        "Huakun Liu",
+        "Xin Wei",
+        "Miao Cheng",
+        "Felix Dollack",
+        "Victor Schneider",
+        "Chien-Chung Chen",
+        "Hideaki Uchiyama",
+        "Kiyoshi Kiyokawa",
+        "Monica Perusquia-Hernandez"
+      ],
+      "date": "2026-12-18",
+      "id": "2612.27802",
+      "tags": [
+        "文本情感",
+        "情感大模型"
+      ],
+      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+      "title_zh": "",
+      "url": "/daily/2026-12-18/#paper-2612-27802"
+    },
     {
       "abstract": "Dance generation is a challenging yet important task, as generating dance sequences that align with music and lyrics can alleviate the complexity and difficulty of choreography. However, existing methods only consider music as a control condition, neglecting the content of the lyrics---an essential element in real-world choreography, as \\textit{motif} in dance movements often reflect the semantical and emotional resonance of the lyrics. In this work, we collect the first tri-modal dataset with music, lyrics, and dance motions, along with emotional and semantic annotations. We also propose the first dance generation framework that simultaneously considers the emotional and semantic resonance in music, lyrics, and dance, addressing two core challenges: (1) the abstract nature of lyrics, which lack direct correspondence to specific dance poses; and (2) the temporally sparse alignment between lyrics and dance, where lyrics primarily shape \\textit{motif} frames rather than the entire sequence. To tackle these challenges, we first identify motif keyframes by detecting peaks of resonance between lyrics, music, and dance, where the emotional/semantic dimensions achieve maximum alignment. These motif keyframes that reflect the highlights of the lyrics are generated first. They then guide a music-based diffusion model to synthesize a complete sequence synchronized with rhythm and beat. Both qualitative and quantitative experiments demonstrate that our method can synthesize dance sequences that conform to both lyric and music conditions.",
       "abstract_zh": "",
