@@ -1,0 +1,54 @@
+{
+  "abstract": "Large language models (LLMs) are increasingly used in reflective and mental-health-adjacent applications, including systems that externalize internal voices or simulate psychologically meaningful inner parts [1]-[4]. However, it remains unclear to what extent current LLMs can produce utterances that humans perceive as faithful to psychologically grounded inner-part constructs. To address this gap, we investigated LLM-generated utterances intended to represent three IFS part categories---Manager, Firefighter, and Exile---and the Self [5], [6]. We derived role descriptions for these constructs from prior IFS literature and prompted four LLMs (GPT-5.2, Claude Sonnet 4.5, Gemini 3 Pro Preview, and DeepSeek V3.2) to generate short first-person utterances for two everyday affective scenarios. We then conducted a user study in which 85 participants selected which LLM-generated utterance they perceived as best fitting the target inner part, with an additional \"none fits\" option. Our evaluation focused on perceived role fidelity rather than therapeutic effectiveness. Across the evaluated utterance set, GPT-generated utterances received the highest overall selection rate, whereas Claude-generated utterances were selected most often for the Self. The Exile showed the highest none-fit rate, suggesting that some inner-part utterances may be harder to generate convincingly or harder for participants to recognize than others. We discuss implications for affective computing, psychologically grounded LLM evaluation, and the ethical boundaries of using LLMs for self-reflection support.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.30717",
+  "arxiv_url": "https://arxiv.org/abs/2612.30717v1",
+  "authors": [
+    "Adrian Ryser",
+    "Tim Schlippe"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-21",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.HC"
+  ],
+  "fetched_at": "2026-12-21T12:49:42.870778+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.30717v1",
+  "published_at": "2026-11-04T23:26:33Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective computing",
+      "affective",
+      "large language models",
+      "LLM",
+      "LLMs"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 43.0
+  },
+  "seen_dates": [
+    "2026-12-21"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.30717v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-21",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-21"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "心理状态/福祉",
+      "数据集/评测"
+    ]
+  },
+  "title": "Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.30717"
+}

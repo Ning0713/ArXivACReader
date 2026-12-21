@@ -4532,8 +4532,54 @@
         "文本情感"
       ],
       "title": "HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis"
+    },
+    "2612.29940": {
+      "dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "鲁棒性/偏差"
+      ],
+      "title": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions"
+    },
+    "2612.30089": {
+      "dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents"
+    },
+    "2612.30717": {
+      "dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances"
+    },
+    "2612.30756": {
+      "dates": [
+        "2026-12-21"
+      ],
+      "first_seen": "2026-12-21",
+      "tags": [
+        "情感大模型",
+        "文本情感",
+        "情感生成"
+      ],
+      "title": "SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment"
     }
   },
-  "total": 395,
-  "updated_at": "2026-12-18T11:05:11.858139+00:00"
+  "total": 399,
+  "updated_at": "2026-12-21T12:49:45.319583+00:00"
 }

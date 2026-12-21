@@ -1,6 +1,82 @@
 {
-  "generated_at": "2026-12-18T11:05:11.858139+00:00",
+  "generated_at": "2026-12-21T12:49:45.319583+00:00",
   "items": [
+    {
+      "abstract": "The advancement of Natural Language Processing (NLP), driven by Large Language Models (LLMs), has enabled real-world applications but raises ethical and legal concerns regarding personal data pro- tection, exposure of sensitive information, and transparency in data handling. Addressing these issues is essential for developing trustwor- thy AI systems. In this work, we investigate Named Entity Recognition (NER) for privacy-preserving training of LLMs. We propose a framework that uses NER to anonymize sensitive information, including personal identities, locations, and organizations, applicable to tasks such as recruitment, text classification, sentiment analysis, and text generation. Our evaluation on two LLMs, eight anonymization tech- niques, and seven datasets shows that privacy-preserving methods protect user data while maintaining competitive per- formance. These results highlight NER-based anonymization as a scalable solution for privacy-aware NLP pipelines. As a case study, we integrate the method into a bias-aware CV analysis tool for fair recruitment. The system leverages Privacy and Bias- aware LLMs (PBa-LLM) to detect and mitigate bias while ensuring anonymization of personal data. Overall, our findings contribute to trustworthy, fair, and privacy-aware AI systems in sensitive domains.",
+      "abstract_zh": "",
+      "authors": [
+        "Gonzalo Mancera",
+        "Daniel DeAlcala",
+        "Julian Fierrez",
+        "Ruben Tolosana",
+        "Francisco Jurado",
+        "Alvaro Ortigosa",
+        "Aythami Morales"
+      ],
+      "date": "2026-12-21",
+      "id": "2612.30756",
+      "tags": [
+        "情感大模型",
+        "文本情感",
+        "情感生成"
+      ],
+      "title": "SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment",
+      "title_zh": "",
+      "url": "/daily/2026-12-21/#paper-2612-30756"
+    },
+    {
+      "abstract": "Large language models (LLMs) are increasingly used in reflective and mental-health-adjacent applications, including systems that externalize internal voices or simulate psychologically meaningful inner parts [1]-[4]. However, it remains unclear to what extent current LLMs can produce utterances that humans perceive as faithful to psychologically grounded inner-part constructs. To address this gap, we investigated LLM-generated utterances intended to represent three IFS part categories---Manager, Firefighter, and Exile---and the Self [5], [6]. We derived role descriptions for these constructs from prior IFS literature and prompted four LLMs (GPT-5.2, Claude Sonnet 4.5, Gemini 3 Pro Preview, and DeepSeek V3.2) to generate short first-person utterances for two everyday affective scenarios. We then conducted a user study in which 85 participants selected which LLM-generated utterance they perceived as best fitting the target inner part, with an additional \"none fits\" option. Our evaluation focused on perceived role fidelity rather than therapeutic effectiveness. Across the evaluated utterance set, GPT-generated utterances received the highest overall selection rate, whereas Claude-generated utterances were selected most often for the Self. The Exile showed the highest none-fit rate, suggesting that some inner-part utterances may be harder to generate convincingly or harder for participants to recognize than others. We discuss implications for affective computing, psychologically grounded LLM evaluation, and the ethical boundaries of using LLMs for self-reflection support.",
+      "abstract_zh": "",
+      "authors": [
+        "Adrian Ryser",
+        "Tim Schlippe"
+      ],
+      "date": "2026-12-21",
+      "id": "2612.30717",
+      "tags": [
+        "情感大模型",
+        "心理状态/福祉",
+        "数据集/评测"
+      ],
+      "title": "Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances",
+      "title_zh": "",
+      "url": "/daily/2026-12-21/#paper-2612-30717"
+    },
+    {
+      "abstract": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cross-time representation. We introduce AffectLedger, a host-modular memory layer that separates persistent evidence preservation from access-time longitudinal context construction. At write time, it retains source-grounded local affective observations in an append-only Ledger. At memory access, it first assembles relevant observations into a bounded historical evidence sequence, then reconstructs compact, evidence-linked claims that make their supported cross-time relationships explicit. These claims supplement the existing memory Host's context without modifying its native memory procedures. Across five heterogeneous Hosts and two CloneMem history scales, AffectLedger improves accuracy in all ten comparisons (+3.10--13.98 percentage points). Controlled studies show that assembled evidence contributes utility before reconstruction, while relation-aware reconstruction produces shorter supplements with accuracy comparable to generic reconstruction. Compared with a persistent-account-plus-raw design, AffectLedger matches accuracy at 100k using 92.3% fewer added downstream tokens, with an accuracy--context trade-off at 500k. Additional benchmarks show task-dependent benefits in integrating and updating distributed histories. These findings highlight the complementary utility of constructing explicit longitudinal context from revisitable evidence.",
+      "abstract_zh": "",
+      "authors": [
+        "Rui Zhang"
+      ],
+      "date": "2026-12-21",
+      "id": "2612.30089",
+      "tags": [
+        "情感大模型"
+      ],
+      "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+      "title_zh": "",
+      "url": "/daily/2026-12-21/#paper-2612-30089"
+    },
+    {
+      "abstract": "In multimodal fusion, a modality's marginal contribution can depend on the combination of modalities already present, which defines its context. Viewing fusion as a vector-valued set function over modality subsets shows that this context dependence is equivalent to interactions of order two or higher. We therefore develop a formulation of multimodal fusion on the Boolean lattice of modality subsets, capturing global higher-order interactions by structuring local context dependence. Building on this formulation, we introduce LatFuse, which constructs fused representations for each subset of modalities in a bottom-up manner on the Boolean lattice, using single-modality extensions as reusable units for fusion. Across four benchmarks comprising three or four modalities and spanning multiomics classification, sentiment analysis, and semantic segmentation, LatFuse outperforms the strongest baselines on all task metrics. By constructing every subset state, LatFuse can infer directly on sublattices and is more robust than the baselines under most missing-modality conditions. On synthetic tasks, LatFuse largely recovers the known interaction orders, supporting analysis of higher-order interactions.",
+      "abstract_zh": "",
+      "authors": [
+        "Yiwei Qu",
+        "Lingqi Zhang",
+        "Xiaorou Zheng",
+        "Shoubin Dong"
+      ],
+      "date": "2026-12-21",
+      "id": "2612.29940",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "鲁棒性/偏差"
+      ],
+      "title": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions",
+      "title_zh": "",
+      "url": "/daily/2026-12-21/#paper-2612-29940"
+    },
     {
       "abstract": "Multimodal sentiment analysis requires modeling not only individual language, acoustic, and visual cues, but also their interactions. Existing fusion models often compress these cues into a single representation, making it difficult to inspect whether a prediction is supported by unimodal evidence, pairwise relations, or tri-modal context. We propose HCG-MoE, a Harsanyi coalition-guided mixture-of-experts framework that treats modalities as players in a learned coalition game. HCG-MoE estimates coalition values using order-aware experts and derives an exact coalition-wise decomposition through Möbius inversion. Sign-aware dividend calibration uses coalition features and the full multimodal context to adjust each dividend's magnitude while preserving its sign. Experiments on three benchmarks demonstrate strong fine-grained sentiment classification performance while maintaining competitive results on regression and binary classification. Ablation studies validate the effectiveness of the proposed components.",
       "abstract_zh": "",

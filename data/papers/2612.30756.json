@@ -1,0 +1,59 @@
+{
+  "abstract": "The advancement of Natural Language Processing (NLP), driven by Large Language Models (LLMs), has enabled real-world applications but raises ethical and legal concerns regarding personal data pro- tection, exposure of sensitive information, and transparency in data handling. Addressing these issues is essential for developing trustwor- thy AI systems. In this work, we investigate Named Entity Recognition (NER) for privacy-preserving training of LLMs. We propose a framework that uses NER to anonymize sensitive information, including personal identities, locations, and organizations, applicable to tasks such as recruitment, text classification, sentiment analysis, and text generation. Our evaluation on two LLMs, eight anonymization tech- niques, and seven datasets shows that privacy-preserving methods protect user data while maintaining competitive per- formance. These results highlight NER-based anonymization as a scalable solution for privacy-aware NLP pipelines. As a case study, we integrate the method into a bias-aware CV analysis tool for fair recruitment. The system leverages Privacy and Bias- aware LLMs (PBa-LLM) to detect and mitigate bias while ensuring anonymization of personal data. Overall, our findings contribute to trustworthy, fair, and privacy-aware AI systems in sensitive domains.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.30756",
+  "arxiv_url": "https://arxiv.org/abs/2612.30756v1",
+  "authors": [
+    "Gonzalo Mancera",
+    "Daniel DeAlcala",
+    "Julian Fierrez",
+    "Ruben Tolosana",
+    "Francisco Jurado",
+    "Alvaro Ortigosa",
+    "Aythami Morales"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-21",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-21T12:49:42.871084+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.30756v1",
+  "published_at": "2026-11-04T09:26:37Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "sentiment analysis",
+      "large language models",
+      "LLM",
+      "LLMs",
+      "recognition",
+      "classification",
+      "generation"
+    ],
+    "reasons": [
+      "明确的情感计算任务"
+    ],
+    "score": 46.0
+  },
+  "seen_dates": [
+    "2026-12-21"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.30756v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-21",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-21"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "文本情感",
+      "情感生成"
+    ]
+  },
+  "title": "SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.30756"
+}

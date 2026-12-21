@@ -1,0 +1,46 @@
+{
+  "abstract": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cross-time representation. We introduce AffectLedger, a host-modular memory layer that separates persistent evidence preservation from access-time longitudinal context construction. At write time, it retains source-grounded local affective observations in an append-only Ledger. At memory access, it first assembles relevant observations into a bounded historical evidence sequence, then reconstructs compact, evidence-linked claims that make their supported cross-time relationships explicit. These claims supplement the existing memory Host's context without modifying its native memory procedures. Across five heterogeneous Hosts and two CloneMem history scales, AffectLedger improves accuracy in all ten comparisons (+3.10--13.98 percentage points). Controlled studies show that assembled evidence contributes utility before reconstruction, while relation-aware reconstruction produces shorter supplements with accuracy comparable to generic reconstruction. Compared with a persistent-account-plus-raw design, AffectLedger matches accuracy at 100k using 92.3% fewer added downstream tokens, with an accuracy--context trade-off at 500k. Additional benchmarks show task-dependent benefits in integrating and updating distributed histories. These findings highlight the complementary utility of constructing explicit longitudinal context from revisitable evidence.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.30089",
+  "arxiv_url": "https://arxiv.org/abs/2612.30089v1",
+  "authors": [
+    "Rui Zhang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-21",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-21T12:49:42.863480+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.30089v1",
+  "published_at": "2026-12-18T05:41:52Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "affective",
+      "LLM",
+      "reasoning"
+    ],
+    "reasons": [
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 12.0
+  },
+  "seen_dates": [
+    "2026-12-21"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.30089v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-21",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-21"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": []
+  },
+  "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.30089"
+}
