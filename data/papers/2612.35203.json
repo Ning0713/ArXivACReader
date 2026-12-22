@@ -1,0 +1,52 @@
+{
+  "abstract": "This paper proposes a novel approach of concept-based explainability for auditory artificial intelligence systems.Unlike conventional methods, our approach provides human-interpretable explanations by identifying explicit voice attributes that are both intuitive prosodic cues and also visually apparent in spectrograms. We demonstrate that our approach achieves definitive results. This interpretable framework offers actionable insights into model-latent decision making processes and can be extended to various speech processing tasks, help debug the system, enhancing transparency and fostering trust in automated systems.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.35203",
+  "arxiv_url": "https://arxiv.org/abs/2612.35203v1",
+  "authors": [
+    "Eran Kaufman",
+    "Leead Gotlieb",
+    "Riva Shalom"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-22",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-22T12:31:25.382106+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.35203v1",
+  "published_at": "2026-12-21T16:54:57Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion detection",
+      "emotion",
+      "detection",
+      "speech",
+      "audio"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 43.0
+  },
+  "seen_dates": [
+    "2026-12-22"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.35203v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-22",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-22"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情绪识别"
+    ]
+  },
+  "title": "Utilizing Explainable AI Concepts for Audio Emotion detection",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.35203"
+}

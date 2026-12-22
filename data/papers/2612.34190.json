@@ -1,0 +1,59 @@
+{
+  "abstract": "Multi-label Emotion Recognition in Conversation aims to identify multiple emotions expressed in each utterance within a conversation. Existing methods usually treat each emotion as an independent prediction target, paying limited attention to explicit correlations among distinct emotion categories and thus limiting their ability to capture fine-grained relationships in complex multi-emotion expressions. To address this limitation, we propose CEPL, a framework in which each emotion is formulated as a distinct prototype and each utterance representation is aligned with the prototypes of the emotions it expresses. To further address the insufficient modeling of correlations among co-occurring emotions, CEPL dynamically estimates emotion correlations from inner-batch co-occurrence patterns and uses them to guide prototype updating. Experimental results on M3ED, IEMOCAP, and MELD show that CEPL surpasses strong methods, achieving at least average improvements of 2.8% in Macro-F1 and 2.3% in Weighted-F1.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.34190",
+  "arxiv_url": "https://arxiv.org/abs/2612.34190v1",
+  "authors": [
+    "Xinzheng Wang",
+    "Dongsheng Hong",
+    "Chao Che",
+    "Yizhe Yang",
+    "Zexian Yang",
+    "Xiangwen Liao"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-22",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-22T12:31:25.378396+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.34190v1",
+  "published_at": "2026-12-21T07:23:52Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "IEMOCAP",
+      "MELD",
+      "emotion",
+      "emotions",
+      "recognition",
+      "prediction",
+      "conversation"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 89.0
+  },
+  "seen_dates": [
+    "2026-12-22"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.34190v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-22",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-22"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情绪识别",
+    "secondary": [
+      "语音情感"
+    ]
+  },
+  "title": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.34190"
+}

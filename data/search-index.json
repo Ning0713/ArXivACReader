@@ -1,6 +1,152 @@
 {
-  "generated_at": "2026-12-21T12:49:45.319583+00:00",
+  "generated_at": "2026-12-22T12:31:30.733191+00:00",
   "items": [
+    {
+      "abstract": "This paper proposes a novel approach of concept-based explainability for auditory artificial intelligence systems.Unlike conventional methods, our approach provides human-interpretable explanations by identifying explicit voice attributes that are both intuitive prosodic cues and also visually apparent in spectrograms. We demonstrate that our approach achieves definitive results. This interpretable framework offers actionable insights into model-latent decision making processes and can be extended to various speech processing tasks, help debug the system, enhancing transparency and fostering trust in automated systems.",
+      "abstract_zh": "",
+      "authors": [
+        "Eran Kaufman",
+        "Leead Gotlieb",
+        "Riva Shalom"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.35203",
+      "tags": [
+        "语音情感",
+        "情绪识别"
+      ],
+      "title": "Utilizing Explainable AI Concepts for Audio Emotion detection",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-35203"
+    },
+    {
+      "abstract": "FER models for affective human--robot interaction (HRI) are typically large, resolution-hungry, and demographically unaudited. We answer affirmatively with EmoGraphNet. Its building blocks are a landmark-graph GATv2 backbone, dataset bias metrics (ENS, SEI, Cramér's $V$, Ducher's $Z$), and group-balanced resampling, each build on prior work; our contribution is their \\emph{integration} into one deployable system that closes the measure$\\rightarrow$mitigate loop, and the experimental finding that this integration improves fairness and accuracy \\emph{together}. A face becomes a 68-node Delaunay landmark graph processed by GATv2 blocks and a multi-scale fusion readout; at \\textbf{0.19}--\\textbf{0.73}\\,M parameters and \\textbf{37.7}\\,M FLOPs it runs end-to-end in \\textbf{12}--\\textbf{16}\\,ms ($>$60\\,fps), an $8$--$230\\times$ parameter reduction over CNN/Transformer baselines. A demographic bias audit is embedded in training and reported as a per-group reliability artifact. Feeding it back into an intersectional group-balanced sampler is our key result: on FERPlus (EmoGraphNet-L, reweighting exponent $\\alpha{=}0.25$) overall accuracy \\emph{rises} from \\textbf{72.12}\\% to \\textbf{74.39}\\% while the apparent-age accuracy gap is halved (\\textbf{21.98}$\\rightarrow$\\textbf{10.78} points) and apparent gender reaches near-parity, gaining accuracy and fairness together, at a measured cost in macro (balanced) accuracy (\\textbf{64.22}$\\rightarrow$\\textbf{58.95}\\%). The deployed class-balanced model attains \\textbf{57.5}\\%, \\textbf{71.9}\\%, and \\textbf{58.1}\\% overall accuracy on FER2013, FERPlus, and AffectNet-7, and is integrated in an affective robotic-arm case study a complete, auditable, fairness-aware affective HRI system. The code is available at https://github.com/Alamnoor/EmoGraphNet",
+      "abstract_zh": "",
+      "authors": [
+        "Alam Noor",
+        "Mohamed Daoudi",
+        "Muhammad Ali Farooq"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.34701",
+      "tags": [
+        "鲁棒性/偏差",
+        "面部表情",
+        "数据集/评测"
+      ],
+      "title": "Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-34701"
+    },
+    {
+      "abstract": "Electroencephalography (EEG) and eye-tracking signals provide complementary information for emotion recognition, and effective cross-modal interaction can improve recognition performance. However, inter-subject distribution shifts and modality heterogeneity make such interactions vulnerable to irrelevant feature variations and mismatches in emotional semantics. Existing alignment methods mainly reduce overall inter-subject distribution discrepancies, but often fail to preserve the discriminative structure of emotion categories while establishing instance-level correspondences between heterogeneous modalities. This limits the effective use of cross-modal complementarity. To address these challenges, this paper proposes the Prototype Alignment and Multimodal Interaction Network (PAMI-Net) for cross-subject multimodal emotion recognition. PAMI-Net integrates domain-level distribution alignment, class-conditional prototype alignment, and bidirectional cross-modal instance matching based on synchronized EEG-eye pairs. These mechanisms reduce inter-subject discrepancies, preserve category discriminability, and establish instance-level correspondences between modalities. In addition, a low-rank cross-modal interaction module captures multiplicative relationships between modalities, enabling efficient fusion of complementary features while retaining modality-specific information. Experiments on SEED, SEED-IV, and SEED-V demonstrate that PAMI-Net achieves average accuracies of 93.91%, 89.85%, and 87.55%, respectively, under the mixed-session protocol. Under the per-session protocol, it achieves the highest average accuracy in all nine dataset-session combinations. These results demonstrate the effectiveness of the proposed alignment and fusion mechanisms.",
+      "abstract_zh": "",
+      "authors": [
+        "Yi Zheng",
+        "Guixing Fu",
+        "Jiaqi Wang",
+        "Pengbo Qiao",
+        "Lingfei He",
+        "Jiong Zhang",
+        "Junhai Xu",
+        "Mengting Liu"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.34568",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "生理信号"
+      ],
+      "title": "PAMI-Net: Prototype Alignment and Multimodal Interaction for Cross-Subject EEG--Eye Emotion Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-34568"
+    },
+    {
+      "abstract": "Multi-label Emotion Recognition in Conversation aims to identify multiple emotions expressed in each utterance within a conversation. Existing methods usually treat each emotion as an independent prediction target, paying limited attention to explicit correlations among distinct emotion categories and thus limiting their ability to capture fine-grained relationships in complex multi-emotion expressions. To address this limitation, we propose CEPL, a framework in which each emotion is formulated as a distinct prototype and each utterance representation is aligned with the prototypes of the emotions it expresses. To further address the insufficient modeling of correlations among co-occurring emotions, CEPL dynamically estimates emotion correlations from inner-batch co-occurrence patterns and uses them to guide prototype updating. Experimental results on M3ED, IEMOCAP, and MELD show that CEPL surpasses strong methods, achieving at least average improvements of 2.8% in Macro-F1 and 2.3% in Weighted-F1.",
+      "abstract_zh": "",
+      "authors": [
+        "Xinzheng Wang",
+        "Dongsheng Hong",
+        "Chao Che",
+        "Yizhe Yang",
+        "Zexian Yang",
+        "Xiangwen Liao"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.34190",
+      "tags": [
+        "情绪识别",
+        "语音情感"
+      ],
+      "title": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-34190"
+    },
+    {
+      "abstract": "Hausa social-media text often mixes Hausa with English, yet it is unclear whether sentiment classifiers benefit from code-mixed training data once the amount of data is held constant. We study this question on AfriSenti-Hausa with three XLM-R-family encoders. We first show that a common dictionary-based code-mix heuristic is invalid on this data: it labels 76% of training tweets as code-mixed, mostly because of the \\texttt{@user} placeholder and Hausa words that are spelled like English words, and it agrees with two independent token-level language-identification methods at chance level ($\\kappa{=}0.59$). With a validated labeler (about 8% code-mixed; 0.95 precision against human annotation) and train/dev preprocessing matched to the official test set, we compare monolingual, code-mixed and combined training sets of equal size and class balance. Composition has little overall effect at matched volume ($|\\Delta|\\le1.3$ F1 with our labeler, up to 1.7 with an independent one). For XLM-R-base, the encoder without African-language adaptation, code-mixed training raises F1 on code-mixed test tweets by 10.6 points at 756 training tweets. This gain survives Holm correction, replicates with an independent GlotLID-based labeler (+8.1) and against a strictly monolingual pool (+11.0), and is not explained by class balance, tweet length, English-dominant tweets or near-duplicates of training tweets. For the African- and Hausa-adapted encoders the gain is about 3 to 5 points and not robust. At full training size a smaller gain remains for XLM-R-base (+4.1, borderline) and none for the adapted models. Volume dominates composition: using the full training set adds 8 to 15 F1 points.",
+      "abstract_zh": "",
+      "authors": [
+        "Amina Abubakar Imam",
+        "Abdulhamid Abubakar",
+        "Abubakar Auwal Khalid",
+        "Lukman Jibril Aliyu",
+        "Ismail Ismail Tijjani",
+        "Shamsuddeen Hassan Muhammad"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.33377",
+      "tags": [
+        "鲁棒性/偏差"
+      ],
+      "title": "Does Code-Mixed Training Data Help? A Size-Matched Study of Hausa Sentiment Classification",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-33377"
+    },
+    {
+      "abstract": "Understanding human emotions requires leveraging historical context and continuously updating emotional interpretations as new observations arrive. However, existing multimodal emotion benchmarks predominantly focus on short video clips and typically adopt offline settings, where complete video segments are available before inference. These settings do not adequately assess models' ability to leverage historical context and track emotional changes as multimodal information progressively unfolds. To address these gaps, we introduce: (1) StreamEmo dataset, the largest multimodal streaming emotion understanding dataset to date, built upon six existing datasets and comprising 131,830 question-answer pairs; (2) StreamEmo benchmark, which encompasses five task categories (emotion recognition, emotion transition, emotion trajectory, cause explanation, and future response prediction), extending emotion evaluation from the recognition of local emotional states to continuous understanding, dynamic tracking, and anticipation of subsequent developments in streaming scenarios; (3) MSEmo, a multimodal streaming emotion understanding model comprising two core modules: AU-ViT, which compresses visual inputs using temporal information from facial action units; and the Speaker-State Memory Adapter (SSMA), which models speaker states and retrieves historical information to support streaming emotion understanding and prediction. Experiments show that streaming emotion understanding remains challenging for existing models, while MSEmo achieves state-of-the-art overall performance on StreamEmo.",
+      "abstract_zh": "",
+      "authors": [
+        "Haoteng Gu",
+        "Zhaoyan Pan",
+        "Xiangdong Li",
+        "Wenbo Hu",
+        "Luanbo Wan",
+        "Wei Zhang"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.33139",
+      "tags": [
+        "数据集/评测",
+        "多模态情感",
+        "情绪识别"
+      ],
+      "title": "StreamEmo: A Benchmark for Multimodal Streaming Emotion Understanding",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-33139"
+    },
+    {
+      "abstract": "Micro-gestures (MGs) are essential for decoding subtle emotional cues. MG semantics are largely embedded in their evolution. Despite recent advances in large Vision-Language Models (VLMs), their applications to MG analysis are predominantly confined to coarse action recognition. Without tailored benchmarks, it remains unclear whether VLMs can understand fine-grained MG evolution. To address this gap, we introduce SMG-QA, a benchmark specifically designed to evaluate fine-grained MG evolution understanding with VLMs. SMG-QA includes a dataset, SMG 2.0, which decomposes each MG into seven semantic dimensions that jointly specify its complete motion process, covering both macro-level motion attributes and micro-level hand details. SMG-QA contains 14,220 question-answer pairs and 3,365 single-choice questions, supporting both instruction-based fine-tuning and systematic evaluation. To enhance VLMs' sensitivity, we propose a SpatioTemporal Dynamic Cue-Guided fine-tuning framework that injects skeleton-derived motion intensity cues into visual tokens, guiding the model toward informative body regions and temporal changes, and also examine how each semantic dimension responds to dynamic cues. Extensive experiments on representative VLMs show that current models still struggle with fine-grained MG evolution understanding, while fine-tuning with SMG-QA and the proposed cue-guided framework improves overall performance. Source code and the dataset will be made available.",
+      "abstract_zh": "",
+      "authors": [
+        "Jinsheng Wei",
+        "Zhaodi Xu",
+        "Haoyu Chen",
+        "Yante Li",
+        "Jialiang Sun",
+        "Guanming Lu",
+        "Guoying Zhao"
+      ],
+      "date": "2026-12-22",
+      "id": "2612.32039",
+      "tags": [
+        "数据集/评测",
+        "情感大模型"
+      ],
+      "title": "SMG-QA: A Benchmark for Fine-Grained Micro-Gesture Evolution Understanding with Large Vision-Language Models",
+      "title_zh": "",
+      "url": "/daily/2026-12-22/#paper-2612-32039"
+    },
     {
       "abstract": "The advancement of Natural Language Processing (NLP), driven by Large Language Models (LLMs), has enabled real-world applications but raises ethical and legal concerns regarding personal data pro- tection, exposure of sensitive information, and transparency in data handling. Addressing these issues is essential for developing trustwor- thy AI systems. In this work, we investigate Named Entity Recognition (NER) for privacy-preserving training of LLMs. We propose a framework that uses NER to anonymize sensitive information, including personal identities, locations, and organizations, applicable to tasks such as recruitment, text classification, sentiment analysis, and text generation. Our evaluation on two LLMs, eight anonymization tech- niques, and seven datasets shows that privacy-preserving methods protect user data while maintaining competitive per- formance. These results highlight NER-based anonymization as a scalable solution for privacy-aware NLP pipelines. As a case study, we integrate the method into a bias-aware CV analysis tool for fair recruitment. The system leverages Privacy and Bias- aware LLMs (PBa-LLM) to detect and mitigate bias while ensuring anonymization of personal data. Overall, our findings contribute to trustworthy, fair, and privacy-aware AI systems in sensitive domains.",
       "abstract_zh": "",
