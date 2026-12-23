@@ -1,0 +1,60 @@
+{
+  "abstract": "Affective Image Manipulation (AIM) edits images to evoke intended emotions, yet existing methods typically assume a user-specified target emotion and do not explicitly require semantic and appearance edits to be coordinated. We introduce Unified Affective Image Manipulation (U-AIM), which follows a user-specified target emotion or recommends one, coordinates semantic and appearance edits toward it, and explicitly models emotion enhancement and migration. As general-purpose models tend to over-rely on existing visual cues when planning, we construct dedicated supervision for coordinated planning and execution. We propose Heterogeneous Coordinated Retrieval Augmentation (HCRA), which integrates emotion knowledge from affective image data with real editing experience from retouching data, retrieving evidence conditioned on the textual source state and emotional intent to jointly construct semantic and appearance instructions. With HCRA, we build UAIM-14K for training and UAIMBench for evaluating planning and end-to-end editing under inferred and user-specified emotional intents. We further develop EmoWeave, a unified multimodal model trained in two decoupled stages for planning and execution. Experiments on UAIMBench show that EmoWeave outperforms the evaluated unified multimodal baselines and applicable AIM methods in planning quality and end-to-end editing. Code and data will be released.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.36588",
+  "arxiv_url": "https://arxiv.org/abs/2612.36588v1",
+  "authors": [
+    "Wen Yin",
+    "Zhan Lu",
+    "Jiajun Tang",
+    "Tao He",
+    "Zheng Lian",
+    "Binghao Ren",
+    "Jinwei Chen",
+    "Qingnan Fan"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-23",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-23T12:06:45.151233+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.36588v1",
+  "published_at": "2026-12-22T09:02:03Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion aware",
+      "emotion",
+      "emotions",
+      "emotional",
+      "affective",
+      "multimodal",
+      "generation"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 58.0
+  },
+  "seen_dates": [
+    "2026-12-23"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.36588v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-23",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-23"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "文本情感",
+      "情感生成"
+    ]
+  },
+  "title": "EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.36588"
+}

@@ -1,0 +1,64 @@
+{
+  "abstract": "Micro-expression recognition (MER) requires resolving subtle facial dynamics that are difficult for general-purpose multimodal large language models (MLLMs) to infer directly from onset-apex images, while existing large-model-based methods typically require domain-specific training or adaptation. In this paper, we propose FlowReasoning, a motion-to-language framework for MER with frozen large language models (LLMs). FlowReasoning estimates and compensates for dominant global displacement, encodes onset-apex optical flow as structured region-level motion evidence, and incorporates Facial Action Coding System (FACS)-guided reasoning for emotion prediction and motion-referenced explanations. Under the MEGC2019 Composite Database Evaluation protocol, FlowReasoning achieves 80.13% UF1 and 79.96% UAR on the composite 3DB benchmark. It consistently outperforms direct visual prompting across SMIC, CASME II, and SAMM, and exceeds the fine-tuned MELLM by 11.82/9.74 points in UF1/UAR on CASME II and 23.45/19.22 points on SAMM. FlowReasoning also achieves competitive performance relative to several supervised expert models, and evaluations across multiple LLM backends further support its applicability without MER-specific LLM parameter updates.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.36221",
+  "arxiv_url": "https://arxiv.org/abs/2612.36221v1",
+  "authors": [
+    "Minghui Zhang",
+    "Jing He",
+    "Tingting Li",
+    "Shaowen Yao",
+    "Renyang Liu"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-23",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-23T12:06:45.149507+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.36221v1",
+  "published_at": "2026-12-22T03:43:50Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion prediction",
+      "micro expression",
+      "emotion",
+      "multimodal",
+      "large language models",
+      "MLLMs",
+      "LLM",
+      "LLMs",
+      "recognition",
+      "prediction",
+      "reasoning",
+      "benchmark"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 89.0
+  },
+  "seen_dates": [
+    "2026-12-23"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.36221v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-23",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-23"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "数据集/评测",
+      "多模态情感"
+    ]
+  },
+  "title": "FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.36221"
+}

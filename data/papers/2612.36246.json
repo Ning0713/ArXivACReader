@@ -1,0 +1,59 @@
+{
+  "abstract": "Emotional support enables systems to understand and respond appropriately to human emotions in applications such as psychological counseling and role-playing. However, existing evaluations of large language models (LLMs) remain confined to static dialogues or track only surface emotional valence, failing to capture how relationships evolve over long-term interactions. To address this limitation, we introduce a trajectory-based evaluation paradigm centered on the working alliance: emotional bond (B) and task collaboration (C). Specifically, we propose RelTrajEval to evaluate working-alliance formation, rupture, and repair across multi-turn dialogues. Based on this framework, we define five sets of trajectory metrics covering baseline level, velocity, centroid, recovery deficit, and survival recovery. We also develop an ODE-based early trajectory forecasting model that generalizes to unseen supporters. Evaluations across 11 models, 112 scenarios, and 1,232 multi-turn dialogues reveal systematic failures invisible to affect metrics and pronounced cross-client drift in valence scores. Overall, our results show that RelTrajEval characterizes long-term relational evolution and provides greater ranking stability than valence-based evaluation.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.36246",
+  "arxiv_url": "https://arxiv.org/abs/2612.36246v1",
+  "authors": [
+    "Haobo Liang",
+    "Wencan Zhang",
+    "Changsheng Ma",
+    "Mingwen Zhang",
+    "Yihao Qin",
+    "Yongfeng Tao",
+    "Kun Qiao",
+    "Minqiang Yang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-23",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-23T12:06:45.158249+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.36246v1",
+  "published_at": "2026-12-22T04:19:40Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional support",
+      "emotions",
+      "emotional",
+      "emotional valence",
+      "large language models",
+      "LLMs"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 52.0
+  },
+  "seen_dates": [
+    "2026-12-23"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.36246v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-23",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-23"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "共情交互",
+      "数据集/评测"
+    ]
+  },
+  "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.36246"
+}

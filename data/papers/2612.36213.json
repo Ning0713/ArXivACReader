@@ -1,0 +1,55 @@
+{
+  "abstract": "Evaluating the emotional support capabilities of large language models (LLMs) requires realistic, sustained interactions. However, existing benchmarks primarily rely on short dialogues, often limited to fewer than ten turns. Such brief interactions make it difficult to capture the complexity of real-world emotional support. To address this gap, we introduce EmoLongBench, a dynamic benchmark for evaluating long-horizon emotional support through multi-turn interactions. Our contributions are threefold: (1) We establish a benchmark supporting up to 120 turns per session, enabling systematic evaluation of LLMs' contextual understanding and sustained emotional support capabilities. (2) We develop a profile-grounded user simulator that maintains persona consistency, enables gradual disclosure, and dynamically updates user states in response to supporter behavior. (3) Extensive experiments reveal that most evaluated models provide less person-centered support as conversations progress, with substantial differences in their ability to sustain engagement and adapt to user feedback. Code is available at https://github.com/DZP-Intelligence/EmoLongBench.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.36213",
+  "arxiv_url": "https://arxiv.org/abs/2612.36213v1",
+  "authors": [
+    "Yuxiang Chu",
+    "Ziheng Li",
+    "Mengxi Xiao",
+    "Yu Song",
+    "Erjun Xiao"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-23",
+  "categories": [
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-23T12:06:45.158010+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.36213v1",
+  "published_at": "2026-12-22T03:35:24Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotional support",
+      "emotional",
+      "large language models",
+      "LLMs",
+      "benchmark"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 43.0
+  },
+  "seen_dates": [
+    "2026-12-23"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.36213v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-23",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-23"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感大模型",
+    "secondary": [
+      "数据集/评测",
+      "共情交互"
+    ]
+  },
+  "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.36213"
+}

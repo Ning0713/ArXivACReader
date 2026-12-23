@@ -1,6 +1,163 @@
 {
-  "generated_at": "2026-12-22T12:31:30.733191+00:00",
+  "generated_at": "2026-12-23T12:06:47.129322+00:00",
   "items": [
+    {
+      "abstract": "Affective Image Manipulation (AIM) edits images to evoke intended emotions, yet existing methods typically assume a user-specified target emotion and do not explicitly require semantic and appearance edits to be coordinated. We introduce Unified Affective Image Manipulation (U-AIM), which follows a user-specified target emotion or recommends one, coordinates semantic and appearance edits toward it, and explicitly models emotion enhancement and migration. As general-purpose models tend to over-rely on existing visual cues when planning, we construct dedicated supervision for coordinated planning and execution. We propose Heterogeneous Coordinated Retrieval Augmentation (HCRA), which integrates emotion knowledge from affective image data with real editing experience from retouching data, retrieving evidence conditioned on the textual source state and emotional intent to jointly construct semantic and appearance instructions. With HCRA, we build UAIM-14K for training and UAIMBench for evaluating planning and end-to-end editing under inferred and user-specified emotional intents. We further develop EmoWeave, a unified multimodal model trained in two decoupled stages for planning and execution. Experiments on UAIMBench show that EmoWeave outperforms the evaluated unified multimodal baselines and applicable AIM methods in planning quality and end-to-end editing. Code and data will be released.",
+      "abstract_zh": "",
+      "authors": [
+        "Wen Yin",
+        "Zhan Lu",
+        "Jiajun Tang",
+        "Tao He",
+        "Zheng Lian",
+        "Binghao Ren",
+        "Jinwei Chen",
+        "Qingnan Fan"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36588",
+      "tags": [
+        "多模态情感",
+        "文本情感",
+        "情感生成"
+      ],
+      "title": "EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36588"
+    },
+    {
+      "abstract": "Speech language models have made substantial progress in spoken interaction, yet adapting response content and vocal delivery to paralinguistic cues remains challenging. Teacher-guided adaptation can transfer cue-informed dialogue behavior, but its supervision mixes general response capabilities with the local adjustments needed for paralinguistic cues. Moreover, appropriate wording alone does not ensure that the generated speech conveys a suitable vocal style. We propose CueDuet, a dual-stream on-policy distillation framework that addresses these complementary needs through teacher supervision on student-generated responses. For the text stream, a single teacher evaluates the same response prefix from cue-aware and cue-agnostic perspectives; divergence between its predictions determines where to emphasize supervision for paralinguistic adaptation. For the speech stream, a speech teacher adapted on expressive text--speech pairs conditions on the student's reply, guiding speech generation toward faithful content and an appropriate style. The evaluation covers emotion- and age-sensitive dialogue across three benchmarks and two architecturally distinct speech language models, comparing offline distillation and standard on-policy distillation baselines. Across both backbones, CueDuet improves cue-responsive content and vocal delivery over offline and standard on-policy distillation, with particularly strong gains in cue-grounded safety. Text-loss analyses show that CueDuet consistently concentrates supervision on cue-responsive positions throughout training.",
+      "abstract_zh": "",
+      "authors": [
+        "Yun Hong",
+        "Yan Zhou",
+        "Yang Feng"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36528",
+      "tags": [
+        "情感生成",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36528"
+    },
+    {
+      "abstract": "A talking face generator can reproduce the distribution of smiles while assigning the broadest smiles to the wrong people. We introduce Speaker-Emotion Profile Alignment (SEPA), a slope measuring how strongly a speaker's characteristic deviations in facial movement across emotions recur in new utterances. We decompose the slope into relative magnitude and directional correspondence. Across seven model families and 4,416 benchmark videos, all six configurations tested on both MEAD and CREMA-D fall below held-out recordings on both datasets. In a controlled comparison with 40 CREMA-D speakers, assigning PC-Talk expression strengths to their intended speakers improves SEPA by 0.028 over permuting the same strengths (95% paired interval 0.004-0.058). Raising strength uniformly also improves SEPA over the default. The two interventions yield similar directional estimates despite different amounts of repeatable variation. Distinguishing these effects requires controlling who receives each command.",
+      "abstract_zh": "",
+      "authors": [
+        "Hao Yang",
+        "Wei Zheng",
+        "Kailei Chen",
+        "Qun Wang",
+        "Dianhui Chu",
+        "Zhiying Tu",
+        "Yanyan Zhao",
+        "Bing Qin"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36501",
+      "tags": [
+        "情感生成",
+        "数据集/评测"
+      ],
+      "title": "Does Everyone Smile the Same? Measuring Speaker-Emotion Interactions in Talking Face Generation",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36501"
+    },
+    {
+      "abstract": "Emotional support enables systems to understand and respond appropriately to human emotions in applications such as psychological counseling and role-playing. However, existing evaluations of large language models (LLMs) remain confined to static dialogues or track only surface emotional valence, failing to capture how relationships evolve over long-term interactions. To address this limitation, we introduce a trajectory-based evaluation paradigm centered on the working alliance: emotional bond (B) and task collaboration (C). Specifically, we propose RelTrajEval to evaluate working-alliance formation, rupture, and repair across multi-turn dialogues. Based on this framework, we define five sets of trajectory metrics covering baseline level, velocity, centroid, recovery deficit, and survival recovery. We also develop an ODE-based early trajectory forecasting model that generalizes to unseen supporters. Evaluations across 11 models, 112 scenarios, and 1,232 multi-turn dialogues reveal systematic failures invisible to affect metrics and pronounced cross-client drift in valence scores. Overall, our results show that RelTrajEval characterizes long-term relational evolution and provides greater ranking stability than valence-based evaluation.",
+      "abstract_zh": "",
+      "authors": [
+        "Haobo Liang",
+        "Wencan Zhang",
+        "Changsheng Ma",
+        "Mingwen Zhang",
+        "Yihao Qin",
+        "Yongfeng Tao",
+        "Kun Qiao",
+        "Minqiang Yang"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36246",
+      "tags": [
+        "情感大模型",
+        "共情交互",
+        "数据集/评测"
+      ],
+      "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36246"
+    },
+    {
+      "abstract": "Micro-expression recognition (MER) requires resolving subtle facial dynamics that are difficult for general-purpose multimodal large language models (MLLMs) to infer directly from onset-apex images, while existing large-model-based methods typically require domain-specific training or adaptation. In this paper, we propose FlowReasoning, a motion-to-language framework for MER with frozen large language models (LLMs). FlowReasoning estimates and compensates for dominant global displacement, encodes onset-apex optical flow as structured region-level motion evidence, and incorporates Facial Action Coding System (FACS)-guided reasoning for emotion prediction and motion-referenced explanations. Under the MEGC2019 Composite Database Evaluation protocol, FlowReasoning achieves 80.13% UF1 and 79.96% UAR on the composite 3DB benchmark. It consistently outperforms direct visual prompting across SMIC, CASME II, and SAMM, and exceeds the fine-tuned MELLM by 11.82/9.74 points in UF1/UAR on CASME II and 23.45/19.22 points on SAMM. FlowReasoning also achieves competitive performance relative to several supervised expert models, and evaluations across multiple LLM backends further support its applicability without MER-specific LLM parameter updates.",
+      "abstract_zh": "",
+      "authors": [
+        "Minghui Zhang",
+        "Jing He",
+        "Tingting Li",
+        "Shaowen Yao",
+        "Renyang Liu"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36221",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "多模态情感"
+      ],
+      "title": "FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36221"
+    },
+    {
+      "abstract": "Evaluating the emotional support capabilities of large language models (LLMs) requires realistic, sustained interactions. However, existing benchmarks primarily rely on short dialogues, often limited to fewer than ten turns. Such brief interactions make it difficult to capture the complexity of real-world emotional support. To address this gap, we introduce EmoLongBench, a dynamic benchmark for evaluating long-horizon emotional support through multi-turn interactions. Our contributions are threefold: (1) We establish a benchmark supporting up to 120 turns per session, enabling systematic evaluation of LLMs' contextual understanding and sustained emotional support capabilities. (2) We develop a profile-grounded user simulator that maintains persona consistency, enables gradual disclosure, and dynamically updates user states in response to supporter behavior. (3) Extensive experiments reveal that most evaluated models provide less person-centered support as conversations progress, with substantial differences in their ability to sustain engagement and adapt to user feedback. Code is available at https://github.com/DZP-Intelligence/EmoLongBench.",
+      "abstract_zh": "",
+      "authors": [
+        "Yuxiang Chu",
+        "Ziheng Li",
+        "Mengxi Xiao",
+        "Yu Song",
+        "Erjun Xiao"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36213",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36213"
+    },
+    {
+      "abstract": "Speech systems are increasingly expected to act on speech, not just transcribe it, yet most speech benchmarks target recognition, emotion, or quality rather than the decision the system must make. We present SpeechDecisionBench, a speech-to-decision benchmark that maps spoken audio and a predefined question to one structured decision: a binary judgment, a choice among options, or an ordinal score. It is fully synthetic and compositional: each item is assembled from sampled configuration settings that fix its decision, difficulty, and speech conditions, and a hardening loop sharpens items into a difficulty gradient, yielding the harder SpeechDecisionBench-Challenge subset. One interface scores audio-language models and transcribe-then-decide pipelines, reporting an overall decision score with per-type and configuration slices. The leading systems score high on the full set but leave wide headroom on SpeechDecisionBench-Challenge, and difficulty depends more on what is decided, such as state tracking, large option sets, and possibly ordinal scores, than on the rendered acoustic conditions.",
+      "abstract_zh": "",
+      "authors": [
+        "Zefang Liu",
+        "Rongqing Huang",
+        "Sanjay Raghavendra",
+        "Chenyang Zhu",
+        "Pengshan Cai",
+        "Xujun Peng",
+        "Sangwoo Cho",
+        "Sambit Sahu",
+        "Shi-Xiong Zhang"
+      ],
+      "date": "2026-12-23",
+      "id": "2612.36113",
+      "tags": [
+        "语音情感",
+        "情感大模型",
+        "数据集/评测"
+      ],
+      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+      "title_zh": "",
+      "url": "/daily/2026-12-23/#paper-2612-36113"
+    },
     {
       "abstract": "This paper proposes a novel approach of concept-based explainability for auditory artificial intelligence systems.Unlike conventional methods, our approach provides human-interpretable explanations by identifying explicit voice attributes that are both intuitive prosodic cues and also visually apparent in spectrograms. We demonstrate that our approach achieves definitive results. This interpretable framework offers actionable insights into model-latent decision making processes and can be extended to various speech processing tasks, help debug the system, enhancing transparency and fostering trust in automated systems.",
       "abstract_zh": "",

@@ -1,0 +1,57 @@
+{
+  "abstract": "A talking face generator can reproduce the distribution of smiles while assigning the broadest smiles to the wrong people. We introduce Speaker-Emotion Profile Alignment (SEPA), a slope measuring how strongly a speaker's characteristic deviations in facial movement across emotions recur in new utterances. We decompose the slope into relative magnitude and directional correspondence. Across seven model families and 4,416 benchmark videos, all six configurations tested on both MEAD and CREMA-D fall below held-out recordings on both datasets. In a controlled comparison with 40 CREMA-D speakers, assigning PC-Talk expression strengths to their intended speakers improves SEPA by 0.028 over permuting the same strengths (95% paired interval 0.004-0.058). Raising strength uniformly also improves SEPA over the default. The two interventions yield similar directional estimates despite different amounts of repeatable variation. Distinguishing these effects requires controlling who receives each command.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.36501",
+  "arxiv_url": "https://arxiv.org/abs/2612.36501v1",
+  "authors": [
+    "Hao Yang",
+    "Wei Zheng",
+    "Kailei Chen",
+    "Qun Wang",
+    "Dianhui Chu",
+    "Zhiying Tu",
+    "Yanyan Zhao",
+    "Bing Qin"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-23",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-23T12:06:45.150882+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.36501v1",
+  "published_at": "2026-12-22T08:00:48Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "CREMA D",
+      "emotion",
+      "emotions",
+      "generation",
+      "benchmark"
+    ],
+    "reasons": [
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 38.0
+  },
+  "seen_dates": [
+    "2026-12-23"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.36501v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-23",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-23"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情感生成",
+    "secondary": [
+      "数据集/评测"
+    ]
+  },
+  "title": "Does Everyone Smile the Same? Measuring Speaker-Emotion Interactions in Talking Face Generation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.36501"
+}
