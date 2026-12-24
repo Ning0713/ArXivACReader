@@ -4740,8 +4740,40 @@
         "情感生成"
       ],
       "title": "EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation"
+    },
+    "2612.38009": {
+      "dates": [
+        "2026-12-24"
+      ],
+      "first_seen": "2026-12-24",
+      "tags": [
+        "情感大模型",
+        "情感生成"
+      ],
+      "title": "Reasoning in Large Language Models Causes More Utilitarian Judgments"
+    },
+    "2612.38790": {
+      "dates": [
+        "2026-12-24"
+      ],
+      "first_seen": "2026-12-24",
+      "tags": [
+        "语音情感"
+      ],
+      "title": "Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech"
+    },
+    "2612.39371": {
+      "dates": [
+        "2026-12-24"
+      ],
+      "first_seen": "2026-12-24",
+      "tags": [
+        "数据集/评测",
+        "面部表情"
+      ],
+      "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition"
     }
   },
-  "total": 413,
-  "updated_at": "2026-12-23T12:06:47.129322+00:00"
+  "total": 416,
+  "updated_at": "2026-12-24T12:15:56.837694+00:00"
 }
