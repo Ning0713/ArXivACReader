@@ -1,0 +1,53 @@
+{
+  "abstract": "Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the error differences between full, no-vision, and no-audio predictions of a fixed reference on the same degraded utterance. Visual-preservation and audio-restraint objectives, together with clean-path supervision, guide the backbone's native fusion predictor. On CMU-MOSI and CMU-MOSEI, RUMI improves degradation-adapted DCAF, with the largest gains under severe masking. Under matched training on three ASR transcript sources, RUMI outperforms both no-utility and randomized-selection controls. We also implement route-derived supervision on MMIM. Reference routes are discarded after training, retaining the original single-pass inference graph. Code: https://github.com/tqxia77/RUMI.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.39838",
+  "arxiv_url": "https://arxiv.org/abs/2612.39838v1",
+  "authors": [
+    "Tianqi Xia",
+    "Luyan Zhang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-25",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "fetched_at": "2026-12-25T12:01:17.744636+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.39838v1",
+  "published_at": "2026-11-15T15:25:36Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "sentiment analysis",
+      "CMU MOSI",
+      "CMU MOSEI",
+      "multimodal",
+      "audio"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据"
+    ],
+    "score": 74.0
+  },
+  "seen_dates": [
+    "2026-12-25"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.39838v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-25",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-25"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "鲁棒性/偏差",
+    "secondary": [
+      "多模态情感",
+      "语音情感"
+    ]
+  },
+  "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.39838"
+}

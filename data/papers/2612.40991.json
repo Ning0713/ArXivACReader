@@ -1,0 +1,61 @@
+{
+  "abstract": "Emotion recognition and understanding require integrating expressions, behaviors, and scene context to interpret subtle, complex affective cues. However, existing emotion vision-language models (VLMs) are constrained by single-pass forward inference, limiting fine-grained perception and deep reasoning. We therefore propose EmoLoop, a looped VLM that expands representation and reasoning depth via parameter-shared internal iteration without adding backbone layer parameters. Based on inter-layer representation similarity analysis, we construct loop blocks in the middle-to-late visual encoder and middle language decoder layers, combining loop adapters and selective gates for iteration-specific conditioning and adaptive updates. We further design a three-stage training strategy comprising looped decoder pretraining, joint full-model pretraining, and emotion-focused post-training to progressively adapt the model to emotion reasoning. In addition, a lightweight confidence head enables token-level early exit by assessing token representations after each iteration to allocate computation on demand during inference. Experiments on EmoAnalysis and general multimodal benchmarks show that EmoLoop outperforms existing methods in both emotion recognition and understanding while balancing computational efficiency, further validating the effectiveness of the module and training designs.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.40991",
+  "arxiv_url": "https://arxiv.org/abs/2612.40991v1",
+  "authors": [
+    "Zijia Song",
+    "Zhengyi Ma",
+    "Yelin Wang",
+    "Haomiao Qiu",
+    "Zitong Yu",
+    "Yan Li",
+    "Miao Zhang"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-25",
+  "categories": [
+    "cs.CV"
+  ],
+  "fetched_at": "2026-12-25T12:01:17.735542+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.40991v1",
+  "published_at": "2026-12-24T13:48:02Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "emotion reasoning",
+      "emotion",
+      "affective",
+      "multimodal",
+      "vision language",
+      "VLM",
+      "recognition",
+      "reasoning"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 83.0
+  },
+  "seen_dates": [
+    "2026-12-25"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.40991v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-25",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-25"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "多模态情感",
+    "secondary": [
+      "情绪识别",
+      "情感大模型"
+    ]
+  },
+  "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.40991"
+}

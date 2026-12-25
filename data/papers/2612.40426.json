@@ -1,0 +1,57 @@
+{
+  "abstract": "Speech Emotion Recognition (SER) enables empathetic and context-aware human-computer interaction, yet accurate recognition remains difficult because emotional expression is subtle and varies across speakers and recording conditions. This paper proposes the Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network (TE-QSW-Deep-ESN). A Transformer encoder first converts Mel-Frequency Cepstral Coefficient (MFCC) sequences into context-aware embeddings that capture long-range temporal dependencies. These embeddings drive a multi-layer, quantum-inspired reservoir whose neurons are connected by a Newman-Watt-Strogatz (NWS) small-world topology. The reservoir is quantum-inspired in the sense that its neurons evolve as qubit-like complex amplitude states that are simulated on classical hardware; no quantum hardware is used and no quantum speed-up is claimed. Reservoir hyperparameters are tuned with Bayesian optimization, and data augmentation with the Synthetic Minority Over-sampling Technique (SMOTE) is used to counter class imbalance. On RAVDESS, Emo-DB, SAVEE and TESS, the model reaches weighted accuracies of 82.8%, 99.6%, 79.7% and 99.17%, respectively. Compared with the strongest previously reported reservoir-based result (Qubit SW Deep-ESN), this is an improvement of 0.06 to 4.25 percentage points in weighted accuracy, with the largest gains on the more difficult RAVDESS and SAVEE corpora and saturation on Emo-DB and TESS. We complement these results with cross-validated statistics, an extended ablation, a comparison of training objectives, a computational cost analysis, and robustness and cross-corpus experiments, and we discuss the limitations of the evaluation on small acted corpora.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.40426",
+  "arxiv_url": "https://arxiv.org/abs/2612.40426v1",
+  "authors": [
+    "Hafiz Arslan Ramzan",
+    "Sadia Ramzan",
+    "Tehmina Kalsum",
+    "Dekhkonov Burkhon"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-25",
+  "categories": [
+    "cs.CL"
+  ],
+  "fetched_at": "2026-12-25T12:01:17.745994+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.40426v1",
+  "published_at": "2026-12-24T06:44:09Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "RAVDESS",
+      "emotion",
+      "emotional",
+      "empathetic",
+      "recognition",
+      "speech"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感计算数据集证据",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 72.0
+  },
+  "seen_dates": [
+    "2026-12-25"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.40426v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-25",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-25"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "语音情感",
+    "secondary": [
+      "情绪识别",
+      "共情交互"
+    ]
+  },
+  "title": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.40426"
+}

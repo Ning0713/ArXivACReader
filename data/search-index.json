@@ -1,6 +1,109 @@
 {
-  "generated_at": "2026-12-24T12:15:56.837694+00:00",
+  "generated_at": "2026-12-25T12:01:19.855201+00:00",
   "items": [
+    {
+      "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+      "abstract_zh": "",
+      "authors": [
+        "Tyler Morris",
+        "Carter Whitworth",
+        "Jennifer Martindale-Adams",
+        "Linda O. Nichols",
+        "Sharon Bowland",
+        "Yunhe Feng",
+        "Xiaopeng Zhao",
+        "Wenjun Zhou"
+      ],
+      "date": "2026-12-25",
+      "id": "2612.41344",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "title_zh": "",
+      "url": "/daily/2026-12-25/#paper-2612-41344"
+    },
+    {
+      "abstract": "Emotion recognition and understanding require integrating expressions, behaviors, and scene context to interpret subtle, complex affective cues. However, existing emotion vision-language models (VLMs) are constrained by single-pass forward inference, limiting fine-grained perception and deep reasoning. We therefore propose EmoLoop, a looped VLM that expands representation and reasoning depth via parameter-shared internal iteration without adding backbone layer parameters. Based on inter-layer representation similarity analysis, we construct loop blocks in the middle-to-late visual encoder and middle language decoder layers, combining loop adapters and selective gates for iteration-specific conditioning and adaptive updates. We further design a three-stage training strategy comprising looped decoder pretraining, joint full-model pretraining, and emotion-focused post-training to progressively adapt the model to emotion reasoning. In addition, a lightweight confidence head enables token-level early exit by assessing token representations after each iteration to allocate computation on demand during inference. Experiments on EmoAnalysis and general multimodal benchmarks show that EmoLoop outperforms existing methods in both emotion recognition and understanding while balancing computational efficiency, further validating the effectiveness of the module and training designs.",
+      "abstract_zh": "",
+      "authors": [
+        "Zijia Song",
+        "Zhengyi Ma",
+        "Yelin Wang",
+        "Haomiao Qiu",
+        "Zitong Yu",
+        "Yan Li",
+        "Miao Zhang"
+      ],
+      "date": "2026-12-25",
+      "id": "2612.40991",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "情感大模型"
+      ],
+      "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding",
+      "title_zh": "",
+      "url": "/daily/2026-12-25/#paper-2612-40991"
+    },
+    {
+      "abstract": "In datasets for subjective tasks, disagreement between annotators is often accommodated by recording annotations from multiple annotators for each datapoint. However, it is more convenient to train and evaluate models against a scalar reference. In ordinal tasks, where outputs follow a monotonic order, the standard approach of computing the scalar reference as either the mean, median, or majority vote of the multiple annotations does not consider the differing bias between groups of annotators and assumes linearity of the output. This paper proposes to compute the scalar reference using a Rasch model. This expresses differing annotator bias, avoids linear assumptions, and allows control of the set of confounding variables that should influence the reference. Demonstrations on MSP-Podcast emotion recognition and speechocean762 spoken language assessment show how to use the Rasch model to compute a scalar reference, analyse confounders in the dataset, and compare multiple trained models.",
+      "abstract_zh": "",
+      "authors": [
+        "Jeremy H. M. Wong",
+        "Nancy F. Chen"
+      ],
+      "date": "2026-12-25",
+      "id": "2612.40484",
+      "tags": [
+        "情绪识别",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "Obtaining objective labels and analysing annotator subjectivity by using a Rasch model for ordinal speech processing",
+      "title_zh": "",
+      "url": "/daily/2026-12-25/#paper-2612-40484"
+    },
+    {
+      "abstract": "Speech Emotion Recognition (SER) enables empathetic and context-aware human-computer interaction, yet accurate recognition remains difficult because emotional expression is subtle and varies across speakers and recording conditions. This paper proposes the Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network (TE-QSW-Deep-ESN). A Transformer encoder first converts Mel-Frequency Cepstral Coefficient (MFCC) sequences into context-aware embeddings that capture long-range temporal dependencies. These embeddings drive a multi-layer, quantum-inspired reservoir whose neurons are connected by a Newman-Watt-Strogatz (NWS) small-world topology. The reservoir is quantum-inspired in the sense that its neurons evolve as qubit-like complex amplitude states that are simulated on classical hardware; no quantum hardware is used and no quantum speed-up is claimed. Reservoir hyperparameters are tuned with Bayesian optimization, and data augmentation with the Synthetic Minority Over-sampling Technique (SMOTE) is used to counter class imbalance. On RAVDESS, Emo-DB, SAVEE and TESS, the model reaches weighted accuracies of 82.8%, 99.6%, 79.7% and 99.17%, respectively. Compared with the strongest previously reported reservoir-based result (Qubit SW Deep-ESN), this is an improvement of 0.06 to 4.25 percentage points in weighted accuracy, with the largest gains on the more difficult RAVDESS and SAVEE corpora and saturation on Emo-DB and TESS. We complement these results with cross-validated statistics, an extended ablation, a comparison of training objectives, a computational cost analysis, and robustness and cross-corpus experiments, and we discuss the limitations of the evaluation on small acted corpora.",
+      "abstract_zh": "",
+      "authors": [
+        "Hafiz Arslan Ramzan",
+        "Sadia Ramzan",
+        "Tehmina Kalsum",
+        "Dekhkonov Burkhon"
+      ],
+      "date": "2026-12-25",
+      "id": "2612.40426",
+      "tags": [
+        "语音情感",
+        "情绪识别",
+        "共情交互"
+      ],
+      "title": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition",
+      "title_zh": "",
+      "url": "/daily/2026-12-25/#paper-2612-40426"
+    },
+    {
+      "abstract": "Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the error differences between full, no-vision, and no-audio predictions of a fixed reference on the same degraded utterance. Visual-preservation and audio-restraint objectives, together with clean-path supervision, guide the backbone's native fusion predictor. On CMU-MOSI and CMU-MOSEI, RUMI improves degradation-adapted DCAF, with the largest gains under severe masking. Under matched training on three ASR transcript sources, RUMI outperforms both no-utility and randomized-selection controls. We also implement route-derived supervision on MMIM. Reference routes are discarded after training, retaining the original single-pass inference graph. Code: https://github.com/tqxia77/RUMI.",
+      "abstract_zh": "",
+      "authors": [
+        "Tianqi Xia",
+        "Luyan Zhang"
+      ],
+      "date": "2026-12-25",
+      "id": "2612.39838",
+      "tags": [
+        "鲁棒性/偏差",
+        "多模态情感",
+        "语音情感"
+      ],
+      "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
+      "title_zh": "",
+      "url": "/daily/2026-12-25/#paper-2612-39838"
+    },
     {
       "abstract": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER framework that encodes compensated facial dynamics as a compact, semantically explicit 12-dimensional regional representation. M2E suppresses head-motion interference, transforms compensated onset-apex optical flow into FACS-guided regional features, and employs an RBF-SVM with class weighting for efficient and interpretable classification. Under the MEGC2019 Composite Database Evaluation protocol, the lightweight anchor-based configuration achieves 76.94% UF1 and 79.99% UAR on the 3DB dataset, outperforming LAENet, the most lightweight existing baseline, by 1.26 and 5.94 percentage points, respectively, with lower computational overhead. When equipped with MEFlowNet, a more computationally intensive learning-based optical-flow compensation network executed on a GPU, M2E further achieves 79.80% UF1 and 83.20% UAR on the 3DB dataset and matches or surpasses high-capacity expert models on several benchmark metrics. Raspberry Pi experiments, ablation studies, and SHAP analyses further demonstrate its edge applicability, component effectiveness, and process-level interpretability, while evaluations on MMEW and CK+ show its cross-dataset and cross-domain generalization. Code and data are available at https://github.com/zhangminghui2004/M2E.",
       "abstract_zh": "",

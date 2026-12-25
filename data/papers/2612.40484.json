@@ -1,0 +1,53 @@
+{
+  "abstract": "In datasets for subjective tasks, disagreement between annotators is often accommodated by recording annotations from multiple annotators for each datapoint. However, it is more convenient to train and evaluate models against a scalar reference. In ordinal tasks, where outputs follow a monotonic order, the standard approach of computing the scalar reference as either the mean, median, or majority vote of the multiple annotations does not consider the differing bias between groups of annotators and assumes linearity of the output. This paper proposes to compute the scalar reference using a Rasch model. This expresses differing annotator bias, avoids linear assumptions, and allows control of the set of confounding variables that should influence the reference. Demonstrations on MSP-Podcast emotion recognition and speechocean762 spoken language assessment show how to use the Rasch model to compute a scalar reference, analyse confounders in the dataset, and compare multiple trained models.",
+  "abstract_zh": "",
+  "arxiv_id": "2612.40484",
+  "arxiv_url": "https://arxiv.org/abs/2612.40484v1",
+  "authors": [
+    "Jeremy H. M. Wong",
+    "Nancy F. Chen"
+  ],
+  "axi_url": "https://paper.axi404.top/daily/2026-12-25",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "fetched_at": "2026-12-25T12:01:17.746117+00:00",
+  "pdf_url": "https://arxiv.org/pdf/2612.40484v1",
+  "published_at": "2026-12-24T07:30:00Z",
+  "relevance": {
+    "classifier": "rules",
+    "include": true,
+    "matched_terms": [
+      "emotion recognition",
+      "emotion",
+      "recognition",
+      "dataset",
+      "speech"
+    ],
+    "reasons": [
+      "明确的情感计算任务",
+      "情感上下文与计算技术共同命中"
+    ],
+    "score": 43.0
+  },
+  "seen_dates": [
+    "2026-12-25"
+  ],
+  "source": {
+    "arxiv": "https://arxiv.org/abs/2612.40484v1",
+    "axi": "https://paper.axi404.top/daily/2026-12-25",
+    "axi_api": "https://paper.axi404.top/api/daily/2026-12-25"
+  },
+  "summary_zh": "",
+  "tags": {
+    "primary": "情绪识别",
+    "secondary": [
+      "语音情感",
+      "数据集/评测"
+    ]
+  },
+  "title": "Obtaining objective labels and analysing annotator subjectivity by using a Rasch model for ordinal speech processing",
+  "title_zh": "",
+  "translation_url": "https://hjfy.top/arxiv/2612.40484"
+}

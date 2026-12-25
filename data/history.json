@@ -4772,8 +4772,68 @@
         "面部表情"
       ],
       "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition"
+    },
+    "2612.39838": {
+      "dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25",
+      "tags": [
+        "鲁棒性/偏差",
+        "多模态情感",
+        "语音情感"
+      ],
+      "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation"
+    },
+    "2612.40426": {
+      "dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25",
+      "tags": [
+        "语音情感",
+        "情绪识别",
+        "共情交互"
+      ],
+      "title": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition"
+    },
+    "2612.40484": {
+      "dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25",
+      "tags": [
+        "情绪识别",
+        "语音情感",
+        "数据集/评测"
+      ],
+      "title": "Obtaining objective labels and analysing annotator subjectivity by using a Rasch model for ordinal speech processing"
+    },
+    "2612.40991": {
+      "dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25",
+      "tags": [
+        "多模态情感",
+        "情绪识别",
+        "情感大模型"
+      ],
+      "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding"
+    },
+    "2612.41344": {
+      "dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25",
+      "tags": [
+        "情感大模型",
+        "数据集/评测",
+        "共情交互"
+      ],
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support"
     }
   },
-  "total": 416,
-  "updated_at": "2026-12-24T12:15:56.837694+00:00"
+  "total": 421,
+  "updated_at": "2026-12-25T12:01:19.855201+00:00"
 }
